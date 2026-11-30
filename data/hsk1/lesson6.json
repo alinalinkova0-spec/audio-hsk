@@ -1,0 +1,100 @@
+{
+  "level": 1,
+  "lesson": 6,
+  "title": "Урок 6. Кафе, напитки и покупки",
+  "grammar": ["想喝 / 想吃", "多少钱", "个 / 杯"],
+  "words": [
+    { "id": "w601", "level": 1, "lesson": 6, "hanzi": "想", "pinyin": "xiǎng", "ru": "хотеть, думать, скучать" },
+    { "id": "w602", "level": 1, "lesson": 6, "hanzi": "喝", "pinyin": "hē", "ru": "пить" },
+    { "id": "w603", "level": 1, "lesson": 6, "hanzi": "茶", "pinyin": "chá", "ru": "чай" },
+    { "id": "w604", "level": 1, "lesson": 6, "hanzi": "吃", "pinyin": "chī", "ru": "есть, кушать" },
+    { "id": "w605", "level": 1, "lesson": 6, "hanzi": "米饭", "pinyin": "mǐfàn", "ru": "варёный рис" },
+    { "id": "w606", "level": 1, "lesson": 6, "hanzi": "下午", "pinyin": "xiàwǔ", "ru": "после обеда, вторая половина дня" },
+    { "id": "w607", "level": 1, "lesson": 6, "hanzi": "商店", "pinyin": "shāngdiàn", "ru": "магазин" },
+    { "id": "w608", "level": 1, "lesson": 6, "hanzi": "买", "pinyin": "mǎi", "ru": "покупать" },
+    { "id": "w609", "level": 1, "lesson": 6, "hanzi": "个", "pinyin": "gè", "ru": "универсальное счётное слово" },
+    { "id": "w610", "level": 1, "lesson": 6, "hanzi": "杯", "pinyin": "bēi", "ru": "чашка, стакан (счётное слово)" },
+    { "id": "w611", "level": 1, "lesson": 6, "hanzi": "这", "pinyin": "zhè", "ru": "это, этот" },
+    { "id": "w612", "level": 1, "lesson": 6, "hanzi": "多少", "pinyin": "duōshao", "ru": "сколько" },
+    { "id": "w613", "level": 1, "lesson": 6, "hanzi": "钱", "pinyin": "qián", "ru": "деньги" },
+    { "id": "w614", "level": 1, "lesson": 6, "hanzi": "块", "pinyin": "kuài", "ru": "юань (разг.), кусок" },
+    { "id": "w615", "level": 1, "lesson": 6, "hanzi": "那", "pinyin": "nà", "ru": "то, тот" },
+    { "id": "w616", "level": 1, "lesson": 6, "hanzi": "咖啡", "pinyin": "kāfēi", "ru": "кофе", "tag": "life" },
+    { "id": "w617", "level": 1, "lesson": 6, "hanzi": "菜单", "pinyin": "càidān", "ru": "меню", "tag": "life" },
+    { "id": "w618", "level": 1, "lesson": 6, "hanzi": "买单", "pinyin": "mǎidān", "ru": "оплатить счёт, расплатиться", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s601", "level": 1, "lesson": 6, "source": "textbook", "hanzi": "你想喝什么？——我想喝茶。", "pinyin": "Nǐ xiǎng hē shénme? —— Wǒ xiǎng hē chá.", "ru": "Что ты хочешь выпить? — Я хочу выпить чаю." },
+    { "id": "s602", "level": 1, "lesson": 6, "source": "textbook", "hanzi": "你想吃什么？——我想吃米饭。", "pinyin": "Nǐ xiǎng chī shénme? —— Wǒ xiǎng chī mǐfàn.", "ru": "Что ты хочешь съесть? — Я хочу съесть рис." },
+    { "id": "s603", "level": 1, "lesson": 6, "source": "textbook", "hanzi": "下午我想去商店买一个杯子。", "pinyin": "Xiàwǔ wǒ xiǎng qù shāngdiàn mǎi yī gè bēizi.", "ru": "После обеда я хочу пойти в магазин купить одну чашку." },
+    { "id": "s604", "level": 1, "lesson": 6, "source": "textbook", "hanzi": "你好，这个杯子多少钱？——二十八块钱。", "pinyin": "Nǐ hǎo, zhège bēizi duōshao qián? —— Èrshíbā kuài qián.", "ru": "Здравствуйте, сколько стоит эта чашка? — Двадцать восемь юаней." },
+    { "id": "s605", "level": 1, "lesson": 6, "source": "textbook", "hanzi": "那个杯子多少钱？——那个杯子十八块钱。", "pinyin": "Nàge bēizi duōshao qián? —— Nàge bēizi shíbā kuài qián.", "ru": "А сколько стоит та чашка? — Та чашка стоит восемнадцать юаней." },
+    { "id": "s606", "level": 1, "lesson": 6, "source": "life", "hanzi": "服务员，请给我看一下菜单！", "pinyin": "Fúwùyuán, qǐng gěi wǒ kàn yīxià càidān!", "ru": "Официант, дайте, пожалуйста, посмотреть меню!" },
+    { "id": "s607", "level": 1, "lesson": 6, "source": "life", "hanzi": "我要一杯热咖啡和一碗米饭，谢谢！", "pinyin": "Wǒ yào yī bēi rè kāfēi hé yī wǎn mǐfàn, xièxie!", "ru": "Мне, пожалуйста, одну чашку горячего кофе и одну пиалу риса, спасибо!" },
+    { "id": "s608", "level": 1, "lesson": 6, "source": "life", "hanzi": "我们吃好了，服务员，买单！", "pinyin": "Wǒmen chī hǎo le, fúwùyuán, mǎidān!", "ru": "Мы поели, официант, счёт, пожалуйста!" },
+    { "id": "s609", "level": 1, "lesson": 6, "source": "life", "hanzi": "这杯茶太好喝了，在哪家商店买的？", "pinyin": "Zhè bēi chá tài hǎohē le, zài nǎ jiā shāngdiàn mǎi de?", "ru": "Этот чай просто восхитительный, в каком магазине ты его купил?" },
+    { "id": "s610", "level": 1, "lesson": 6, "source": "life", "hanzi": "一共多少钱？可以手机扫码吗？", "pinyin": "Yīgòng duōshao qián? Kěyǐ shǒujī sǎomǎ ma?", "ru": "Сколько всего с нас? Можно оплатить по QR-коду с телефона?" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l6_d1",
+      "level": "1",
+      "lesson": 6,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "下午好！你想喝茶还是喝咖啡？", "pinyin": "Xiàwǔ hǎo! Nǐ xiǎng hē chá háishi hē kāfēi?", "ru": "Добрый день! Ты хочешь выпить чай или кофе?" },
+        { "speaker": "B", "hanzi": "我想喝茶。请问，一杯茶多少钱？", "pinyin": "Wǒ xiǎng hē chá. Qǐngwèn, yī bēi chá duōshao qián?", "ru": "Я хочу выпить чаю. Подскажите, сколько стоит одна чашка чая?" },
+        { "speaker": "A", "hanzi": "十五块钱。", "pinyin": "Shíwǔ kuài qián.", "ru": "Пятнадцать юаней." }
+      ],
+      "question": "Сколько стоит одна чашка чая?",
+      "options": ["15 юаней (十五块)", "25 юаней", "18 юаней"],
+      "correct": 0,
+      "note": "Продавец ответил: «十五块钱» — 15 юаней."
+    },
+    {
+      "id": "st_1_l6_d2",
+      "level": "1",
+      "lesson": 6,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "服务员，我们吃好了，麻烦买单！", "pinyin": "Fúwùyuán, wǒmen chī hǎo le, máfan mǎidān!", "ru": "Официант, мы закончили есть, будьте добры, счёт!" },
+        { "speaker": "B", "hanzi": "好的，两碗米饭、两个菜和两杯茶，一共六十八块钱。", "pinyin": "Hǎo de, liǎng wǎn mǐfàn, liǎng gè cài hé liǎng bēi chá, yīgòng liùshíbā kuài qián.", "ru": "Хорошо, две пиалы риса, два блюда и две чашки чая — всего шестьдесят восемь юаней." }
+      ],
+      "question": "Сколько всего нужно заплатить по счёту?",
+      "options": ["68 юаней (六十八块)", "86 юаней", "58 юаней"],
+      "correct": 0,
+      "note": "Официант посчитал: «一共六十八块钱» — всего 68 юаней."
+    },
+    {
+      "id": "st_1_l6_d3",
+      "level": "1",
+      "lesson": 6,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "妈妈，下午你想去商店买什么？", "pinyin": "Māma, xiàwǔ nǐ xiǎng qù shāngdiàn mǎi shénme?", "ru": "Мама, что ты хочешь купить в магазине после обеда?" },
+        { "speaker": "B", "hanzi": "我想买两个新杯子，还想买一点儿中国茶。", "pinyin": "Wǒ xiǎng mǎi liǎng gè xīn bēizi, hái xiǎng mǎi yīdiǎnr Zhōngguó chá.", "ru": "Я хочу купить две новые чашки и ещё немного китайского чая." }
+      ],
+      "question": "Сколько новых чашек хочет купить мама?",
+      "options": ["Две чашки (两个杯子)", "Одну чашку", "Три чашки"],
+      "correct": 0,
+      "note": "Мама сказала: «我想买两个新杯子» — две новые чашки."
+    },
+    {
+      "id": "st_1_l6_t1",
+      "level": "1",
+      "lesson": 6,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "今天下午我和朋友去了一家中国饭馆。我们先看了菜单，点了一个鱼香肉丝和两碗米饭，还喝了两杯热茶。菜很好吃，买单时一共花了五十五块钱，非常便宜！", "pinyin": "Jīntiān xiàwǔ wǒ hé péngyou qù le yī jiā Zhōngguó fànguǎn. Wǒmen xiān kàn le càidān, diǎn le yī gè yúxiāngròusī hé liǎng wǎn mǐfàn, hái hē le liǎng bēi rè chá. Cài hěn hǎochī, mǎidān shí yīgòng huā le wǔshíwǔ kuài qián, fēicháng piányi!", "ru": "Сегодня после обеда мы с другом сходили в китайский ресторанчик. Сначала мы посмотрели меню, заказали одно блюдо «свинина с ароматом рыбы» и две пиалы риса, а ещё выпили две чашки горячего чая. Еда была очень вкусной, а при оплате счёта вышло всего пятьдесят пять юаней — очень дёшево!" }
+      ],
+      "question": "Что друзья сделали первым делом в ресторане?",
+      "options": ["Посмотрели меню (看了菜单)", "Сразу оплатили счёт", "Пошли в магазин за чаем"],
+      "correct": 0,
+      "note": "В тексте указано: «我们先看了菜单» — «Мы сначала посмотрели меню»."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "level": 1,
+  "lesson": 1,
+  "title": "Урок 1. Приветствие и вежливость",
+  "grammar": ["你好", "对不起 / 没关系", "谢谢 / 不客气"],
+  "words": [
+    { "id": "w101", "level": 1, "lesson": 1, "hanzi": "你好", "pinyin": "nǐ hǎo", "ru": "привет, здравствуйте" },
+    { "id": "w102", "level": 1, "lesson": 1, "hanzi": "您好", "pinyin": "nín hǎo", "ru": "здравствуйте (вежливо)" },
+    { "id": "w103", "level": 1, "lesson": 1, "hanzi": "你们", "pinyin": "nǐmen", "ru": "вы (множественное число)" },
+    { "id": "w104", "level": 1, "lesson": 1, "hanzi": "对不起", "pinyin": "duìbuqǐ", "ru": "извините, прости" },
+    { "id": "w105", "level": 1, "lesson": 1, "hanzi": "没关系", "pinyin": "méi guānxi", "ru": "ничего страшного, не за что" },
+    { "id": "w106", "level": 1, "lesson": 1, "hanzi": "谢谢", "pinyin": "xièxie", "ru": "спасибо" },
+    { "id": "w107", "level": 1, "lesson": 1, "hanzi": "不客气", "pinyin": "bú kèqi", "ru": "пожалуйста, не стоит благодарности" },
+    { "id": "w108", "level": 1, "lesson": 1, "hanzi": "再见", "pinyin": "zàijiàn", "ru": "до свидания" },
+    { "id": "w109", "level": 1, "lesson": 1, "hanzi": "早上好", "pinyin": "zǎoshang hǎo", "ru": "доброе утро", "tag": "life" },
+    { "id": "w110", "level": 1, "lesson": 1, "hanzi": "晚上好", "pinyin": "wǎnshang hǎo", "ru": "добрый вечер", "tag": "life" },
+    { "id": "w111", "level": 1, "lesson": 1, "hanzi": "不好意思", "pinyin": "bù hǎoyìsi", "ru": "извините за беспокойство, неловко", "tag": "life" },
+    { "id": "w112", "level": 1, "lesson": 1, "hanzi": "请", "pinyin": "qǐng", "ru": "пожалуйста, прошу", "tag": "life" },
+    { "id": "w113", "level": 1, "lesson": 1, "hanzi": "请问", "pinyin": "qǐngwèn", "ru": "скажите, пожалуйста", "tag": "life" },
+    { "id": "w114", "level": 1, "lesson": 1, "hanzi": "拜拜", "pinyin": "báibai", "ru": "пока-пока", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s101", "level": 1, "lesson": 1, "source": "textbook", "hanzi": "你好！您好！你们好！", "pinyin": "Nǐ hǎo! Nín hǎo! Nǐmen hǎo!", "ru": "Привет! Здравствуйте! Здравствуйте (всем)!" },
+    { "id": "s102", "level": 1, "lesson": 1, "source": "textbook", "hanzi": "对不起！——没关系。", "pinyin": "Duìbuqǐ! —— Méi guānxi.", "ru": "Извините! — Ничего страшного." },
+    { "id": "s103", "level": 1, "lesson": 1, "source": "textbook", "hanzi": "谢谢你！——不客气！", "pinyin": "Xièxie nǐ! —— Bú kèqi!", "ru": "Спасибо тебе! — Пожалуйста!" },
+    { "id": "s104", "level": 1, "lesson": 1, "source": "textbook", "hanzi": "老师，您好！谢谢您！", "pinyin": "Lǎoshī, nín hǎo! Xièxie nín!", "ru": "Учитель, здравствуйте! Спасибо вам!" },
+    { "id": "s105", "level": 1, "lesson": 1, "source": "textbook", "hanzi": "再见！明天见！", "pinyin": "Zàijiàn! Míngtiān jiàn!", "ru": "До свидания! До завтра!" },
+    { "id": "s106", "level": 1, "lesson": 1, "source": "life", "hanzi": "你好呀！早上好，今天吃早饭了吗？", "pinyin": "Nǐ hǎo ya! Zǎoshang hǎo, jīntiān chī zǎofàn le ma?", "ru": "Приветик! Доброе утро, ты сегодня уже позавтракал?" },
+    { "id": "s107", "level": 1, "lesson": 1, "source": "life", "hanzi": "不好意思，借过一下！——没事，请过。", "pinyin": "Bù hǎoyìsi, jièguò yīxià! —— Méishì, qǐng guò.", "ru": "Извините, разрешите пройти! — Ничего, проходите, пожалуйста." },
+    { "id": "s108", "level": 1, "lesson": 1, "source": "life", "hanzi": "请问，洗手间在哪个方向？谢谢！", "pinyin": "Qǐngwèn, xǐshǒujiān zài nǎge fāngxiàng? Xièxie!", "ru": "Подскажите, пожалуйста, в какой стороне туалет? Спасибо!" },
+    { "id": "s109", "level": 1, "lesson": 1, "source": "life", "hanzi": "晚上好！欢迎光临，里面请！", "pinyin": "Wǎnshang hǎo! Huānyíng guānglín, lǐmiàn qǐng!", "ru": "Добрый вечер! Добро пожаловать, проходите внутрь, пожалуйста!" },
+    { "id": "s110", "level": 1, "lesson": 1, "source": "life", "hanzi": "那我先走了，拜拜，路上小心！", "pinyin": "Nà wǒ xiān zǒu le, báibai, lùshang xiǎoxīn!", "ru": "Ну я тогда пошёл, пока-пока, будь осторожен в дороге!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l1_d1",
+      "level": "1",
+      "lesson": 1,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "对不起！", "pinyin": "Duìbuqǐ!", "ru": "Извините!" },
+        { "speaker": "B", "hanzi": "没关系。", "pinyin": "Méi guānxi.", "ru": "Ничего страшного." },
+        { "speaker": "A", "hanzi": "谢谢你！", "pinyin": "Xièxie nǐ!", "ru": "Спасибо тебе!" },
+        { "speaker": "B", "hanzi": "不客气，再见！", "pinyin": "Bú kèqi, zàijiàn!", "ru": "Не за что, до свидания!" }
+      ],
+      "question": "Что ответил второй собеседник на извинение?",
+      "options": ["Ничего страшного (没关系)", "До свидания (再见)", "Здравствуйте (您好)"],
+      "correct": 0,
+      "note": "На «对不起» (извините) принято отвечать «没关系» (ничего страшного)."
+    },
+    {
+      "id": "st_1_l1_d2",
+      "level": "1",
+      "lesson": 1,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "不好意思，请问地铁站怎么走？", "pinyin": "Bù hǎoyìsi, qǐngwèn dìtiězhàn zěnme zǒu?", "ru": "Извините за беспокойство, подскажите, пожалуйста, как пройти к станции метро?" },
+        { "speaker": "B", "hanzi": "往前走就到了，不客气！", "pinyin": "Wǎng qián zǒu jiù dào le, bú kèqi!", "ru": "Идите прямо, и сразу придёте, не за что!" },
+        { "speaker": "A", "hanzi": "太谢谢您了，再见！", "pinyin": "Tài xièxie nín le, zàijiàn!", "ru": "Огромное вам спасибо, до свидания!" }
+      ],
+      "question": "С какой фразы прохожий вежливо начал свой вопрос?",
+      "options": ["不好意思，请问 (Извините, подскажите...)", "早上好 (Доброе утро)", "拜拜 (Пока-пока)"],
+      "correct": 0,
+      "note": "В живой речи в Китае перед вопросом к незнакомцу почти всегда говорят «不好意思，请问...»."
+    },
+    {
+      "id": "st_1_l1_d3",
+      "level": "1",
+      "lesson": 1,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王老师，早上好！", "pinyin": "Wáng lǎoshī, zǎoshang hǎo!", "ru": "Учитель Ван, доброе утро!" },
+        { "speaker": "B", "hanzi": "你们好！请进，请坐！", "pinyin": "Nǐmen hǎo! Qǐng jìn, qǐng zuò!", "ru": "Здравствуйте (ребята)! Входите, садитесь, пожалуйста!" }
+      ],
+      "question": "Кому отвечает учитель Ван?",
+      "options": ["Нескольким ученикам (你们好)", "Одному ученику (你好)", "Директору школы (您好)"],
+      "correct": 0,
+      "note": "Учитель сказал «你们好» — это приветствие для группы людей («вы все»)."
+    },
+    {
+      "id": "st_1_l1_t1",
+      "level": "1",
+      "lesson": 1,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "在中国，早上见面可以说“早上好”，晚上可以说“晚上好”。请别人帮忙时先说“不好意思，请问”，得到帮助后说“谢谢”，对方会笑着回答“不客气”或者“没事”。", "pinyin": "Zài Zhōngguó, zǎoshang jiànmiàn kěyǐ shuō 'zǎoshang hǎo', wǎnshang kěyǐ shuō 'wǎnshang hǎo'. Qǐng biérén bāngmáng shí xiān shuō 'bù hǎoyìsi, qǐngwèn', dédào bāngzhù hòu shuō 'xièxie', duìfāng huì xiàozhe huídá 'bú kèqi' huòzhě 'méishì'.", "ru": "В Китае при встрече утром можно сказать «доброе утро», а вечером — «добрый вечер». Когда просишь о помощи, сначала скажи «извините, подскажите», а получив помощь — «спасибо», и собеседник с улыбкой ответит «не за что» или «пустяки»." }
+      ],
+      "question": "Что нужно сказать перед тем, как попросить незнакомца о помощи?",
+      "options": ["不好意思，请问", "拜拜", "晚上好"],
+      "correct": 0,
+      "note": "В тексте указано: «请别人帮忙时先说“不好意思，请问”»."
+    }
+  ]
+}

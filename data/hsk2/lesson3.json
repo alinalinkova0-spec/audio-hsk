@@ -1,0 +1,98 @@
+{
+  "level": 2,
+  "lesson": 3,
+  "title": "Урок 3. Вещи, цвета и обустройство дома",
+  "grammar": ["прил. + 的 + сущ.", "глагол + 一下", "真 + прил."],
+  "words": [
+    { "id": "w2_301", "level": 2, "lesson": 3, "hanzi": "手表", "pinyin": "shǒubiǎo", "ru": "наручные часы" },
+    { "id": "w2_302", "level": 2, "lesson": 3, "hanzi": "千", "pinyin": "qiān", "ru": "тысяча" },
+    { "id": "w2_303", "level": 2, "lesson": 3, "hanzi": "报纸", "pinyin": "bàozhǐ", "ru": "газета" },
+    { "id": "w2_304", "level": 2, "lesson": 3, "hanzi": "送", "pinyin": "sòng", "ru": "дарить; провожать, доставлять" },
+    { "id": "w2_305", "level": 2, "lesson": 3, "hanzi": "一下", "pinyin": "yīxià", "ru": "немного, разок (смягчение действия)" },
+    { "id": "w2_306", "level": 2, "lesson": 3, "hanzi": "牛奶", "pinyin": "niúnǎi", "ru": "молоко" },
+    { "id": "w2_307", "level": 2, "lesson": 3, "hanzi": "房间", "pinyin": "fángjiān", "ru": "комната" },
+    { "id": "w2_308", "level": 2, "lesson": 3, "hanzi": "丈夫", "pinyin": "zhàngfu", "ru": "муж, супруг" },
+    { "id": "w2_309", "level": 2, "lesson": 3, "hanzi": "真", "pinyin": "zhēn", "ru": "действительно, по-настоящему" },
+    { "id": "w2_310", "level": 2, "lesson": 3, "hanzi": "红色", "pinyin": "hóngsè", "ru": "красный цвет" },
+    { "id": "w2_311", "level": 2, "lesson": 3, "hanzi": "左边", "pinyin": "zuǒbian", "ru": "левая сторона, слева" },
+    { "id": "w2_312", "level": 2, "lesson": 3, "hanzi": "白色", "pinyin": "báisè", "ru": "белый цвет", "tag": "life" },
+    { "id": "w2_313", "level": 2, "lesson": 3, "hanzi": "黑色", "pinyin": "hēisè", "ru": "чёрный цвет", "tag": "life" },
+    { "id": "w2_314", "level": 2, "lesson": 3, "hanzi": "客厅", "pinyin": "kètīng", "ru": "гостиная, зал", "tag": "life" },
+    { "id": "w2_315", "level": 2, "lesson": 3, "hanzi": "卧室", "pinyin": "wòshì", "ru": "спальня", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_301", "level": 2, "lesson": 3, "source": "textbook", "hanzi": "这块手表是爸爸送给我的生日礼物，要两千多块钱。", "pinyin": "Zhè kuài shǒubiǎo shì bàba sòng gěi wǒ de shēngrì lǐwù, yào liǎng qiān duō kuài qián.", "ru": "Эти наручные часы — подарок папы мне на день рождения, они стоят больше двух тысяч юаней." },
+    { "id": "s2_302", "level": 2, "lesson": 3, "source": "textbook", "hanzi": "请等一下，我丈夫正在房间里看报纸呢。", "pinyin": "Qǐng děng yīxià, wǒ zhàngfu zhèngzài fángjiān lǐ kàn bàozhǐ ne.", "ru": "Подождите минутку, мой муж сейчас читает газету в комнате." },
+    { "id": "s2_303", "level": 2, "lesson": 3, "source": "textbook", "hanzi": "桌子上的牛奶是你的吗？——不是，是王小姐的。", "pinyin": "Zhuōzi shàng de niúnǎi shì nǐ de ma? —— Bú shì, shì Wáng xiǎojiě de.", "ru": "Молоко на столе твоё? — Нет, это мисс Ван." },
+    { "id": "s2_304", "level": 2, "lesson": 3, "source": "textbook", "hanzi": "你真漂亮！你最喜欢什么颜色？——我最喜欢红色。", "pinyin": "Nǐ zhēn piàoliang! Nǐ zuì xǐhuan shénme yánsè? —— Wǒ zuì xǐhuan hóngsè.", "ru": "Ты такая красивая! Какой цвет тебе нравится больше всего? — Больше всего мне нравится красный." },
+    { "id": "s2_305", "level": 2, "lesson": 3, "source": "textbook", "hanzi": "左边那个红色的杯子是我的，右边那个白色的不是。", "pinyin": "Zuǒbian nàge hóngsè de bēizi shì wǒ de, yòubian nàge báisè de bú shì.", "ru": "Та красная чашка слева — моя, а та белая справа — нет." },
+    { "id": "s2_306", "level": 2, "lesson": 3, "source": "life", "hanzi": "你的新房间真宽敞，客厅和卧室都收拾得这么干净！", "pinyin": "Nǐ de xīn fángjiān zhēn kuānchang, kètīng hé wòshì dōu shōushi de zhème gānjìng!", "ru": "Твоя новая квартира такая просторная, и гостиная, и спальня убраны так чисто!" },
+    { "id": "s2_307", "level": 2, "lesson": 3, "source": "life", "hanzi": "麻烦帮我看一下行李，我去买两盒牛奶马上回来！", "pinyin": "Máfan bāng wǒ kàn yīxià xíngli, wǒ qù mǎi liǎng hé niúnǎi mǎshàng huílai!", "ru": "Будь добр, присмотри минутку за багажом, я сбегаю куплю две пачки молока и сразу вернусь!" },
+    { "id": "s2_308", "level": 2, "lesson": 3, "source": "life", "hanzi": "中国人结婚的时候特别喜欢穿红色的衣服，觉得很喜庆。", "pinyin": "Zhōngguórén jiéhūn de shíhou tèbié xǐhuan chuān hóngsè de yīfu, juéde hěn xǐqìng.", "ru": "Китайцы на свадьбу особенно любят надевать красную одежду — считают, что это приносит счастье и праздник." },
+    { "id": "s2_309", "level": 2, "lesson": 3, "source": "life", "hanzi": "这件黑色的外套真百搭，配什么裤子都好看！", "pinyin": "Zhè jiàn hēisè de wàitào zhēn bǎidā, pèi shénme kùzi dōu hǎokàn!", "ru": "Эта чёрная куртка ко всему подходит — с любыми брюками смотрится отлично!" },
+    { "id": "s2_310", "level": 2, "lesson": 3, "source": "life", "hanzi": "你到火车站了吗？需要我开车去送你一下吗？", "pinyin": "Nǐ dào huǒchēzhàn le ma? Xūyào wǒ kāichē qù sòng nǐ yīxià ma?", "ru": "Ты уже на вокзале? Нужно, чтобы я подвёз тебя на машине?" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l3_d1",
+      "level": "2",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王小姐，你手上的手表真漂亮！是新买的吗？", "pinyin": "Wáng xiǎojiě, nǐ shǒushàng de shǒubiǎo zhēn piàoliang! Shì xīn mǎi de ma?", "ru": "Мисс Ван, часы у вас на руке такие красивые! Новые купили?" },
+        { "speaker": "B", "hanzi": "谢谢！不是我自己买的，是我丈夫昨天送给我的生日礼物。", "pinyin": "Xièxie! Bú shì wǒ zìjǐ mǎi de, shì wǒ zhàngfu zuótiān sòng gěi wǒ de shēngrì lǐwù.", "ru": "Спасибо! Я купила их не сама, это муж вчера подарил мне на день рождения." },
+        { "speaker": "A", "hanzi": "白色的表带真好看，应该不便宜吧？", "pinyin": "Báisè de biǎodài zhēn hǎokàn, yīnggāi bù piányi ba?", "ru": "Белый ремешок смотрится просто чудесно, наверное, недешёвые?" },
+        { "speaker": "B", "hanzi": "听说要三千多块钱呢！", "pinyin": "Tīngshuō yào sān qiān duō kuài qián ne!", "ru": "Говорят, стоят больше трёх тысяч юаней!" }
+      ],
+      "question": "Откуда у мисс Ван эти наручные часы?",
+      "options": ["Муж подарил ей на день рождения", "Она сама купила их в магазине", "Подруга привезла из Пекина"],
+      "correct": 0,
+      "note": "Мисс Ван ответила: «是我丈夫昨天送给我的生日礼物» — муж подарил ей на день рождения."
+    },
+    {
+      "id": "st_2_l3_d2",
+      "level": "2",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "喂，李明，我在你家楼下了，你现在方便下来一下吗？", "pinyin": "Wèi, Lǐ Míng, wǒ zài nǐ jiā lóuxià le, nǐ xiànzài fāngbiàn xiàlai yīxià ma?", "ru": "Алло, Ли Мин, я у твоего подъезда, тебе удобно сейчас спуститься на минутку?" },
+        { "speaker": "B", "hanzi": "稍等一下！我爸爸正在客厅看报纸呢，我跟他说一声马上就下去。", "pinyin": "Shāo děng yīxià! Wǒ bàba zhèngzài kètīng kàn bàozhǐ ne, wǒ gēn tā shuō yī shēng mǎshàng jiù xiàqù.", "ru": "Подожди минутку! Папа как раз читает газету в гостиной, я предупрежу его и сразу спущусь." }
+      ],
+      "question": "Что сейчас делает папа Ли Мина?",
+      "options": ["Читает газету в гостиной (在客厅看报纸)", "Спит в спальне", "Пьёт молоко на кухне"],
+      "correct": 0,
+      "note": "Ли Мин сказал: «我爸爸正在客厅看报纸呢» — папа читает газету в гостиной."
+    },
+    {
+      "id": "st_2_l3_d3",
+      "level": "2",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "桌子上有两杯喝的，左边那杯是茶，右边那杯是牛奶，你想喝哪杯？", "pinyin": "Zhuōzi shàng yǒu liǎng bēi hē de, zuǒbian nà bēi shì chá, yòubian nà bēi shì niúnǎi, nǐ xiǎng hē nǎ bēi?", "ru": "На столе два стакана: слева — чай, справа — молоко, какой ты хочешь выпить?" },
+        { "speaker": "B", "hanzi": "我想喝右边那杯牛奶，谢谢！", "pinyin": "Wǒ xiǎng hē yòubian nà bēi niúnǎi, xièxie!", "ru": "Я хочу выпить молоко, которое справа, спасибо!" }
+      ],
+      "question": "Что хочет выпить второй собеседник?",
+      "options": ["Молоко справа (右边那杯牛奶)", "Чай слева", "Кофе"],
+      "correct": 0,
+      "note": "Он выбрал: «我想喝右边那杯牛奶» — молоко справа."
+    },
+    {
+      "id": "st_2_l3_t1",
+      "level": "2",
+      "lesson": 3,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "这是我和丈夫的新家。我们的客厅很大，里面有一张白色的桌子和几把黑色的椅子。左边是我的卧室，右边是书房。每天早上我都在客厅喝一杯牛奶、看一会儿报纸，感觉生活真幸福！", "pinyin": "Zhè shì wǒ hé zhàngfu de xīn jiā. Wǒmen de kètīng hěn dà, lǐmiàn yǒu yī zhāng báisè de zhuōzi hé jǐ bǎ hēisè de yǐzi. Zuǒbian shì wǒ de wòshì, yòubian shì shūfáng. Měitiān zǎoshang wǒ dōu zài kètīng hē yī bēi niúnǎi, kàn yīhuìr bàozhǐ, gǎnjué shēnghuó zhēn xìngfú!", "ru": "Это наш с мужем новый дом. У нас очень большая гостиная, внутри стоит белый стол и несколько чёрных стульев. Слева — моя спальня, справа — кабинет. Каждое утро я пью в гостиной стакан молока и немного читаю газету — чувствую, что жизнь по-настоящему счастливая!" }
+      ],
+      "question": "Что находится слева в новом доме рассказчицы?",
+      "options": ["Спальня (卧室)", "Кабинет (书房)", "Кухня"],
+      "correct": 0,
+      "note": "В тексте сказано: «左边是我的卧室，右边是书房» — слева спальня."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "level": 2,
+  "lesson": 1,
+  "title": "Урок 1. Путешествия, сезоны и спорт",
+  "grammar": ["觉得", "最 + прил.", "为什么 / 因为"],
+  "words": [
+    { "id": "w2_101", "level": 2, "lesson": 1, "hanzi": "旅游", "pinyin": "lǚyóu", "ru": "путешествовать, туризм" },
+    { "id": "w2_102", "level": 2, "lesson": 1, "hanzi": "觉得", "pinyin": "juéde", "ru": "считать, чувствовать, казаться" },
+    { "id": "w2_103", "level": 2, "lesson": 1, "hanzi": "最", "pinyin": "zuì", "ru": "самый, наиболее" },
+    { "id": "w2_104", "level": 2, "lesson": 1, "hanzi": "为什么", "pinyin": "wèishénme", "ru": "почему, зачем" },
+    { "id": "w2_105", "level": 2, "lesson": 1, "hanzi": "运动", "pinyin": "yùndòng", "ru": "спорт, двигаться" },
+    { "id": "w2_106", "level": 2, "lesson": 1, "hanzi": "踢足球", "pinyin": "tī zúqiú", "ru": "играть в футбол" },
+    { "id": "w2_107", "level": 2, "lesson": 1, "hanzi": "新", "pinyin": "xīn", "ru": "новый" },
+    { "id": "w2_108", "level": 2, "lesson": 1, "hanzi": "它", "pinyin": "tā", "ru": "оно (о животных и предметах)" },
+    { "id": "w2_109", "level": 2, "lesson": 1, "hanzi": "眼睛", "pinyin": "yǎnjing", "ru": "глаз, глаза" },
+    { "id": "w2_110", "level": 2, "lesson": 1, "hanzi": "因为", "pinyin": "yīnwèi", "ru": "потому что" },
+    { "id": "w2_111", "level": 2, "lesson": 1, "hanzi": "所以", "pinyin": "suǒyǐ", "ru": "поэтому" },
+    { "id": "w2_112", "level": 2, "lesson": 1, "hanzi": "季节", "pinyin": "jìjié", "ru": "время года, сезон", "tag": "life" },
+    { "id": "w2_113", "level": 2, "lesson": 1, "hanzi": "风景", "pinyin": "fēngjǐng", "ru": "пейзаж, вид", "tag": "life" },
+    { "id": "w2_114", "level": 2, "lesson": 1, "hanzi": "篮球", "pinyin": "lánqiú", "ru": "баскетбол", "tag": "life" },
+    { "id": "w2_115", "level": 2, "lesson": 1, "hanzi": "比赛", "pinyin": "bǐsài", "ru": "соревнование, матч", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_101", "level": 2, "lesson": 1, "source": "textbook", "hanzi": "九月去北京旅游最好，因为那时候天气不冷也不热。", "pinyin": "Jiǔ yuè qù Běijīng lǚyóu zuì hǎo, yīnwèi nà shíhou tiānqì bù lěng yě bú rè.", "ru": "Лучше всего ехать путешествовать в Пекин в сентябре, потому что в это время ни холодно, ни жарко." },
+    { "id": "s2_102", "level": 2, "lesson": 1, "source": "textbook", "hanzi": "你最喜欢什么运动？——我最喜欢踢足球。", "pinyin": "Nǐ zuì xǐhuan shénme yùndòng? —— Wǒ zuì xǐhuan tī zúqiú.", "ru": "Какой вид спорта тебе нравится больше всего? — Больше всего я люблю играть в футбол." },
+    { "id": "s2_103", "level": 2, "lesson": 1, "source": "textbook", "hanzi": "你为什么不喜欢夏天？——因为夏天太热了！", "pinyin": "Nǐ wèishénme bù xǐhuan xiàtiān? —— Yīnwèi xiàtiān tài rè le!", "ru": "Почему тебе не нравится лето? — Потому что летом слишком жарко!" },
+    { "id": "s2_104", "level": 2, "lesson": 1, "source": "textbook", "hanzi": "这是我新买的小猫，它的眼睛真漂亮！", "pinyin": "Zhè shì wǒ xīn mǎi de xiǎo māo, tā de yǎnjing zhēn piàoliang!", "ru": "Это мой новый котёнок, у него такие красивые глаза!" },
+    { "id": "s2_105", "level": 2, "lesson": 1, "source": "textbook", "hanzi": "我觉得这件新衣服非常漂亮，也很适合你。", "pinyin": "Wǒ juéde zhè jiàn xīn yīfu fēicháng piàoliang, yě hěn shìhé nǐ.", "ru": "Я считаю, что эта новая одежда очень красивая и тебе очень идёт." },
+    { "id": "s2_106", "level": 2, "lesson": 1, "source": "life", "hanzi": "你觉得中国哪个季节风景最美？——我觉得秋天最美！", "pinyin": "Nǐ juéde Zhōngguó nǎge jìjié fēngjǐng zuì měi? —— Wǒ juéde qiūtiān zuì měi!", "ru": "Как думаешь, в какое время года в Китае самые красивые пейзажи? — Мне кажется, осенью!" },
+    { "id": "s2_107", "level": 2, "lesson": 1, "source": "life", "hanzi": "今晚有中国队的足球比赛，咱们一起看吧！", "pinyin": "Jīnwǎn yǒu Zhōngguóduì de zúqiú bǐsài, zánmen yīqǐ kàn ba!", "ru": "Сегодня вечером футбольный матч китайской сборной, давай посмотрим вместе!" },
+    { "id": "s2_108", "level": 2, "lesson": 1, "source": "life", "hanzi": "我每天看电脑时间太长，所以眼睛有点儿累。", "pinyin": "Wǒ měitiān kàn diànnǎo shíjiān tài cháng, suǒyǐ yǎnjing yǒudiǎnr lèi.", "ru": "Я каждый день слишком долго смотрю в компьютер, поэтому глаза немного устают." },
+    { "id": "s2_109", "level": 2, "lesson": 1, "source": "life", "hanzi": "周末下午我们经常去学校操场打篮球，出出汗特别舒服！", "pinyin": "Zhōumò xiàwǔ wǒmen jīngcháng qù xuéxiào cāochǎng dǎ lánqiú, chūchu hàn tèbié shūfu!", "ru": "По выходным после обеда мы часто ходим на университетскую площадку играть в баскетбол — пропотеешь, и сразу так хорошо!" },
+    { "id": "s2_110", "level": 2, "lesson": 1, "source": "life", "hanzi": "这条山路的风景太绝了，快拿手机拍几张照片！", "pinyin": "Zhè tiáo shānlù de fēngjǐng tài jué le, kuài ná shǒujī pāi jǐ zhāng zhàopiàn!", "ru": "Пейзаж на этой горной тропе просто потрясающий, скорее бери телефон, сделаем пару фото!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l1_d1",
+      "level": "2",
+      "lesson": 1,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，你什么时候去北京旅游？", "pinyin": "Dàwèi, nǐ shénme shíhou qù Běijīng lǚyóu?", "ru": "Дэвид, когда ты поедешь путешествовать в Пекин?" },
+        { "speaker": "B", "hanzi": "我想九月去。我觉得九月北京的天气最好，不冷也不热。", "pinyin": "Wǒ xiǎng jiǔ yuè qù. Wǒ juéde jiǔ yuè Běijīng de tiānqì zuì hǎo, bù lěng yě bú rè.", "ru": "Я хочу поехать в сентябре. Считаю, что в сентябре в Пекине лучшая погода — ни холодно, ни жарко." },
+        { "speaker": "A", "hanzi": "那太好了，九月那儿的风景也很漂亮！", "pinyin": "Nà tài hǎo le, jiǔ yuè nàr de fēngjǐng yě hěn piàoliang!", "ru": "Тогда отлично, в сентябре там и пейзажи очень красивые!" }
+      ],
+      "question": "Почему Дэвид хочет поехать в Пекин именно в сентябре?",
+      "options": ["Потому что в сентябре там лучшая погода", "Потому что в сентябре самые дешёвые билеты", "Потому что в сентябре там начинается учебный год"],
+      "correct": 0,
+      "note": "Дэвид сказал: «我觉得九月北京的天气最好，不冷也不热»."
+    },
+    {
+      "id": "st_2_l1_d2",
+      "level": "2",
+      "lesson": 1,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "王明，这周六下午你有空吗？我们班要和留学生班踢足球比赛！", "pinyin": "Wáng Míng, zhè zhōuliù xiàwǔ nǐ yǒu kòng ma? Wǒmen bān yào hé liúxuéshēng bān tī zúqiú bǐsài!", "ru": "Ван Мин, ты свободен в эту субботу после обеда? У нашей группы будет футбольный матч со сборной иностранных студентов!" },
+        { "speaker": "B", "hanzi": "太棒了！我最喜欢踢足球了，周六下午我一定去参加！", "pinyin": "Tài bàng le! Wǒ zuì xǐhuan tī zúqiú le, zhōuliù xiàwǔ wǒ yīdìng qù cānjiā!", "ru": "Супер! Я больше всего люблю играть в футбол, в субботу после обеда обязательно приду участвовать!" }
+      ],
+      "question": "Какой матч состоится в субботу после обеда?",
+      "options": ["Футбольный матч (踢足球比赛)", "Баскетбольный матч", "Соревнования по плаванию"],
+      "correct": 0,
+      "note": "В диалоге сказано: «我们班要和留学生班踢足球比赛»."
+    },
+    {
+      "id": "st_2_l1_d3",
+      "level": "2",
+      "lesson": 1,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "你看，这是我新买的小狗，怎么样？", "pinyin": "Nǐ kàn, zhè shì wǒ xīn mǎi de xiǎo gǒu, zěnmeyàng?", "ru": "Посмотри, это мой новый щенок, как тебе?" },
+        { "speaker": "B", "hanzi": "真可爱！它的眼睛大大的，黑黑的，非常漂亮！", "pinyin": "Zhēn kě'ài! Tā de yǎnjing dàdà de, hēihēi de, fēicháng piàoliang!", "ru": "Такой милый! У него большие чёрные глаза, очень красивый!" }
+      ],
+      "question": "Что собеседник B отметил у нового щенка?",
+      "options": ["Его большие красивые глаза (它的眼睛)", "Его длинный хвост", "Его громкий лай"],
+      "correct": 0,
+      "note": "Собеседник сказал: «它的眼睛大大的，黑黑的，非常漂亮»."
+    },
+    {
+      "id": "st_2_l1_t1",
+      "level": "2",
+      "lesson": 1,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "每个人喜欢的季节都不一样。我最喜欢秋天，因为秋天天气最舒服，不冷也不热，而且很多地方的风景都非常美，最适合出去旅游。周末我还喜欢和朋友一起去踢足球、打篮球，多运动身体才会更健康！", "pinyin": "Měi gè rén xǐhuan de jìjié dōu bù yīyàng. Wǒ zuì xǐhuan qiūtiān, yīnwèi qiūtiān tiānqì zuì shūfu, bù lěng yě bú rè, érqiě hěn duō dìfang de fēngjǐng dōu fēicháng měi, zuì shìhé chūqù lǚyóu. Zhōumò wǒ hái xǐhuan hé péngyou yīqǐ qù tī zúqiú, dǎ lánqiú, duō yùndòng shēntǐ cái huì gèng jiànkāng!", "ru": "Каждому нравится своё время года. Я больше всего люблю осень, потому что осенью самая комфортная погода: ни холодно, ни жарко, к тому же во многих местах очень красивые пейзажи, идеально для путешествий. На выходных я ещё люблю играть с друзьями в футбол и баскетбол — больше спорта, и здоровье будет ещё крепче!" }
+      ],
+      "question": "Почему рассказчик больше всего любит осень?",
+      "options": ["Комфортная погода и красивые пейзажи для путешествий", "Осенью чаще всего идут дожди", "Осенью самые длинные каникулы"],
+      "correct": 0,
+      "note": "В тексте указано: «因为秋天天气最舒服...而且很多地方的风景都非常美，最适合出去旅游»."
+    }
+  ]
+}

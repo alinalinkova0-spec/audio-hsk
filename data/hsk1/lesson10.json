@@ -1,0 +1,98 @@
+{
+  "level": 1,
+  "lesson": 10,
+  "title": "Урок 10. Действия сейчас и звонки",
+  "grammar": ["在 + глагол", "给……打电话", "吧"],
+  "words": [
+    { "id": "w1001", "level": 1, "lesson": 10, "hanzi": "喂", "pinyin": "wéi", "ru": "алло, эй" },
+    { "id": "w1002", "level": 1, "lesson": 10, "hanzi": "也", "pinyin": "yě", "ru": "тоже, также" },
+    { "id": "w1003", "level": 1, "lesson": 10, "hanzi": "学习", "pinyin": "xuéxí", "ru": "учиться, изучать" },
+    { "id": "w1004", "level": 1, "lesson": 10, "hanzi": "上午", "pinyin": "shàngwǔ", "ru": "утро, до обеда" },
+    { "id": "w1005", "level": 1, "lesson": 10, "hanzi": "睡觉", "pinyin": "shuìjiào", "ru": "спать, ложиться спать" },
+    { "id": "w1006", "level": 1, "lesson": 10, "hanzi": "电视", "pinyin": "diànshì", "ru": "телевизор" },
+    { "id": "w1007", "level": 1, "lesson": 10, "hanzi": "喜欢", "pinyin": "xǐhuan", "ru": "нравиться, любить" },
+    { "id": "w1008", "level": 1, "lesson": 10, "hanzi": "给", "pinyin": "gěi", "ru": "давать; для, кому (предлог)" },
+    { "id": "w1009", "level": 1, "lesson": 10, "hanzi": "打电话", "pinyin": "dǎ diànhuà", "ru": "звонить по телефону" },
+    { "id": "w1010", "level": 1, "lesson": 10, "hanzi": "吧", "pinyin": "ba", "ru": "частица предложения/побуждения" },
+    { "id": "w1011", "level": 1, "lesson": 10, "hanzi": "手机", "pinyin": "shǒujī", "ru": "мобильный телефон", "tag": "life" },
+    { "id": "w1012", "level": 1, "lesson": 10, "hanzi": "忙", "pinyin": "máng", "ru": "занятой, спешить", "tag": "life" },
+    { "id": "w1013", "level": 1, "lesson": 10, "hanzi": "音乐", "pinyin": "yīnyuè", "ru": "музыка", "tag": "life" },
+    { "id": "w1014", "level": 1, "lesson": 10, "hanzi": "休息", "pinyin": "xiūxi", "ru": "отдыхать", "tag": "life" },
+    { "id": "w1015", "level": 1, "lesson": 10, "hanzi": "发微信", "pinyin": "fā Wēixìn", "ru": "отправить сообщение в WeChat", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s1001", "level": 1, "lesson": 10, "source": "textbook", "hanzi": "喂，你在做什么呢？——我在看书呢。", "pinyin": "Wéi, nǐ zài zuò shénme ne? —— Wǒ zài kàn shū ne.", "ru": "Алло, что ты сейчас делаешь? — Я читаю книгу." },
+    { "id": "s1002", "level": 1, "lesson": 10, "source": "textbook", "hanzi": "大卫不在家，他也在学校学习呢。", "pinyin": "Dàwèi bú zài jiā, tā yě zài xuéxiào xuéxí ne.", "ru": "Дэвида нет дома, он тоже учится в школе." },
+    { "id": "s1003", "level": 1, "lesson": 10, "source": "textbook", "hanzi": "昨天上午你在做什么？——我在睡觉呢。", "pinyin": "Zuótiān shàngwǔ nǐ zài zuò shénme? —— Wǒ zài shuìjiào ne.", "ru": "Что ты делал вчера утром до обеда? — Я спал." },
+    { "id": "s1004", "level": 1, "lesson": 10, "source": "textbook", "hanzi": "我喜欢看电视，不喜欢看电影。", "pinyin": "Wǒ xǐhuan kàn diànshì, bù xǐhuan kàn diànyǐng.", "ru": "Мне нравится смотреть телевизор, не нравится ходить в кино." },
+    { "id": "s1005", "level": 1, "lesson": 10, "source": "textbook", "hanzi": "他正在工作呢，你下午给他打电话吧！", "pinyin": "Tā zhèngzài gōngzuò ne, nǐ xiàwǔ gěi tā dǎ diànhuà ba!", "ru": "Он сейчас работает, позвони ему после обеда!" },
+    { "id": "s1006", "level": 1, "lesson": 10, "source": "life", "hanzi": "不好意思，刚才我在忙，没听见手机响！", "pinyin": "Bù hǎoyìsi, gāngcái wǒ zài máng, méi tīngjiàn shǒujī xiǎng!", "ru": "Извини, я только что был занят и не слышал, как звонил телефон!" },
+    { "id": "s1007", "level": 1, "lesson": 10, "source": "life", "hanzi": "现在太晚了，别给他打电话了，发微信吧！", "pinyin": "Xiànzài tài wǎn le, bié gěi tā dǎ diànhuà le, fā Wēixìn ba!", "ru": "Сейчас слишком поздно, не звони ему, лучше напиши в WeChat!" },
+    { "id": "s1008", "level": 1, "lesson": 10, "source": "life", "hanzi": "我学习累的时候，喜欢听一会儿音乐休息一下。", "pinyin": "Wǒ xuéxí lèi de shíhou, xǐhuan tīng yīhuìr yīnyuè xiūxi yīxià.", "ru": "Когда я устаю от учёбы, люблю немного послушать музыку и отдохнуть." },
+    { "id": "s1009", "level": 1, "lesson": 10, "source": "life", "hanzi": "喂，请问是李老师吗？——是我，请讲！", "pinyin": "Wéi, qǐngwèn shì Lǐ lǎoshī ma? —— Shì wǒ, qǐng jiǎng!", "ru": "Алло, скажите, пожалуйста, это учитель Ли? — Да, это я, говорите!" },
+    { "id": "s1010", "level": 1, "lesson": 10, "source": "life", "hanzi": "你忙完以后给我回个电话吧！", "pinyin": "Nǐ máng wán yǐhòu gěi wǒ huí gè diànhuà ba!", "ru": "Как освободишься, перезвони мне, ладно!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l10_d1",
+      "level": "1",
+      "lesson": 10,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "喂，你好！请问王朋在家吗？", "pinyin": "Wéi, nǐ hǎo! Qǐngwèn Wáng Péng zài jiā ma?", "ru": "Алло, здравствуйте! Скажите, пожалуйста, Ван Пэн дома?" },
+        { "speaker": "B", "hanzi": "他不在家，他上午去学校学习了。你下午给他打电话吧！", "pinyin": "Tā bú zài jiā, tā shàngwǔ qù xuéxiào xuéxí le. Nǐ xiàwǔ gěi tā dǎ diànhuà ba!", "ru": "Его нет дома, он утром ушёл учиться в школу. Позвони ему после обеда!" },
+        { "speaker": "A", "hanzi": "好的，谢谢您，再见！", "pinyin": "Hǎo de, xièxie nín, zàijiàn!", "ru": "Хорошо, спасибо вам, до свидания!" }
+      ],
+      "question": "Где сейчас находится Ван Пэн?",
+      "options": ["Учится в школе (在学校学习)", "Спит дома (在家睡觉)", "Смотрит телевизор"],
+      "correct": 0,
+      "note": "В диалоге сказали: «他上午去学校学习了» — он утром ушёл учиться в школу."
+    },
+    {
+      "id": "st_1_l10_d2",
+      "level": "1",
+      "lesson": 10,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "安娜，我上午给你打电话，你怎么没接呀？", "pinyin": "Ānnà, wǒ shàngwǔ gěi nǐ dǎ diànhuà, nǐ zěnme méi jiē ya?", "ru": "Анна, я звонил тебе до обеда, почему ты не взяла трубку?" },
+        { "speaker": "B", "hanzi": "不好意思！昨天我睡得很晚，今天上午一直在睡觉，手机也没听见。", "pinyin": "Bù hǎoyìsi! Zuótiān wǒ shuì de hěn wǎn, jīntiān shàngwǔ yīzhí zài shuìjiào, shǒujī yě méi tīngjiàn.", "ru": "Извини! Вчера я легла очень поздно, сегодня всё утро спала и даже телефон не слышала." }
+      ],
+      "question": "Почему Анна не ответила на утренний звонок?",
+      "options": ["Она спала (一直在睡觉)", "Она была в школе на уроке", "Она смотрела фильм"],
+      "correct": 0,
+      "note": "Анна объяснила: «今天上午一直在睡觉» — сегодня утром она всё время спала."
+    },
+    {
+      "id": "st_1_l10_d3",
+      "level": "1",
+      "lesson": 10,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "你晚上在家喜欢做什么？", "pinyin": "Nǐ wǎnshang zài jiā xǐhuan zuò shénme?", "ru": "Что ты любишь делать дома по вечерам?" },
+        { "speaker": "B", "hanzi": "我喜欢看电视，有时候也听听音乐。你呢？", "pinyin": "Wǒ xǐhuan kàn diànshì, yǒushíhou yě tīngting yīnyuè. Nǐ ne?", "ru": "Я люблю смотреть телевизор, иногда ещё слушаю музыку. А ты?" },
+        { "speaker": "A", "hanzi": "我喜欢看书，不喜欢看电视。", "pinyin": "Wǒ xǐhuan kàn shū, bù xǐhuan kàn diànshì.", "ru": "Я люблю читать книги, не люблю смотреть телевизор." }
+      ],
+      "question": "Что любит делать первый собеседник (A) по вечерам?",
+      "options": ["Читать книги (看书)", "Смотреть телевизор (看电视)", "Звонить друзьям"],
+      "correct": 0,
+      "note": "Собеседник A сказал: «我喜欢看书，不喜欢看电视» — любит читать книги."
+    },
+    {
+      "id": "st_1_l10_t1",
+      "level": "1",
+      "lesson": 10,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "在中国，大家平时联系朋友很少直接打电话，一般都用手机发微信。如果你有急事，可以先发微信问对方现在忙不忙，然后再打电话吧！", "pinyin": "Zài Zhōngguó, dàjiā píngshí liánxì péngyou hěn shǎo zhíjiē dǎ diànhuà, yībān dōu yòng shǒujī fā Wēixìn. Rúguǒ nǐ yǒu jíshì, kěyǐ xiān fā Wēixìn wèn duìfāng xiànzài máng bù máng, ránhòu zài dǎ diànhuà ba!", "ru": "В Китае люди редко звонят друзьям напрямую без предупреждения — обычно все пишут сообщения в WeChat с телефона. Если у тебя срочное дело, лучше сначала написать в WeChat и спросить, занят ли человек сейчас, а уже потом звонить!" }
+      ],
+      "question": "Как в Китае обычно связываются с друзьями?",
+      "options": ["Отправляют сообщение в WeChat (发微信)", "Сразу звонят без предупреждения", "Пишут бумажные письма"],
+      "correct": 0,
+      "note": "В тексте сказано: «一般都用手机发微信» — обычно отправляют сообщения в WeChat."
+    }
+  ]
+}

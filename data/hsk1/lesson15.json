@@ -1,0 +1,97 @@
+{
+  "level": 1,
+  "lesson": 15,
+  "title": "Урок 15. Планы, поздравления и итоги HSK 1",
+  "grammar": ["要 + глагол", "希望", "生日快乐"],
+  "words": [
+    { "id": "w1501", "level": 1, "lesson": 15, "hanzi": "要", "pinyin": "yào", "ru": "хотеть, собираться, нужно" },
+    { "id": "w1502", "level": 1, "lesson": 15, "hanzi": "希望", "pinyin": "xīwàng", "ru": "надеяться, желание" },
+    { "id": "w1503", "level": 1, "lesson": 15, "hanzi": "快乐", "pinyin": "kuàilè", "ru": "счастливый, весёлый, радостный" },
+    { "id": "w1504", "level": 1, "lesson": 15, "hanzi": "生日", "pinyin": "shēngrì", "ru": "день рождения" },
+    { "id": "w1505", "level": 1, "lesson": 15, "hanzi": "礼物", "pinyin": "lǐwù", "ru": "подарок" },
+    { "id": "w1506", "level": 1, "lesson": 15, "hanzi": "欢迎", "pinyin": "huānyíng", "ru": "приветствовать, добро пожаловать" },
+    { "id": "w1507", "level": 1, "lesson": 15, "hanzi": "大家", "pinyin": "dàjiā", "ru": "все, вы все" },
+    { "id": "w1508", "level": 1, "lesson": 15, "hanzi": "非常", "pinyin": "fēicháng", "ru": "очень, чрезвычайно" },
+    { "id": "w1509", "level": 1, "lesson": 15, "hanzi": "明白", "pinyin": "míngbai", "ru": "понимать, ясный" },
+    { "id": "w1510", "level": 1, "lesson": 15, "hanzi": "问题", "pinyin": "wèntí", "ru": "вопрос, проблема" },
+    { "id": "w1511", "level": 1, "lesson": 15, "hanzi": "祝", "pinyin": "zhù", "ru": "желать, поздравлять", "tag": "life" },
+    { "id": "w1512", "level": 1, "lesson": 15, "hanzi": "没问题", "pinyin": "méi wèntí", "ru": "без проблем, нет вопросов", "tag": "life" },
+    { "id": "w1513", "level": 1, "lesson": 15, "hanzi": "聚会", "pinyin": "jùhuì", "ru": "встреча друзей, вечеринка", "tag": "life" },
+    { "id": "w1514", "level": 1, "lesson": 15, "hanzi": "开心", "pinyin": "kāixīn", "ru": "радостный, весёлый", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s1501", "level": 1, "lesson": 15, "source": "textbook", "hanzi": "明天是王朋的生日，我要去商店给他买一份礼物。", "pinyin": "Míngtiān shì Wáng Péng de shēngrì, wǒ yào qù shāngdiàn gěi tā mǎi yī fèn lǐwù.", "ru": "Завтра день рождения Ван Пэна, я собираюсь пойти в магазин купить ему подарок." },
+    { "id": "s1502", "level": 1, "lesson": 15, "source": "textbook", "hanzi": "祝你生日快乐！希望你每天都开心！", "pinyin": "Zhù nǐ shēngrì kuàilè! Xīwàng nǐ měitiān dōu kāixīn!", "ru": "С днём рождения! Желаю тебе радоваться каждый день!" },
+    { "id": "s1503", "level": 1, "lesson": 15, "source": "textbook", "hanzi": "欢迎大家来中国学习汉语！", "pinyin": "Huānyíng dàjiā lái Zhōngguó xuéxí Hànyǔ!", "ru": "Добро пожаловать всем в Китай изучать китайский язык!" },
+    { "id": "s1504", "level": 1, "lesson": 15, "source": "textbook", "hanzi": "老师说的话你听明白了吗？——我听明白了，没有问题！", "pinyin": "Lǎoshī shuō de huà nǐ tīng míngbai le ma? —— Wǒ tīng míngbai le, méiyǒu wèntí!", "ru": "Ты понял то, что сказал учитель? — Я всё понял, вопросов нет!" },
+    { "id": "s1505", "level": 1, "lesson": 15, "source": "textbook", "hanzi": "这个礼物非常漂亮，我非常喜欢！", "pinyin": "Zhège lǐwù fēicháng piàoliang, wǒ fēicháng xǐhuan!", "ru": "Этот подарок чрезвычайно красивый, мне он очень нравится!" },
+    { "id": "s1506", "level": 1, "lesson": 15, "source": "life", "hanzi": "你能帮我一下吗？——没问题，包在我身上！", "pinyin": "Nǐ néng bāng wǒ yīxià ma? —— Méi wèntí, bāo zài wǒ shēnshang!", "ru": "Можешь мне немного помочь? — Без проблем, положись на меня!" },
+    { "id": "s1507", "level": 1, "lesson": 15, "source": "life", "hanzi": "今晚我们有个生日聚会，大家一起吃饭、唱歌吧！", "pinyin": "Jīnwǎn wǒmen yǒu gè shēngrì jùhuì, dàjiā yīqǐ chīfàn, chànggē ba!", "ru": "Сегодня вечером у нас вечеринка в честь дня рождения, давайте все вместе поужинаем и попоём!" },
+    { "id": "s1508", "level": 1, "lesson": 15, "source": "life", "hanzi": "希望今年大家身体都健康，工作学习顺利！", "pinyin": "Xīwàng jīnnián dàjiā shēntǐ dōu jiànkāng, gōngzuò xuéxí shùnlì!", "ru": "Желаю, чтобы в этом году все были здоровы, а в работе и учёбе всё шло гладко!" },
+    { "id": "s1509", "level": 1, "lesson": 15, "source": "life", "hanzi": "不好意思，我没听明白，您可以再说一遍吗？", "pinyin": "Bù hǎoyìsi, wǒ méi tīng míngbai, nín kěyǐ zài shuō yī biàn ma?", "ru": "Извините, я не расслышал и не понял, не могли бы вы повторить ещё раз?" },
+    { "id": "s1510", "level": 1, "lesson": 15, "source": "life", "hanzi": "太棒了，你已经学完HSK一级的所有课程了，继续加油！", "pinyin": "Tài bàng le, nǐ yǐjīng xué wán HSK yī jí de suǒyǒu kèchéng le, jìxù jiāyóu!", "ru": "Потрясающе, ты уже прошёл все уроки уровня HSK 1, так держать!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l15_d1",
+      "level": "1",
+      "lesson": 15,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "林娜，明天是你的生日吗？", "pinyin": "Lín Nà, míngtiān shì nǐ de shēngrì ma?", "ru": "Линна, завтра твой день рождения?" },
+        { "speaker": "B", "hanzi": "是啊！明天晚上我想在家里办一个小聚会，欢迎大家来玩！", "pinyin": "Shì a! Míngtiān wǎnshang wǒ xiǎng zài jiālǐ bàn yī gè xiǎo jùhuì, huānyíng dàjiā lái wán!", "ru": "Да! Завтра вечером я хочу устроить дома небольшую вечеринку, буду рада видеть всех в гостях!" },
+        { "speaker": "A", "hanzi": "太好了！祝你生日快乐，明天我一定去！", "pinyin": "Tài hǎo le! Zhù nǐ shēngrì kuàilè, míngtiān wǒ yīdìng qù!", "ru": "Здорово! С наступающим днём рождения, завтра я обязательно приду!" }
+      ],
+      "question": "Где Линна хочет устроить вечеринку в честь дня рождения?",
+      "options": ["У себя дома (在家里)", "В кафе", "В университете"],
+      "correct": 0,
+      "note": "Линна сказала: «明天晚上我想在家里办一个小聚会» — хочет устроить вечеринку дома."
+    },
+    {
+      "id": "st_1_l15_d2",
+      "level": "1",
+      "lesson": 15,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，今天老师讲的语法你听明白了吗？", "pinyin": "Dàwèi, jīntiān lǎoshī jiǎng de yǔfǎ nǐ tīng míngbai le ma?", "ru": "Дэвид, ты понял грамматику, которую сегодня объяснял учитель?" },
+        { "speaker": "B", "hanzi": "前面都听明白了，只有一个地方还有点儿小问题。下午你能帮我看看吗？", "pinyin": "Qiánmian dōu tīng míngbai le, zhǐ yǒu yī gè dìfang hái yǒudiǎnr xiǎo wèntí. Xiàwǔ nǐ néng bāng wǒ kànkan ma?", "ru": "В начале всё понял, только в одном месте остался небольшой вопрос. Можешь после обеда помочь мне разобраться?" },
+        { "speaker": "A", "hanzi": "没问题！下午三点我们在图书馆见面吧。", "pinyin": "Méi wèntí! Xiàwǔ sān diǎn wǒmen zài túshūguǎn jiànmiàn ba.", "ru": "Без проблем! Давай встретимся в библиотеке в три часа дня." }
+      ],
+      "question": "Что ответил собеседник A на просьбу Дэвида о помощи?",
+      "options": ["Без проблем (没问题)", "Сказал, что он сегодня занят", "Предложил спросить другого учителя"],
+      "correct": 0,
+      "note": "Собеседник A ответил: «没问题！» — «Без проблем!»."
+    },
+    {
+      "id": "st_1_l15_d3",
+      "level": "1",
+      "lesson": 15,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王明，这是大家送给你的生日礼物，快打开看看吧！", "pinyin": "Wáng Míng, zhè shì dàjiā sòng gěi nǐ de shēngrì lǐwù, kuài dǎkāi kànkan ba!", "ru": "Ван Мин, это подарок на день рождения от всех нас, скорее открой посмотри!" },
+        { "speaker": "B", "hanzi": "哇，是一本这么漂亮的汉语书！非常谢谢大家，我非常开心！", "pinyin": "Wa, shì yī běn zhème piàoliang de Hànyǔ shū! Fēicháng xièxie dàjiā, wǒ fēicháng kāixīn!", "ru": "Вау, какая красивая книга по китайскому языку! Огромное спасибо всем, я невероятно рад!" }
+      ],
+      "question": "Что подарили Ван Мину на день рождения?",
+      "options": ["Красивую книгу по китайскому языку", "Новый телефон", "Чашку для чая"],
+      "correct": 0,
+      "note": "Ван Мин сказал: «是一本这么漂亮的汉语书» — красивая книга по китайскому языку."
+    },
+    {
+      "id": "st_1_l15_t1",
+      "level": "1",
+      "lesson": 15,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "大家好！欢迎大家来到汉语学习班。在这里，大家可以一起听汉语、说汉语、交朋友。如果学习中遇到什么问题，随时问老师，大家都会热情帮助你。希望大家学习快乐，早日通过HSK考试！", "pinyin": "Dàjiā hǎo! Huānyíng dàjiā lái dào Hànyǔ xuéxíbān. Zài zhèlǐ, dàjiā kěyǐ yīqǐ tīng Hànyǔ, shuō Hànyǔ, jiāo péngyou. Rúguǒ xuéxí zhōng yùdào shénme wèntí, suíshí wèn lǎoshī, dàjiā dōu huì rèqíng bāngzhù nǐ. Xīwàng dàjiā xuéxí kuàilè, zǎorì tōngguò HSK kǎoshì!", "ru": "Всем привет! Добро пожаловать на курсы китайского языка. Здесь все могут вместе слушать китайскую речь, говорить по-китайски и заводить друзей. Если в учёбе возникнут какие-то вопросы, в любой момент спрашивайте учителя — все с радостью вам помогут. Желаю всем учиться с удовольствием и поскорее сдать экзамен HSK!" }
+      ],
+      "question": "Что рекомендуется делать, если в учёбе возникнут вопросы?",
+      "options": ["В любой момент спрашивать учителя (随时问老师)", "Никому не говорить", "Сразу бросить курсы"],
+      "correct": 0,
+      "note": "В тексте сказано: «如果学习中遇到什么问题，随时问老师»."
+    }
+  ]
+}

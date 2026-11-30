@@ -1,0 +1,98 @@
+{
+  "level": 1,
+  "lesson": 4,
+  "title": "Урок 4. Страны, языки и вкусная еда",
+  "grammar": ["哪国人", "会说", "很 + прил."],
+  "words": [
+    { "id": "w401", "level": 1, "lesson": 4, "hanzi": "哪", "pinyin": "nǎ", "ru": "какой, который" },
+    { "id": "w402", "level": 1, "lesson": 4, "hanzi": "国", "pinyin": "guó", "ru": "страна, государство" },
+    { "id": "w403", "level": 1, "lesson": 4, "hanzi": "汉语", "pinyin": "Hànyǔ", "ru": "китайский язык" },
+    { "id": "w404", "level": 1, "lesson": 4, "hanzi": "汉字", "pinyin": "Hànzì", "ru": "китайский иероглиф" },
+    { "id": "w405", "level": 1, "lesson": 4, "hanzi": "会", "pinyin": "huì", "ru": "уметь, мочь (после обучения)" },
+    { "id": "w406", "level": 1, "lesson": 4, "hanzi": "说", "pinyin": "shuō", "ru": "говорить, сказать" },
+    { "id": "w407", "level": 1, "lesson": 4, "hanzi": "菜", "pinyin": "cài", "ru": "блюдо, еда, овощи" },
+    { "id": "w408", "level": 1, "lesson": 4, "hanzi": "很", "pinyin": "hěn", "ru": "очень" },
+    { "id": "w409", "level": 1, "lesson": 4, "hanzi": "好吃", "pinyin": "hǎochī", "ru": "вкусный" },
+    { "id": "w410", "level": 1, "lesson": 4, "hanzi": "做", "pinyin": "zuò", "ru": "делать, готовить" },
+    { "id": "w411", "level": 1, "lesson": 4, "hanzi": "写", "pinyin": "xiě", "ru": "писать" },
+    { "id": "w412", "level": 1, "lesson": 4, "hanzi": "听", "pinyin": "tīng", "ru": "слушать" },
+    { "id": "w413", "level": 1, "lesson": 4, "hanzi": "英语", "pinyin": "Yīngyǔ", "ru": "английский язык", "tag": "life" },
+    { "id": "w414", "level": 1, "lesson": 4, "hanzi": "俄语", "pinyin": "Éyǔ", "ru": "русский язык", "tag": "life" },
+    { "id": "w415", "level": 1, "lesson": 4, "hanzi": "一点儿", "pinyin": "yīdiǎnr", "ru": "немного, чуть-чуть", "tag": "life" },
+    { "id": "w416", "level": 1, "lesson": 4, "hanzi": "中国菜", "pinyin": "Zhōngguócài", "ru": "китайская кухня", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s401", "level": 1, "lesson": 4, "source": "textbook", "hanzi": "请问，你是哪国人？——我是俄罗斯人。", "pinyin": "Qǐngwèn, nǐ shì nǎ guó rén? —— Wǒ shì Éluósīrén.", "ru": "Скажите, пожалуйста, из какой вы страны? — Я из России." },
+    { "id": "s402", "level": 1, "lesson": 4, "source": "textbook", "hanzi": "你会说汉语吗？——我会说一点儿汉语。", "pinyin": "Nǐ huì shuō Hànyǔ ma? —— Wǒ huì shuō yīdiǎnr Hànyǔ.", "ru": "Ты умеешь говорить по-китайски? — Я немного говорю по-китайски." },
+    { "id": "s403", "level": 1, "lesson": 4, "source": "textbook", "hanzi": "你会写汉字吗？——我会写，但是写得不好。", "pinyin": "Nǐ huì xiě Hànzì ma? —— Wǒ huì xiě, dànshì xiě de bù hǎo.", "ru": "Ты умеешь писать иероглифы? — Умею, но пишу не очень хорошо." },
+    { "id": "s404", "level": 1, "lesson": 4, "source": "textbook", "hanzi": "中国菜很好吃！你会做中国菜吗？", "pinyin": "Zhōngguócài hěn hǎochī! Nǐ huì zuò Zhōngguócài ma?", "ru": "Китайская еда очень вкусная! Ты умеешь готовить китайские блюда?" },
+    { "id": "s405", "level": 1, "lesson": 4, "source": "textbook", "hanzi": "我妈妈不会做中国菜，她会做俄罗斯菜。", "pinyin": "Wǒ māma bú huì zuò Zhōngguócài, tā huì zuò Éluósīcài.", "ru": "Моя мама не умеет готовить китайскую еду, она умеет готовить русскую." },
+    { "id": "s406", "level": 1, "lesson": 4, "source": "life", "hanzi": "不好意思，我只会说一点儿汉语，请说慢一点儿。", "pinyin": "Bù hǎoyìsi, wǒ zhǐ huì shuō yīdiǎnr Hànyǔ, qǐng shuō màn yīdiǎnr.", "ru": "Извините, я говорю по-китайски совсем чуть-чуть, говорите, пожалуйста, помедленнее." },
+    { "id": "s407", "level": 1, "lesson": 4, "source": "life", "hanzi": "你汉语说得这么好，我还以为你是中国人呢！", "pinyin": "Nǐ Hànyǔ shuō de zhème hǎo, wǒ hái yǐwéi nǐ shì Zhōngguórén ne!", "ru": "Ты так хорошо говоришь по-китайски, я даже подумал, что ты китаец!" },
+    { "id": "s408", "level": 1, "lesson": 4, "source": "life", "hanzi": "这家店的菜太好吃了，下次我们再来吧！", "pinyin": "Zhè jiā diàn de cài tài hǎochī le, xià cì wǒmen zài lái ba!", "ru": "Еда в этом кафе невероятно вкусная, давай в следующий раз придём сюда снова!" },
+    { "id": "s409", "level": 1, "lesson": 4, "source": "life", "hanzi": "这个汉字太难写了，你能教教我吗？", "pinyin": "Zhège Hànzì tài nán xiě le, nǐ néng jiāojiao wǒ ma?", "ru": "Этот иероглиф так сложно пишется, можешь научить меня?" },
+    { "id": "s410", "level": 1, "lesson": 4, "source": "life", "hanzi": "他会说汉语、英语和俄语，真厉害！", "pinyin": "Tā huì shuō Hànyǔ, Yīngyǔ hé Éyǔ, zhēn lìhai!", "ru": "Он умеет говорить по-китайски, по-английски и по-русски — вот это круто!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l4_d1",
+      "level": "1",
+      "lesson": 4,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "你好！请问你是哪国人？", "pinyin": "Nǐ hǎo! Qǐngwèn nǐ shì nǎ guó rén?", "ru": "Привет! Скажи, пожалуйста, из какой ты страны?" },
+        { "speaker": "B", "hanzi": "我是美国人。你会说英语吗？", "pinyin": "Wǒ shì Měiguórén. Nǐ huì shuō Yīngyǔ ma?", "ru": "Я американец. Ты умеешь говорить по-английски?" },
+        { "speaker": "A", "hanzi": "我会说一点儿英语，也会说汉语。", "pinyin": "Wǒ huì shuō yīdiǎnr Yīngyǔ, yě huì shuō Hànyǔ.", "ru": "Я немного говорю по-английски и ещё говорю по-китайски." }
+      ],
+      "question": "На каких языках умеет говорить первый собеседник (A)?",
+      "options": ["Немного по-английски и по-китайски", "Только по-русски", "Он не говорит на иностранных языках"],
+      "correct": 0,
+      "note": "Собеседник A ответил: «我会说一点儿英语，也会说汉语»."
+    },
+    {
+      "id": "st_1_l4_d2",
+      "level": "1",
+      "lesson": 4,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "哇，这些中国菜都是你做的吗？太好吃了！", "pinyin": "Wa, zhèxiē Zhōngguócài dōu shì nǐ zuò de ma? Tài hǎochī le!", "ru": "Ого, все эти китайские блюда ты сам приготовил? Безумно вкусно!" },
+        { "speaker": "B", "hanzi": "谢谢！我跟我的中国朋友学过一点儿，你喜欢吃就好！", "pinyin": "Xièxie! Wǒ gēn wǒ de Zhōngguó péngyou xué guo yīdiǎnr, nǐ xǐhuan chī jiù hǎo!", "ru": "Спасибо! Я немного поучился у своего китайского друга, главное, что тебе нравится!" }
+      ],
+      "question": "У кого собеседник B научился готовить китайские блюда?",
+      "options": ["У китайского друга", "У мамы", "В кулинарной школе"],
+      "correct": 0,
+      "note": "Он сказал: «我跟我的中国朋友学过一点儿» — «немного поучился у китайского друга»."
+    },
+    {
+      "id": "st_1_l4_d3",
+      "level": "1",
+      "lesson": 4,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，你会写这个汉字吗？", "pinyin": "Dàwèi, nǐ huì xiě zhège Hànzì ma?", "ru": "Дэвид, ты умеешь писать этот иероглиф?" },
+        { "speaker": "B", "hanzi": "我会读，但是不会写。这个字太难了！", "pinyin": "Wǒ huì dú, dànshì bú huì xiě. Zhège zì tài nán le!", "ru": "Я умею его читать, но писать не умею. Этот иероглиф слишком сложный!" }
+      ],
+      "question": "Что Дэвид умеет делать с этим иероглифом?",
+      "options": ["Умеет читать, но не умеет писать", "Умеет и читать, и писать", "Не умеет ни читать, ни писать"],
+      "correct": 0,
+      "note": "Дэвид сказал: «我会读，但是不会写» — «умею читать, но не умею писать»."
+    },
+    {
+      "id": "st_1_l4_t1",
+      "level": "1",
+      "lesson": 4,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "我叫玛莎，我是俄罗斯人。我每天都在家听汉语、说汉语，还练习写汉字。现在我会说一点儿汉语了，也会做两道中国菜，爸爸妈妈都说很好吃！", "pinyin": "Wǒ jiào Mǎshā, wǒ shì Éluósīrén. Wǒ měitiān dōu zài jiā tīng Hànyǔ, shuō Hànyǔ, hái liànxí xiě Hànzì. Xiànzài wǒ huì shuō yīdiǎnr Hànyǔ le, yě huì zuò liǎng dào Zhōngguócài, bàba māma dōu shuō hěn hǎochī!", "ru": "Меня зовут Маша, я из России. Каждый день я дома слушаю китайскую речь, говорю по-китайски и тренируюсь писать иероглифы. Сейчас я уже немного говорю по-китайски, а ещё умею готовить два китайских блюда — папа и мама говорят, что очень вкусно!" }
+      ],
+      "question": "Что родители Маши говорят о китайских блюдах, которые она готовит?",
+      "options": ["Говорят, что очень вкусно (很好吃)", "Говорят, что слишком остро", "Они ещё не пробовали"],
+      "correct": 0,
+      "note": "В тексте сказано: «爸爸妈妈都说很好吃» — «папа и мама говорят, что очень вкусно»."
+    }
+  ]
+}

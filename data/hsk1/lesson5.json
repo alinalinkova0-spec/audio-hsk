@@ -1,0 +1,100 @@
+{
+  "level": 1,
+  "lesson": 5,
+  "title": "Урок 5. Дата, дни недели и планы",
+  "grammar": ["星期几", "几月几号", "去 + место + делать"],
+  "words": [
+    { "id": "w501", "level": 1, "lesson": 5, "hanzi": "去", "pinyin": "qù", "ru": "идти, ехать, отправляться" },
+    { "id": "w502", "level": 1, "lesson": 5, "hanzi": "学校", "pinyin": "xuéxiào", "ru": "школа, учебное заведение" },
+    { "id": "w503", "level": 1, "lesson": 5, "hanzi": "看", "pinyin": "kàn", "ru": "смотреть, читать" },
+    { "id": "w504", "level": 1, "lesson": 5, "hanzi": "书", "pinyin": "shū", "ru": "книга" },
+    { "id": "w505", "level": 1, "lesson": 5, "hanzi": "星期", "pinyin": "xīngqī", "ru": "неделя" },
+    { "id": "w506", "level": 1, "lesson": 5, "hanzi": "月", "pinyin": "yuè", "ru": "месяц, луна" },
+    { "id": "w507", "level": 1, "lesson": 5, "hanzi": "号", "pinyin": "hào", "ru": "число (месяца), номер" },
+    { "id": "w508", "level": 1, "lesson": 5, "hanzi": "昨天", "pinyin": "zuótiān", "ru": "вчера" },
+    { "id": "w509", "level": 1, "lesson": 5, "hanzi": "今天", "pinyin": "jīntiān", "ru": "сегодня" },
+    { "id": "w510", "level": 1, "lesson": 5, "hanzi": "明天", "pinyin": "míngtiān", "ru": "завтра" },
+    { "id": "w511", "level": 1, "lesson": 5, "hanzi": "日", "pinyin": "rì", "ru": "день, солнце, число (письм.)" },
+    { "id": "w512", "level": 1, "lesson": 5, "hanzi": "周末", "pinyin": "zhōumò", "ru": "выходные", "tag": "life" },
+    { "id": "w513", "level": 1, "lesson": 5, "hanzi": "朋友", "pinyin": "péngyou", "ru": "друг, подруга", "tag": "life" },
+    { "id": "w514", "level": 1, "lesson": 5, "hanzi": "玩", "pinyin": "wán", "ru": "гулять, развлекаться, играть", "tag": "life" },
+    { "id": "w515", "level": 1, "lesson": 5, "hanzi": "有空", "pinyin": "yǒu kòng", "ru": "иметь свободное время", "tag": "life" },
+    { "id": "w516", "level": 1, "lesson": 5, "hanzi": "图书馆", "pinyin": "túshūguǎn", "ru": "библиотека", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s501", "level": 1, "lesson": 5, "source": "textbook", "hanzi": "今天几月几号？——今天九月一号。", "pinyin": "Jīntiān jǐ yuè jǐ hào? —— Jīntiān jiǔ yuè yī hào.", "ru": "Какое сегодня число? — Сегодня первое сентября." },
+    { "id": "s502", "level": 1, "lesson": 5, "source": "textbook", "hanzi": "今天星期几？——今天星期三。", "pinyin": "Jīntiān xīngqī jǐ? —— Jīntiān xīngqīsān.", "ru": "Какой сегодня день недели? — Сегодня среда." },
+    { "id": "s503", "level": 1, "lesson": 5, "source": "textbook", "hanzi": "明天星期六，你去学校吗？——我不去，我去图书馆看书。", "pinyin": "Míngtiān xīngqīliù, nǐ qù xuéxiào ma? —— Wǒ bú qù, wǒ qù túshūguǎn kàn shū.", "ru": "Завтра суббота, ты пойдёшь в школу? — Нет, я пойду в библиотеку читать книги." },
+    { "id": "s504", "level": 1, "lesson": 5, "source": "textbook", "hanzi": "昨天是八月三十一日，星期二。", "pinyin": "Zuótiān shì bā yuè sānshíyī rì, xīngqī'èr.", "ru": "Вчера было тридцать первое августа, вторник." },
+    { "id": "s505", "level": 1, "lesson": 5, "source": "textbook", "hanzi": "王朋明天去中国朋友家玩。", "pinyin": "Wáng Péng míngtiān qù Zhōngguó péngyou jiā wán.", "ru": "Ван Пэн завтра пойдёт в гости к китайскому другу." },
+    { "id": "s506", "level": 1, "lesson": 5, "source": "life", "hanzi": "这周末你有空吗？我们一起出去玩吧！", "pinyin": "Zhè zhōumò nǐ yǒu kòng ma? Wǒmen yīqǐ chūqù wán ba!", "ru": "Ты свободен на этих выходных? Давай сходим куда-нибудь погулять вместе!" },
+    { "id": "s507", "level": 1, "lesson": 5, "source": "life", "hanzi": "总算到星期五了，明天终于可以好好休息一下！", "pinyin": "Zǒngsuàn dào xīngqīwǔ le, míngtiān zhōngyú kěyǐ hǎohao xiūxi yīxià!", "ru": "Наконец-то пятница, завтра можно будет как следует отдохнуть!" },
+    { "id": "s508", "level": 1, "lesson": 5, "source": "life", "hanzi": "我今天没空，改天再约吧！", "pinyin": "Wǒ jīntiān méi kòng, gǎitiān zài yuē ba!", "ru": "Я сегодня занят, давай договоримся на другой день!" },
+    { "id": "s509", "level": 1, "lesson": 5, "source": "life", "hanzi": "每个星期日我都会去图书馆看一会儿书。", "pinyin": "Měi gè xīngqīrì wǒ dōu huì qù túshūguǎn kàn yīhuìr shū.", "ru": "Каждое воскресенье я хожу в библиотеку немного почитать." },
+    { "id": "s510", "level": 1, "lesson": 5, "source": "life", "hanzi": "下个月十号是我的生日，欢迎你来我家玩！", "pinyin": "Xià gè yuè shí hào shì wǒ de shēngrì, huānyíng nǐ lái wǒ jiā wán!", "ru": "Десятого числа следующего месяца мой день рождения, буду рад видеть тебя в гостях!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l5_d1",
+      "level": "1",
+      "lesson": 5,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，今天几月几号？", "pinyin": "Qǐngwèn, jīntiān jǐ yuè jǐ hào?", "ru": "Подскажите, пожалуйста, какое сегодня число?" },
+        { "speaker": "B", "hanzi": "今天十月五号，星期四。", "pinyin": "Jīntiān shí yuè wǔ hào, xīngqīsì.", "ru": "Сегодня пятое октября, четверг." },
+        { "speaker": "A", "hanzi": "明天星期五，你去学校看书吗？", "pinyin": "Míngtiān xīngqīwǔ, nǐ qù xuéxiào kàn shū ma?", "ru": "Завтра пятница, ты пойдёшь в школу читать?" },
+        { "speaker": "B", "hanzi": "我明天不去学校，我去朋友家。", "pinyin": "Wǒ míngtiān bú qù xuéxiào, wǒ qù péngyou jiā.", "ru": "Завтра я не пойду в школу, я пойду к другу." }
+      ],
+      "question": "Куда собеседник B пойдёт в пятницу?",
+      "options": ["В гости к другу (去朋友家)", "В школу читать книги", "В библиотеку"],
+      "correct": 0,
+      "note": "Собеседник B ответил: «我明天不去学校，我去朋友家» — завтра он пойдёт к другу."
+    },
+    {
+      "id": "st_1_l5_d2",
+      "level": "1",
+      "lesson": 5,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "李明，明天是星期六，你有空吗？", "pinyin": "Lǐ Míng, míngtiān shì xīngqīliù, nǐ yǒu kòng ma?", "ru": "Ли Мин, завтра суббота, ты свободен?" },
+        { "speaker": "B", "hanzi": "有空！周末我不用去学校，怎么了？", "pinyin": "Yǒu kòng! Zhōumò wǒ bú yòng qù xuéxiào, zěnme le?", "ru": "Свободен! На выходных мне не нужно идти в школу, а что?" },
+        { "speaker": "A", "hanzi": "我们一起去图书馆看书吧，下午再去朋友家玩！", "pinyin": "Wǒmen yīqǐ qù túshūguǎn kàn shū ba, xiàwǔ zài qù péngyou jiā wán!", "ru": "Давай вместе сходим в библиотеку почитать, а после обеда заглянем к другу погулять!" }
+      ],
+      "question": "Куда друзья пойдут сначала в субботу?",
+      "options": ["В библиотеку (去图书馆看书)", "Сразу в гости к другу", "В школу на уроки"],
+      "correct": 0,
+      "note": "Они договорились: «我们先去图书馆看书，下午再去朋友家玩»."
+    },
+    {
+      "id": "st_1_l5_d3",
+      "level": "1",
+      "lesson": 5,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "昨天是你的生日吗？", "pinyin": "Zuótiān shì nǐ de shēngrì ma?", "ru": "Вчера был твой день рождения?" },
+        { "speaker": "B", "hanzi": "不是昨天，是明天，五月二十号。", "pinyin": "Bú shì zuótiān, shì míngtiān, wǔ yuè èrshí hào.", "ru": "Не вчера, а завтра — двадцатого мая." }
+      ],
+      "question": "Когда у собеседника B день рождения?",
+      "options": ["Завтра, 20 мая", "Вчера, 18 мая", "Сегодня, 19 мая"],
+      "correct": 0,
+      "note": "Собеседник уточнил: «不是昨天，是明天，五月二十号» — завтра, 20 мая."
+    },
+    {
+      "id": "st_1_l5_t1",
+      "level": "1",
+      "lesson": 5,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "我星期一到星期五都很忙，每天要去学校学习。但是周末我有空！星期六我喜欢去图书馆看书，星期日我常常和朋友一起出去玩。", "pinyin": "Wǒ xīngqīyī dào xīngqīwǔ dōu hěn máng, měitiān yào qù xuéxiào xuéxí. Dànshì zhōumò wǒ yǒu kòng! Xīngqīliù wǒ xǐhuan qù túshūguǎn kàn shū, xīngqīrì wǒ chángcháng hé péngyou yīqǐ chūqù wán.", "ru": "С понедельника по пятницу я очень занят, каждый день нужно ходить в школу учиться. Зато на выходных я свободен! В субботу я люблю ходить в библиотеку читать книги, а в воскресенье часто хожу гулять вместе с друзьями." }
+      ],
+      "question": "Чем рассказчик обычно занимается по воскресеньям?",
+      "options": ["Ходит гулять с друзьями", "Ходит в школу учиться", "Читает книги в библиотеке"],
+      "correct": 0,
+      "note": "В тексте сказано: «星期日我常常和朋友一起出去玩» — в воскресенье он часто гуляет с друзьями."
+    }
+  ]
+}

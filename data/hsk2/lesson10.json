@@ -1,0 +1,96 @@
+{
+  "level": 2,
+  "lesson": 10,
+  "title": "Урок 10. Запреты, советы и повседневные действия",
+  "grammar": ["别 + глагол", "不要 + глагол", "正在 + глагол"],
+  "words": [
+    { "id": "w2_1001", "level": 2, "lesson": 10, "hanzi": "别", "pinyin": "bié", "ru": "не надо, не (запрет)" },
+    { "id": "w2_1002", "level": 2, "lesson": 10, "hanzi": "课", "pinyin": "kè", "ru": "урок, занятие, пара" },
+    { "id": "w2_1003", "level": 2, "lesson": 10, "hanzi": "鸡蛋", "pinyin": "jīdàn", "ru": "куриное яйцо" },
+    { "id": "w2_1004", "level": 2, "lesson": 10, "hanzi": "西瓜", "pinyin": "xīguā", "ru": "арбуз" },
+    { "id": "w2_1005", "level": 2, "lesson": 10, "hanzi": "正在", "pinyin": "zhèngzài", "ru": "как раз сейчас (в процессе действия)" },
+    { "id": "w2_1006", "level": 2, "lesson": 10, "hanzi": "洗", "pinyin": "xǐ", "ru": "мыть, стирать" },
+    { "id": "w2_1007", "level": 2, "lesson": 10, "hanzi": "不要", "pinyin": "bú yào", "ru": "не нужно, не делай", "tag": "life" },
+    { "id": "w2_1008", "level": 2, "lesson": 10, "hanzi": "洗手", "pinyin": "xǐshǒu", "ru": "мыть руки", "tag": "life" },
+    { "id": "w2_1009", "level": 2, "lesson": 10, "hanzi": "上网", "pinyin": "shàngwǎng", "ru": "сидеть в интернете, выходить в сеть", "tag": "life" },
+    { "id": "w2_1010", "level": 2, "lesson": 10, "hanzi": "小心", "pinyin": "xiǎoxīn", "ru": "осторожно, быть внимательным", "tag": "life" },
+    { "id": "w2_1011", "level": 2, "lesson": 10, "hanzi": "上课", "pinyin": "shàngkè", "ru": "идти на урок, вести урок", "tag": "life" },
+    { "id": "w2_1012", "level": 2, "lesson": 10, "hanzi": "下课", "pinyin": "xiàkè", "ru": "заканчивать урок, перемена", "tag": "life" },
+    { "id": "w2_1013", "level": 2, "lesson": 10, "hanzi": "早饭", "pinyin": "zǎofàn", "ru": "завтрак", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_1001", "level": 2, "lesson": 10, "source": "textbook", "hanzi": "别看电视了，明天上午还有汉语课呢！", "pinyin": "Bié kàn diànshì le, míngtiān shàngwǔ hái yǒu Hànyǔ kè ne!", "ru": "Хватит смотреть телевизор, завтра утром ещё занятие по китайскому!" },
+    { "id": "s2_1002", "level": 2, "lesson": 10, "source": "textbook", "hanzi": "别看报纸了，医生说你要多休息眼睛。", "pinyin": "Bié kàn bàozhǐ le, yīshēng shuō nǐ yào duō xiūxi yǎnjing.", "ru": "Не читай больше газету, врач сказал, что тебе нужно дать глазам отдохнуть." },
+    { "id": "s2_1003", "level": 2, "lesson": 10, "source": "textbook", "hanzi": "我哥哥正在房间里洗衣服呢，你等他一会儿吧。", "pinyin": "Wǒ gēge zhèngzài fángjiān lǐ xǐ yīfu ne, nǐ děng tā yīhuìr ba.", "ru": "Мой старший брат сейчас стирает одежду в комнате, подожди его минутку." },
+    { "id": "s2_1004", "level": 2, "lesson": 10, "source": "textbook", "hanzi": "妈妈正在厨房做早饭呢，有鸡蛋和牛奶。", "pinyin": "Māma zhèngzài chúfáng zuò zǎofàn ne, yǒu jīdàn hé niúnǎi.", "ru": "Мама сейчас готовит завтрак на кухне: есть яйца и молоко." },
+    { "id": "s2_1005", "level": 2, "lesson": 10, "source": "textbook", "hanzi": "我刚去商店买了一个大西瓜，先洗一洗再吃吧！", "pinyin": "Wǒ gāng qù shāngdiàn mǎi le yī gè dà xīguā, xiān xǐ yī xǐ zài chī ba!", "ru": "Я только что купил в магазине большой арбуз, давай сначала помоем его, а потом съедим!" },
+    { "id": "s2_1006", "level": 2, "lesson": 10, "source": "life", "hanzi": "上课的时候不要玩手机，认真听老师讲课！", "pinyin": "Shàngkè de shíhou bú yào wán shǒujī, rènzhēn tīng lǎoshī jiǎngkè!", "ru": "Во время занятия не играй в телефон, внимательно слушай объяснения учителя!" },
+    { "id": "s2_1007", "level": 2, "lesson": 10, "source": "life", "hanzi": "饭前记得先去洗手，养成讲卫生的好习惯！", "pinyin": "Fànqián jìde xiān qù xǐshǒu, yǎngchéng jiǎng wèishēng de hǎo xíguàn!", "ru": "Перед едой не забудь сначала помыть руки — вырабатывай хорошую привычку соблюдать гигиену!" },
+    { "id": "s2_1008", "level": 2, "lesson": 10, "source": "life", "hanzi": "下雨天路很滑，骑自行车的时候一定要小心！", "pinyin": "Xiàyǔtiān lù hěn huá, qí zìxíngchē de shíhou yīdìng yào xiǎoxīn!", "ru": "В дождливую погоду дорога очень скользкая, когда едешь на велосипеде, обязательно будь осторожен!" },
+    { "id": "s2_1009", "level": 2, "lesson": 10, "source": "life", "hanzi": "别总在家里上网了，周末出去晒晒太阳、运动一下吧！", "pinyin": "Bié zǒng zài jiālǐ shàngwǎng le, zhōumò chūqù shàishai tàiyáng, yùndòng yīxià ba!", "ru": "Хватит вечно сидеть дома в интернете, на выходных выйди погреться на солнышке и размяться!" },
+    { "id": "s2_1010", "level": 2, "lesson": 10, "source": "life", "hanzi": "还有五分钟就下课了，大家再坚持一下！", "pinyin": "Hái yǒu wǔ fēnzhōng jiù xiàkè le, dàjiā zài jiānchí yīxià!", "ru": "До конца урока осталось всего пять минут, держитесь, ребята!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l10_d1",
+      "level": "2",
+      "lesson": 10,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "喂，王朋，你在做什么呢？怎么这么吵？", "pinyin": "Wèi, Wáng Péng, nǐ zài zuò shénme ne? Zěnme zhème chǎo?", "ru": "Алло, Ван Пэн, что ты делаешь? Почему так шумно?" },
+        { "speaker": "B", "hanzi": "我正在外面买西瓜呢！下午同学们要来我家玩，我准备买点儿水果。", "pinyin": "Wǒ zhèngzài wàimian mǎi xīguā ne! Xiàwǔ tóngxuémen yào lái wǒ jiā wán, wǒ zhǔnbèi mǎi diǎnr shuǐguǒ.", "ru": "Я как раз на улице покупаю арбуз! После обеда одногруппники придут ко мне в гости, я решил купить немного фруктов." },
+        { "speaker": "A", "hanzi": "太好了，别买太多，我也买了苹果和香蕉带过去！", "pinyin": "Tài hǎo le, bié mǎi tài duō, wǒ yě mǎi le píngguǒ hé xiāngjiāo dài guòqù!", "ru": "Здорово, только не покупай слишком много — я тоже купил яблок и бананов и принесу с собой!" }
+      ],
+      "question": "Что сейчас делает Ван Пэн?",
+      "options": ["Покупает арбуз на улице (正在外面买西瓜)", "Стирает одежду дома", "Готовит завтрак на кухне"],
+      "correct": 0,
+      "note": "Ван Пэн ответил: «我正在外面买西瓜呢» — как раз покупает арбуз."
+    },
+    {
+      "id": "st_2_l10_d2",
+      "level": "2",
+      "lesson": 10,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "小明，快过来吃早饭了！妈妈煎了鸡蛋，还热了牛奶。", "pinyin": "Xiǎo Míng, kuài guòlái chī zǎofàn le! Māma jiān le jīdàn, hái rè le niúnǎi.", "ru": "Сяо Мин, скорее иди завтракать! Мама пожарила яйца и подогрела молоко." },
+        { "speaker": "B", "hanzi": "好嘞！我先去洗个手马上就来！", "pinyin": "Hǎo lei! Wǒ xiān qù xǐ gè shǒu mǎshàng jiù lái!", "ru": "Иду! Сначала сбегаю помою руки и сразу приду!" },
+        { "speaker": "A", "hanzi": "慢点儿跑，地上刚拖过有点儿滑，小心摔跤！", "pinyin": "Màndiǎnr pǎo, dìshang gāng tuō guo yǒudiǎnr huá, xiǎoxīn shuāijiāo!", "ru": "Не беги так быстро, пол только что помыли, немного скользко — осторожно, не упади!" }
+      ],
+      "question": "Что Сяо Мин сделает перед тем, как сесть завтракать?",
+      "options": ["Помоет руки (去洗个手)", "Посмотрит телевизор", "Позвонит другу"],
+      "correct": 0,
+      "note": "Сяо Мин сказал: «我先去洗个手马上就来» — сначала помоет руки."
+    },
+    {
+      "id": "st_2_l10_d3",
+      "level": "2",
+      "lesson": 10,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "现在已经十一点半了，别上网了，快睡觉吧！", "pinyin": "Xiànzài yǐjīng shíyī diǎn bàn le, bié shàngwǎng le, kuài shuìjiào ba!", "ru": "Уже половина двенадцатого ночи, хватит сидеть в интернете, ложись спать!" },
+        { "speaker": "B", "hanzi": "知道啦，我把这封邮件发完就睡，明天早上八点还要上课呢。", "pinyin": "Zhīdào la, wǒ bǎ zhè fēng yóujiàn fā wán jiù shuì, míngtiān zǎoshang bā diǎn hái yào shàngkè ne.", "ru": "Понял, вот доотправлю это письмо и сразу лягу — завтра в восемь утра ещё на занятия идти." }
+      ],
+      "question": "Во сколько у собеседника B завтра начинаются занятия?",
+      "options": ["В 8:00 утра (早上八点)", "В 11:30", "В 10:00 утра"],
+      "correct": 0,
+      "note": "Он сказал: «明天早上八点还要上课呢» — завтра в восемь утра на занятия."
+    },
+    {
+      "id": "st_2_l10_t1",
+      "level": "2",
+      "lesson": 10,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "今天是星期六，我们一家人都在家里。爸爸正在客厅看报纸、喝茶，妈妈正在厨房洗水果、准备午饭，哥哥正在房间里用电脑上网查资料。虽然大家做的事情不一样，但是周末全家人在一起让人觉得特别温馨！", "pinyin": "Jīntiān shì xīngqīliù, wǒmen yījiārén dōu zài jiālǐ. Bàba zhèngzài kètīng kàn bàozhǐ, hē chá, māma zhèngzài chúfáng xǐ shuǐguǒ, zhǔnbèi wǔfàn, gēge zhèngzài fángjiān lǐ yòng diànnǎo shàngwǎng chá zīliào. Suīrán dàjiā zuò de shìqing bù yīyàng, dànshì zhōumò quánjiārén yīqǐ ràng rén juéde tèbié wēnxīn!", "ru": "Сегодня суббота, и вся наша семья дома. Папа сейчас в гостиной читает газету и пьёт чай, мама на кухне моет фрукты и готовит обед, а старший брат в своей комнате ищет материалы в интернете на компьютере. Хоть каждый занят своим делом, когда вся семья в выходные вместе — на душе становится особенно тепло и уютно!" }
+      ],
+      "question": "Что сейчас делает мама на кухне?",
+      "options": ["Моет фрукты и готовит обед (洗水果、准备午饭)", "Читает газету", "Ищет материалы в интернете"],
+      "correct": 0,
+      "note": "В тексте сказано: «妈妈正在厨房洗水果、准备午饭» — моет фрукты и готовит обед."
+    }
+  ]
+}

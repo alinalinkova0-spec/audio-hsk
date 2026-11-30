@@ -1,0 +1,96 @@
+{
+  "level": 2,
+  "lesson": 5,
+  "title": "Урок 5. Покупки, выбор и вкусная еда",
+  "grammar": ["还 + глагол", "对 + лицо/предмет", "……以后"],
+  "words": [
+    { "id": "w2_501", "level": 2, "lesson": 5, "hanzi": "鱼", "pinyin": "yú", "ru": "рыба" },
+    { "id": "w2_502", "level": 2, "lesson": 5, "hanzi": "还", "pinyin": "hái", "ru": "ещё, вдобавок, всё ещё" },
+    { "id": "w2_503", "level": 2, "lesson": 5, "hanzi": "可以", "pinyin": "kěyǐ", "ru": "можно, неплохой" },
+    { "id": "w2_504", "level": 2, "lesson": 5, "hanzi": "不错", "pinyin": "búcuò", "ru": "неплохо, хороший" },
+    { "id": "w2_505", "level": 2, "lesson": 5, "hanzi": "意思", "pinyin": "yìsi", "ru": "смысл, значение, интерес" },
+    { "id": "w2_506", "level": 2, "lesson": 5, "hanzi": "对", "pinyin": "duì", "ru": "по отношению к; правильный" },
+    { "id": "w2_507", "level": 2, "lesson": 5, "hanzi": "以后", "pinyin": "yǐhòu", "ru": "потом, после, в будущем" },
+    { "id": "w2_508", "level": 2, "lesson": 5, "hanzi": "就", "pinyin": "jiù", "ru": "именно, как раз, сразу" },
+    { "id": "w2_509", "level": 2, "lesson": 5, "hanzi": "服务员", "pinyin": "fúwùyuán", "ru": "официант, продавец", "tag": "life" },
+    { "id": "w2_510", "level": 2, "lesson": 5, "hanzi": "打折", "pinyin": "dǎzhé", "ru": "делать скидку, распродажа", "tag": "life" },
+    { "id": "w2_511", "level": 2, "lesson": 5, "hanzi": "合适", "pinyin": "héshì", "ru": "подходящий, впору", "tag": "life" },
+    { "id": "w2_512", "level": 2, "lesson": 5, "hanzi": "味道", "pinyin": "wèidào", "ru": "вкус, аромат", "tag": "life" },
+    { "id": "w2_513", "level": 2, "lesson": 5, "hanzi": "便宜", "pinyin": "piányi", "ru": "дёшево, недорогой", "tag": "life" },
+    { "id": "w2_514", "level": 2, "lesson": 5, "hanzi": "贵", "pinyin": "guì", "ru": "дорогой", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_501", "level": 2, "lesson": 5, "source": "textbook", "hanzi": "这家饭馆的鱼做得真不错，你想吃吗？", "pinyin": "Zhè jiā fànguǎn de yú zuò de zhēn búcuò, nǐ xiǎng chī ma?", "ru": "Рыбу в этом ресторанчике готовят действительно неплохо, хочешь попробовать?" },
+    { "id": "s2_502", "level": 2, "lesson": 5, "source": "textbook", "hanzi": "你除了喝茶以外，还想喝点儿什么？——再来一杯咖啡吧。", "pinyin": "Nǐ chúle hē chá yǐwài, hái xiǎng hē diǎnr shénme? —— Zài lái yī bēi kāfēi ba.", "ru": "Кроме чая, что ты ещё хочешь выпить? — Давай ещё чашечку кофе." },
+    { "id": "s2_503", "level": 2, "lesson": 5, "source": "textbook", "hanzi": "这件衣服颜色还可以，就是有点儿大。", "pinyin": "Zhè jiàn yīfu yánsè hái kěyǐ, jiù shì yǒudiǎnr dà.", "ru": "Цвет у этой одежды вполне неплохой, только она немного великовата." },
+    { "id": "s2_504", "level": 2, "lesson": 5, "source": "textbook", "hanzi": "多吃水果、多喝水对身体很有好处。", "pinyin": "Duō chī shuǐguǒ, duō hē shuǐ duì shēntǐ hěn yǒu hǎochù.", "ru": "Есть побольше фруктов и пить побольше воды очень полезно для здоровья." },
+    { "id": "s2_505", "level": 2, "lesson": 5, "source": "textbook", "hanzi": "考完试以后，我们一起去旅游吧！", "pinyin": "Kǎo wán shì yǐhòu, wǒmen yīqǐ qù lǚyóu ba!", "ru": "После того как сдадим экзамен, давай вместе поедем путешествовать!" },
+    { "id": "s2_506", "level": 2, "lesson": 5, "source": "life", "hanzi": "服务员，请问这个词是什么意思？我不太明白。", "pinyin": "Fúwùyuán, qǐngwèn zhège cí shì shénme yìsi? Wǒ bú tài míngbai.", "ru": "Официант, подскажите, пожалуйста, что означает это слово в меню? Я не очень понимаю." },
+    { "id": "s2_507", "level": 2, "lesson": 5, "source": "life", "hanzi": "今天商场所有夏装都打折，便宜了不少，特别合适！", "pinyin": "Jīntiān shāngchǎng suǒyǒu xiàzhuāng dōu dǎzhé, piányi le bù shǎo, tèbié héshì!", "ru": "Сегодня в торговом центре на всю летнюю одежду скидки, стало намного дешевле, очень выгодно!" },
+    { "id": "s2_508", "level": 2, "lesson": 5, "source": "life", "hanzi": "这道菜味道太正宗了，就是有点儿辣，你吃得惯吗？", "pinyin": "Zhè dào cài wèidào tài zhèngzōng le, jiù shì yǒudiǎnr là, nǐ chī de guàn ma?", "ru": "Вкус у этого блюда очень аутентичный, только немного остро — ты привык к острому?" },
+    { "id": "s2_509", "level": 2, "lesson": 5, "source": "life", "hanzi": "这双鞋穿起来真舒服，大小也非常合适，就买这双吧！", "pinyin": "Zhè shuāng xié chuān qǐlái zhēn shūfu, dàxiǎo yě fēicháng héshì, jiù mǎi zhè shuāng ba!", "ru": "Эти туфли очень удобные в носке, и размер идеально подходит — берём именно эту пару!" },
+    { "id": "s2_510", "level": 2, "lesson": 5, "source": "life", "hanzi": "那家店的东西虽然有点儿贵，但是质量真的没话说！", "pinyin": "Nà jiā diàn de dōngxi suīrán yǒudiǎnr guì, dànshì zhìliàng zhēnde méihuàshuō!", "ru": "Вещи в том магазине хоть и дороговаты, но качество действительно выше всяких похвал!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l5_d1",
+      "level": "2",
+      "lesson": 5,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "服务员，你们这儿什么菜最好吃？", "pinyin": "Fúwùyuán, nǐmen zhèr shénme cài zuì hǎochī?", "ru": "Официант, какое блюдо у вас здесь самое вкусное?" },
+        { "speaker": "B", "hanzi": "我们的糖醋鱼做得非常不错，很多客人都喜欢点。您要一份吗？", "pinyin": "Wǒmen de tángcùyú zuò de fēicháng búcuò, hěn duō kèrén dōu xǐhuan diǎn. Nín yào yī fèn ma?", "ru": "У нас очень вкусно готовят рыбу в кисло-сладком соусе, многие гости любят её заказывать. Вам порцию?" },
+        { "speaker": "A", "hanzi": "好的，就来一份鱼，还要两碗米饭和一壶茶！", "pinyin": "Hǎo de, jiù lái yī fèn yú, hái yào liǎng wǎn mǐfàn hé yī hú chá!", "ru": "Хорошо, давайте одну порцию рыбы, а ещё две пиалы риса и чайник чая!" }
+      ],
+      "question": "Какое блюдо посоветовал официант?",
+      "options": ["Рыбу в кисло-сладком соусе (糖醋鱼)", "Жареную курицу", "Пельмени"],
+      "correct": 0,
+      "note": "Официант сказал: «我们的糖醋鱼做得非常不错» — рыба в кисло-сладком соусе."
+    },
+    {
+      "id": "st_2_l5_d2",
+      "level": "2",
+      "lesson": 5,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "林娜，你看这件白色的连衣裙怎么样？", "pinyin": "Lín Nà, nǐ kàn zhè jiàn báisè de liányīqún zěnmeyàng?", "ru": "Линна, посмотри, как тебе это белое платье?" },
+        { "speaker": "B", "hanzi": "样式和颜色都很不错，穿在你身上特别合适！而且今天打折，价格也不贵，买下来吧！", "pinyin": "Yàngshì hé yánsè dōu hěn búcuò, chuān zài nǐ shēnshang tèbié héshì! Érqiě jīntiān dǎzhé, jiàgé yě bú guì, mǎi xiàlai ba!", "ru": "И фасон, и цвет очень хорошие, на тебе сидит идеально! К тому же сегодня скидка и цена недорогая — бери!" }
+      ],
+      "question": "Почему Линна советует купить это платье?",
+      "options": ["Оно идеально сидит и на него сегодня скидка", "Оно единственное осталось в магазине", "Оно красного цвета"],
+      "correct": 0,
+      "note": "Линна сказала: «穿在你身上特别合适！而且今天打折，价格也不贵»."
+    },
+    {
+      "id": "st_2_l5_d3",
+      "level": "2",
+      "lesson": 5,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，下个月考完试以后你有什么打算？", "pinyin": "Dàwèi, xià gè yuè kǎo wán shì yǐhòu nǐ yǒu shénme dǎsuàn?", "ru": "Дэвид, какие у тебя планы после того, как сдашь экзамен в следующем месяце?" },
+        { "speaker": "B", "hanzi": "考完试以后我想先好好休息几天，然后再去上海旅游，看看外滩的风景！", "pinyin": "Kǎo wán shì yǐhòu wǒ xiǎng xiān hǎohao xiūxi jǐ tiān, ránhòu zài qù Shànghǎi lǚyóu, kànkan Wàitān de fēngjǐng!", "ru": "После экзамена я хочу сначала как следует отдохнуть несколько дней, а потом поехать путешествовать в Шанхай и посмотреть на набережную Вайтань!" }
+      ],
+      "question": "Что Дэвид сделает сразу после экзамена?",
+      "options": ["Сначала отдохнёт несколько дней (先好好休息几天)", "Сразу улетит домой в Америку", "Начнёт учить второй язык"],
+      "correct": 0,
+      "note": "Дэвид сказал: «考完试以后我想先好好休息几天» — сначала хорошо отдохнёт несколько дней."
+    },
+    {
+      "id": "st_2_l5_t1",
+      "level": "2",
+      "lesson": 5,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "学校外面新开了一家小饭馆，里面的菜味道很不错，价格也很便宜。下课以后，我和同学经常去那儿吃饭。我最喜欢点那儿的红烧鱼，虽然有点儿辣，但是越吃越香，非常下饭！", "pinyin": "Xuéxiào wàimian xīn kāi le yī jiā xiǎo fànguǎn, lǐmiàn de cài wèidào hěn búcuò, jiàgé yě hěn piányi. Xiàkè yǐhòu, wǒ hé tóngxué jīngcháng qù nàr chīfàn. Wǒ zuì xǐhuan diǎn nàr de hóngshāoyú, suīrán yǒudiǎnr là, dànshì yuè chī yuè xiāng, fēicháng xiàfàn!", "ru": "Снаружи возле университета открылся новый ресторанчик, еда там очень вкусная, а цены недорогие. После занятий мы с одногруппниками часто ходим туда пообедать. Больше всего я люблю заказывать там тушёную рыбу — хоть она и немного острая, но чем больше ешь, тем ароматнее, идеально к рису!" }
+      ],
+      "question": "Какое блюдо рассказчик больше всего любит заказывать в новом ресторанчике?",
+      "options": ["Тушёную рыбу (红烧鱼)", "Жареную лапшу", "Овощной салат"],
+      "correct": 0,
+      "note": "В тексте сказано: «我最喜欢点那儿的红烧鱼» — больше всего любит заказывать тушёную рыбу."
+    }
+  ]
+}

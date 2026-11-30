@@ -1,0 +1,93 @@
+{
+  "level": 2,
+  "lesson": 12,
+  "title": "Урок 12. Одежда, эмоции и оценка действий",
+  "grammar": ["глагол + 得 + прил.", "穿 / 戴", "进 / 出"],
+  "words": [
+    { "id": "w2_1201", "level": 2, "lesson": 12, "hanzi": "穿", "pinyin": "chuān", "ru": "надевать, носить (одежду, обувь)" },
+    { "id": "w2_1202", "level": 2, "lesson": 12, "hanzi": "进", "pinyin": "jìn", "ru": "входить, поступать" },
+    { "id": "w2_1203", "level": 2, "lesson": 12, "hanzi": "累", "pinyin": "lèi", "ru": "усталый, утомительный" },
+    { "id": "w2_1204", "level": 2, "lesson": 12, "hanzi": "笑", "pinyin": "xiào", "ru": "смеяться, улыбаться" },
+    { "id": "w2_1205", "level": 2, "lesson": 12, "hanzi": "得", "pinyin": "de", "ru": "частица оценки степени действия" },
+    { "id": "w2_1206", "level": 2, "lesson": 12, "hanzi": "流利", "pinyin": "liúlì", "ru": "беглый, свободный (о речи)", "tag": "life" },
+    { "id": "w2_1207", "level": 2, "lesson": 12, "hanzi": "紧张", "pinyin": "jǐnzhāng", "ru": "нервничать, волноваться, напряжённый", "tag": "life" },
+    { "id": "w2_1208", "level": 2, "lesson": 12, "hanzi": "眼镜", "pinyin": "yǎnjìng", "ru": "очки", "tag": "life" },
+    { "id": "w2_1209", "level": 2, "lesson": 12, "hanzi": "戴", "pinyin": "dài", "ru": "надевать, носить (очки, шапку, часы)", "tag": "life" },
+    { "id": "w2_1210", "level": 2, "lesson": 12, "hanzi": "热情", "pinyin": "rèqíng", "ru": "радушный, гостеприимный, страстный", "tag": "life" },
+    { "id": "w2_1211", "level": 2, "lesson": 12, "hanzi": "开心", "pinyin": "kāixīn", "ru": "радостный, весёлый", "tag": "life" },
+    { "id": "w2_1212", "level": 2, "lesson": 12, "hanzi": "认真", "pinyin": "rènzhēn", "ru": "серьёзный, старательный", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_1201", "level": 2, "lesson": 12, "source": "textbook", "hanzi": "今天天气这么冷，你怎么穿得这么少？", "pinyin": "Jīntiān tiānqì zhème lěng, nǐ zěnme chuān de zhème shǎo?", "ru": "Сегодня так холодно, почему ты одет так легко?" },
+    { "id": "s2_1202", "level": 2, "lesson": 12, "source": "textbook", "hanzi": "快进来吧，外面下雪了，屋子里暖和！", "pinyin": "Kuài jìnlai ba, wàimian xiàxuě le, wūzi lǐ nuǎnhuo!", "ru": "Скорее заходи внутрь, на улице снег пошёл, а в доме тепло!" },
+    { "id": "s2_1203", "level": 2, "lesson": 12, "source": "textbook", "hanzi": "我弟弟每天都跑五公里，跑得非常快！", "pinyin": "Wǒ dìdi měitiān dōu pǎo wǔ gōnglǐ, pǎo de fēicháng kuài!", "ru": "Мой младший брат каждый день пробегает пять километров и бегает очень быстро!" },
+    { "id": "s2_1204", "level": 2, "lesson": 12, "source": "textbook", "hanzi": "你汉语说得真流利！是在中国学的吗？", "pinyin": "Nǐ Hànyǔ shuō de zhēn liúlì! Shì zài Zhōngguó xué de ma?", "ru": "Ты так бегло говоришь по-китайски! Учил его в Китае?" },
+    { "id": "s2_1205", "level": 2, "lesson": 12, "source": "textbook", "hanzi": "今天工作太忙了，我累得不想说话了。", "pinyin": "Jīntiān gōngzuò tài máng le, wǒ lèi de bù xiǎng shuōhuà le.", "ru": "Сегодня на работе было слишком много дел, я устал так, что даже говорить не хочется." },
+    { "id": "s2_1206", "level": 2, "lesson": 12, "source": "life", "hanzi": "那个戴眼镜、穿黑色外套的男生就是我们的新班长！", "pinyin": "Nàge dài yǎnjìng, chuān hēisè wàitào de nánshēng jiù shì wǒmen de xīn bānzhǎng!", "ru": "Тот парень в очках и чёрной куртке — наш новый староста!" },
+    { "id": "s2_1207", "level": 2, "lesson": 12, "source": "life", "hanzi": "第一次上台演讲，我紧张得手心都出汗了！", "pinyin": "Dì-yī cì shàngtái yǎnjiǎng, wǒ jǐnzhāng de shǒuxīn dōu chūhàn le!", "ru": "Впервые выступая на сцене с речью, я так разволновался, что даже ладони вспотели!" },
+    { "id": "s2_1208", "level": 2, "lesson": 12, "source": "life", "hanzi": "听到这个好消息，她开心得笑了起来！", "pinyin": "Tīngdào zhège hǎo xiāoxi, tā kāixīn de xiào le qǐlái!", "ru": "Услышав эту хорошую новость, она так обрадовалась, что рассмеялась!" },
+    { "id": "s2_1209", "level": 2, "lesson": 12, "source": "life", "hanzi": "中国朋友非常热情，每次见面都笑着跟我打招呼。", "pinyin": "Zhōngguó péngyou fēicháng rèqíng, měi cì jiànmiàn dōu xiàozhe gēn wǒ dǎ zhāohu.", "ru": "Китайские друзья очень радушные, при каждой встрече с улыбкой со мной здороваются." },
+    { "id": "s2_1210", "level": 2, "lesson": 12, "source": "life", "hanzi": "她做事情一向很认真，写出来的汉字也特别工整！", "pinyin": "Tā zuò shìqing yīxiàng hěn rènzhēn, xiě chūlai de Hànzì yě tèbié gōngzhěng!", "ru": "Она всегда очень серьёзно относится к делу, и иероглифы у неё получаются исключительно аккуратными!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l12_d1",
+      "level": "2",
+      "lesson": 12,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王明，你昨天晚上是不是没睡好？看起来这么累！", "pinyin": "Wáng Míng, nǐ zuótiān wǎnshang shì bú shì méi shuì hǎo? Kàn qǐlái zhème lèi!", "ru": "Ван Мин, ты вчера вечером плохо спал? Выглядишь таким уставшим!" },
+        { "speaker": "B", "hanzi": "是啊，昨天我和弟弟一起去爬山，爬了四个小时，回家累得倒头就睡！", "pinyin": "Shì a, zuótiān wǒ hé dìdi yīqǐ qù páshān, pá le sì gè xiǎoshí, huí jiā lèi de dǎotóu jiù shuì!", "ru": "Да, вчера мы с младшим братом ходили в горы, поднимались четыре часа, а дома я так устал, что сразу свалился спать!" }
+      ],
+      "question": "Сколько часов Ван Мин с младшим братом поднимались в горы?",
+      "options": ["4 часа (四个小时)", "2 часа", "Весь день"],
+      "correct": 0,
+      "note": "Ван Мин сказал: «爬了四个小时» — поднимались четыре часа."
+    },
+    {
+      "id": "st_2_l12_d2",
+      "level": "2",
+      "lesson": 12,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "安娜，你今天的口语比赛表现得太棒了，说得又流利又自然！", "pinyin": "Ānnà, nǐ jīntiān de kǒuyǔ bǐsài biǎoxiàn de tài bàng le, shuō de yòu liúlì yòu zìrán!", "ru": "Анна, ты сегодня на конкурсе устной речи выступила просто потрясающе, говорила так бегло и естественно!" },
+        { "speaker": "B", "hanzi": "谢谢！其实上台前我紧张得不得了，好在老师一直笑着鼓励我，慢慢就不紧张了！", "pinyin": "Xièxie! Qíshí shàngtái qián wǒ jǐnzhāng de bùdéliǎo, hǎozài lǎoshī yīzhí xiàozhe gǔlì wǒ, mànmàn jiù bù jǐnzhāng le!", "ru": "Спасибо! На самом деле перед выходом на сцену я ужасно нервничала, хорошо, что учитель всё время с улыбкой меня подбадривал, и постепенно волнение прошло!" }
+      ],
+      "question": "Как Анна чувствовала себя перед выходом на сцену?",
+      "options": ["Ужасно нервничала (紧张得不得了)", "Была абсолютно спокойна", "Хотела спать"],
+      "correct": 0,
+      "note": "Анна призналась: «其实上台前我紧张得不得了» — перед выходом на сцену ужасно нервничала."
+    },
+    {
+      "id": "st_2_l12_d3",
+      "level": "2",
+      "lesson": 12,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，戴眼镜的那位先生是谁？", "pinyin": "Qǐngwèn, dài yǎnjìng de nà wèi xiānsheng shì shéi?", "ru": "Скажите, пожалуйста, кто тот господин в очках?" },
+        { "speaker": "B", "hanzi": "他是我爸爸，他是我们医院的医生，对病人非常热情！", "pinyin": "Tā shì wǒ bàba, tā shì wǒmen yīyuàn de yīshēng, duì bìngrén fēicháng rèqíng!", "ru": "Это мой папа, он врач в нашей больнице, очень радушно и тепло относится к пациентам!" }
+      ],
+      "question": "Кем работает господин в очках?",
+      "options": ["Врачом в больнице (医院的医生)", "Учителем в университете", "Водителем автобуса"],
+      "correct": 0,
+      "note": "В диалоге сказано: «他是我们医院的医生» — он врач в нашей больнице."
+    },
+    {
+      "id": "st_2_l12_t1",
+      "level": "2",
+      "lesson": 12,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "我的同桌是一个很认真的女孩子，她戴着一副白色的眼镜，平时穿得很简单，但是非常干净漂亮。她学习特别努力，汉字写得非常好看，汉语也说得很流利。每次我遇到不懂的问题，她都会笑着耐心帮我讲解！", "pinyin": "Wǒ de tóngzhuō shì yī gè hěn rènzhēn de nǚháizi, tā dàizhe yī fù báisè de yǎnjìng, píngshí chuān de hěn jiǎndān, dànshì fēicháng gānjìng piàoliang. Tā xuéxí tèbié nǔlì, Hànzì xiě de fēicháng hǎokàn, Hànyǔ yě shuō de hěn liúlì. Měi cì wǒ yùdào bù dǒng de wèntí, tā dōu huì xiàozhe nàixīn bāng wǒ jiǎngjiě!", "ru": "Моя соседка по парте — очень старательная девушка: она носит белые очки и обычно одевается просто, но очень опрятно и красиво. Она усердно учится, пишет иероглифы очень красиво и бегло говорит по-китайски. Каждый раз, когда я сталкиваюсь с непонятным вопросом, она с улыбкой и терпением помогает мне разобраться!" }
+      ],
+      "question": "Какие очки носит соседка по парте рассказчика?",
+      "options": ["Белые очки (白色的眼镜)", "Чёрные солнцезащитные очки", "Она не носит очки"],
+      "correct": 0,
+      "note": "В тексте сказано: «她戴着一副白色的眼镜» — она носит белые очки."
+    }
+  ]
+}

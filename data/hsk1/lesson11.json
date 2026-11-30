@@ -1,0 +1,98 @@
+{
+  "level": 1,
+  "lesson": 11,
+  "title": "Урок 11. Прошедшее время, одежда и машина",
+  "grammar": ["глагол + 了", "开车", "不少 / 这些"],
+  "words": [
+    { "id": "w1101", "level": 1, "lesson": 11, "hanzi": "先生", "pinyin": "xiānsheng", "ru": "господин, муж" },
+    { "id": "w1102", "level": 1, "lesson": 11, "hanzi": "开", "pinyin": "kāi", "ru": "водить (машину), открывать" },
+    { "id": "w1103", "level": 1, "lesson": 11, "hanzi": "车", "pinyin": "chē", "ru": "машина, транспорт" },
+    { "id": "w1104", "level": 1, "lesson": 11, "hanzi": "回来", "pinyin": "huílai", "ru": "вернуться, приехать обратно" },
+    { "id": "w1105", "level": 1, "lesson": 11, "hanzi": "分钟", "pinyin": "fēnzhōng", "ru": "минута (длительность)" },
+    { "id": "w1106", "level": 1, "lesson": 11, "hanzi": "后", "pinyin": "hòu", "ru": "после, через, сзади" },
+    { "id": "w1107", "level": 1, "lesson": 11, "hanzi": "衣服", "pinyin": "yīfu", "ru": "одежда" },
+    { "id": "w1108", "level": 1, "lesson": 11, "hanzi": "漂亮", "pinyin": "piàoliang", "ru": "красивый" },
+    { "id": "w1109", "level": 1, "lesson": 11, "hanzi": "啊", "pinyin": "a", "ru": "восклицательная частица" },
+    { "id": "w1110", "level": 1, "lesson": 11, "hanzi": "少", "pinyin": "shǎo", "ru": "мало" },
+    { "id": "w1111", "level": 1, "lesson": 11, "hanzi": "不少", "pinyin": "bù shǎo", "ru": "немало, довольно много" },
+    { "id": "w1112", "level": 1, "lesson": 11, "hanzi": "这些", "pinyin": "zhèxiē", "ru": "эти" },
+    { "id": "w1113", "level": 1, "lesson": 11, "hanzi": "都", "pinyin": "dōu", "ru": "все, всё" },
+    { "id": "w1114", "level": 1, "lesson": 11, "hanzi": "件", "pinyin": "jiàn", "ru": "счётное слово для одежды и дел", "tag": "life" },
+    { "id": "w1115", "level": 1, "lesson": 11, "hanzi": "颜色", "pinyin": "yánsè", "ru": "цвет", "tag": "life" },
+    { "id": "w1116", "level": 1, "lesson": 11, "hanzi": "试", "pinyin": "shì", "ru": "примерять, пробовать", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s1101", "level": 1, "lesson": 11, "source": "textbook", "hanzi": "王先生开车去学校了，二十分钟后回来。", "pinyin": "Wáng xiānsheng kāichē qù xuéxiào le, èrshí fēnzhōng hòu huílai.", "ru": "Господин Ван уехал на машине в школу и вернётся через двадцать минут." },
+    { "id": "s1102", "level": 1, "lesson": 11, "source": "textbook", "hanzi": "你在商店买什么了？——我买了不少衣服。", "pinyin": "Nǐ zài shāngdiàn mǎi shénme le? —— Wǒ mǎi le bù shǎo yīfu.", "ru": "Что ты купил в магазине? — Я купил немало одежды." },
+    { "id": "s1103", "level": 1, "lesson": 11, "source": "textbook", "hanzi": "这些衣服都很漂亮啊！多少钱买的？", "pinyin": "Zhèxiē yīfu dōu hěn piàoliang a! Duōshao qián mǎi de?", "ru": "Вся эта одежда такая красивая! За сколько ты её купила?" },
+    { "id": "s1104", "level": 1, "lesson": 11, "source": "textbook", "hanzi": "她什么时候回来的？——她十分钟前刚回来。", "pinyin": "Tā shénme shíhou huílai de? —— Tā shí fēnzhōng qián gāng huílai.", "ru": "Когда она вернулась? — Она только что вернулась десять минут назад." },
+    { "id": "s1105", "level": 1, "lesson": 11, "source": "textbook", "hanzi": "今天商店里的人真不少，我们都买了喜欢的东西。", "pinyin": "Jīntiān shāngdiàn lǐ de rén zhēn bù shǎo, wǒmen dōu mǎi le xǐhuan de dōngxi.", "ru": "Сегодня в магазине действительно немало народу, мы все купили вещи, которые понравились." },
+    { "id": "s1106", "level": 1, "lesson": 11, "source": "life", "hanzi": "哇，你今天穿的这件衣服真漂亮，颜色也很适合你！", "pinyin": "Wa, nǐ jīntiān chuān de zhè jiàn yīfu zhēn piàoliang, yánsè yě hěn shìhé nǐ!", "ru": "Вау, эта одежда на тебе сегодня такая красивая, и цвет тебе очень идёт!" },
+    { "id": "s1107", "level": 1, "lesson": 11, "source": "life", "hanzi": "你好，这件衣服我可以试一下吗？——当然可以，试衣间在那边。", "pinyin": "Nǐ hǎo, zhè jiàn yīfu wǒ kěyǐ shì yīxià ma? —— Dāngrán kěyǐ, shìyījiān zài nàbiān.", "ru": "Здравствуйте, можно я примерю эту вещь? — Конечно, примерочная вон там." },
+    { "id": "s1108", "level": 1, "lesson": 11, "source": "life", "hanzi": "我已经在路上了，大概十五分钟后就能到家！", "pinyin": "Wǒ yǐjīng zài lùshang le, dàgài shíwǔ fēnzhōng hòu jiù néng dào jiā!", "ru": "Я уже в пути, примерно через пятнадцать минут буду дома!" },
+    { "id": "s1109", "level": 1, "lesson": 11, "source": "life", "hanzi": "下班时间路上车太多了，开车回家要花四十多分钟。", "pinyin": "Xiàbān shíjiān lùshang chē tài duō le, kāichē huí jiā yào huā sìshí duō fēnzhōng.", "ru": "В час пик на дорогах слишком много машин, дорога домой на машине занимает больше сорока минут." },
+    { "id": "s1110", "level": 1, "lesson": 11, "source": "life", "hanzi": "这些水果都是今天早上刚买的，非常新鲜！", "pinyin": "Zhèxiē shuǐguǒ dōu shì jīntiān zǎoshang gāng mǎi de, fēicháng xīnxiān!", "ru": "Все эти фрукты куплены только сегодня утром, очень свежие!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l11_d1",
+      "level": "1",
+      "lesson": 11,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "喂，张先生，你现在在哪儿呢？", "pinyin": "Wéi, Zhāng xiānsheng, nǐ xiànzài zài nǎr ne?", "ru": "Алло, господин Чжан, вы сейчас где?" },
+        { "speaker": "B", "hanzi": "我在开车回家的路上，三十分钟后就能回来。", "pinyin": "Wǒ zài kāichē huí jiā de lùshang, sānshí fēnzhōng hòu jiù néng huílai.", "ru": "Я еду домой на машине, через тридцать минут уже вернусь." },
+        { "speaker": "A", "hanzi": "好的，路上慢点儿开！", "pinyin": "Hǎo de, lùshang màndiǎnr kāi!", "ru": "Хорошо, ведите машину поаккуратнее!" }
+      ],
+      "question": "Через сколько минут господин Чжан вернётся домой?",
+      "options": ["Через 30 минут (三十分钟后)", "Через 15 минут", "Через 10 минут"],
+      "correct": 0,
+      "note": "Господин Чжан ответил: «三十分钟后就能回来» — вернётся через 30 минут."
+    },
+    {
+      "id": "st_1_l11_d2",
+      "level": "1",
+      "lesson": 11,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "林娜，你今天去商店买什么了？拎了这么多袋子！", "pinyin": "Lín Nà, nǐ jīntiān qù shāngdiàn mǎi shénme le? Līn le zhème duō dàizi!", "ru": "Линна, что ты сегодня купила в магазине? Несёшь столько пакетов!" },
+        { "speaker": "B", "hanzi": "今天商店打折，我买了不少衣服，这几件颜色都很漂亮啊！", "pinyin": "Jīntiān shāngdiàn dǎzhé, wǒ mǎi le bù shǎo yīfu, zhè jǐ jiàn yánsè dōu hěn piàoliang a!", "ru": "Сегодня в магазине скидки, я купила немало одежды, у всех этих вещей такие красивые цвета!" }
+      ],
+      "question": "Почему Линна купила сегодня немало одежды?",
+      "options": ["В магазине были скидки (商店打折)", "У неё завтра день рождения", "Она едет в путешествие"],
+      "correct": 0,
+      "note": "Линна сказала: «今天商店打折，我买了不少衣服» — сегодня в магазине скидки."
+    },
+    {
+      "id": "st_1_l11_d3",
+      "level": "1",
+      "lesson": 11,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "李月回来了吗？", "pinyin": "Lǐ Yuè huílai le ma?", "ru": "Ли Юэ уже вернулась?" },
+        { "speaker": "B", "hanzi": "回来了，她五分钟前刚回来，现在在房间里看书呢。", "pinyin": "Huílai le, tā wǔ fēnzhōng qián gāng huílai, xiànzài zài fángjiān lǐ kàn shū ne.", "ru": "Вернулась, она только что пришла пять минут назад, сейчас читает книгу в комнате." }
+      ],
+      "question": "Когда вернулась Ли Юэ?",
+      "options": ["5 минут назад (五分钟前)", "30 минут назад", "Она ещё не вернулась"],
+      "correct": 0,
+      "note": "Собеседник ответил: «她五分钟前刚回来» — она вернулась пять минут назад."
+    },
+    {
+      "id": "st_1_l11_t1",
+      "level": "1",
+      "lesson": 11,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "昨天下午我和妈妈开车去大商店买衣服了。我们在商店里试了不少衣服，最后买了两件，颜色都很漂亮！买完以后我们开车回家，路上只花了二十分钟。", "pinyin": "Zuótiān xiàwǔ wǒ hé māma kāichē qù dà shāngdiàn mǎi yīfu le. Wǒmen zài shāngdiàn lǐ shì le bù shǎo yīfu, zuìhòu mǎi le liǎng jiàn, yánsè dōu hěn piàoliang! Mǎi wán yǐhòu wǒmen kāichē huí jiā, lùshang zhǐ huā le èrshí fēnzhōng.", "ru": "Вчера после обеда мы с мамой поехали на машине в большой магазин покупать одежду. Мы примерили там немало вещей и в итоге купили две — обе очень красивого цвета! После покупок мы поехали домой на машине, дорога заняла всего двадцать минут." }
+      ],
+      "question": "Сколько вещей они в итоге купили в магазине?",
+      "options": ["Две вещи (两件)", "Четыре вещи", "Ничего не купили"],
+      "correct": 0,
+      "note": "В тексте сказано: «最后买了两件，颜色都很漂亮» — в итоге купили две вещи."
+    }
+  ]
+}

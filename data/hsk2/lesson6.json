@@ -1,0 +1,95 @@
+{
+  "level": 2,
+  "lesson": 6,
+  "title": "Урок 6. Причины, еда и активный образ жизни",
+  "grammar": ["怎么 + глагол (почему)", "因为……所以……", "经常"],
+  "words": [
+    { "id": "w2_601", "level": 2, "lesson": 6, "hanzi": "门", "pinyin": "mén", "ru": "дверь, ворота" },
+    { "id": "w2_602", "level": 2, "lesson": 6, "hanzi": "外", "pinyin": "wài", "ru": "снаружи, внешний" },
+    { "id": "w2_603", "level": 2, "lesson": 6, "hanzi": "自行车", "pinyin": "zìxíngchē", "ru": "велосипед" },
+    { "id": "w2_604", "level": 2, "lesson": 6, "hanzi": "羊肉", "pinyin": "yángròu", "ru": "баранина" },
+    { "id": "w2_605", "level": 2, "lesson": 6, "hanzi": "面条", "pinyin": "miàntiáo", "ru": "лапша" },
+    { "id": "w2_606", "level": 2, "lesson": 6, "hanzi": "打篮球", "pinyin": "dǎ lánqiú", "ru": "играть в баскетбол" },
+    { "id": "w2_607", "level": 2, "lesson": 6, "hanzi": "经常", "pinyin": "jīngcháng", "ru": "часто, регулярно" },
+    { "id": "w2_608", "level": 2, "lesson": 6, "hanzi": "公斤", "pinyin": "gōngjīn", "ru": "килограмм" },
+    { "id": "w2_609", "level": 2, "lesson": 6, "hanzi": "锻炼", "pinyin": "duànliàn", "ru": "тренироваться, закаляться", "tag": "life" },
+    { "id": "w2_610", "level": 2, "lesson": 6, "hanzi": "减肥", "pinyin": "jiǎnféi", "ru": "худеть, сбрасывать вес", "tag": "life" },
+    { "id": "w2_611", "level": 2, "lesson": 6, "hanzi": "健身房", "pinyin": "jiànshēnfáng", "ru": "тренажёрный зал, фитнес-клуб", "tag": "life" },
+    { "id": "w2_612", "level": 2, "lesson": 6, "hanzi": "外卖", "pinyin": "wàimài", "ru": "еда на вынос, доставка еды", "tag": "life" },
+    { "id": "w2_613", "level": 2, "lesson": 6, "hanzi": "骑", "pinyin": "qí", "ru": "ехать верхом (на велосипеде, мотоцикле)", "tag": "life" },
+    { "id": "w2_614", "level": 2, "lesson": 6, "hanzi": "包子", "pinyin": "bāozi", "ru": "паровые пирожки с начинкой (баоцзы)", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_601", "level": 2, "lesson": 6, "source": "textbook", "hanzi": "门外那辆白色的自行车是谁的？——是我姐姐的。", "pinyin": "Mén wài nà liàng báisè de zìxíngchē shì shéi de? —— Shì wǒ jiějie de.", "ru": "Чей это белый велосипед за дверью? — Моей старшей сестры." },
+    { "id": "s2_602", "level": 2, "lesson": 6, "source": "textbook", "hanzi": "你怎么不吃羊肉？——因为我不太喜欢吃肉，我想吃面条。", "pinyin": "Nǐ zěnme bù chī yángròu? —— Yīnwèi wǒ bú tài xǐhuan chī ròu, wǒ xiǎng chī miàntiáo.", "ru": "Почему ты не ешь баранину? — Потому что я не очень люблю мясо, я хочу поесть лапши." },
+    { "id": "s2_603", "level": 2, "lesson": 6, "source": "textbook", "hanzi": "昨天你为什么没去打篮球？——因为下雨了，所以我没去。", "pinyin": "Zuótiān nǐ wèishénme méi qù dǎ lánqiú? —— Yīnwèi xiàyǔ le, suǒyǐ wǒ méi qù.", "ru": "Почему ты вчера не пошёл играть в баскетбол? — Потому что пошёл дождь, поэтому я не пошёл." },
+    { "id": "s2_604", "level": 2, "lesson": 6, "source": "textbook", "hanzi": "他每天都去游泳，现在瘦了五公斤！", "pinyin": "Tā měitiān dōu qù yóuyǒng, xiànzài shòu le wǔ gōngjīn!", "ru": "Он каждый день ходит плавать и сейчас похудел на пять килограммов!" },
+    { "id": "s2_605", "level": 2, "lesson": 6, "source": "textbook", "hanzi": "我们经常骑自行车去公园锻炼身体。", "pinyin": "Wǒmen jīngcháng qí zìxíngchē qù gōngyuán duànliàn shēntǐ.", "ru": "Мы часто ездим на велосипедах в парк заниматься спортом." },
+    { "id": "s2_606", "level": 2, "lesson": 6, "source": "life", "hanzi": "今天太累不想做饭了，咱们点个外卖吃吧！", "pinyin": "Jīntiān tài lèi bù xiǎng zuòfàn le, zánmen diǎn gè wàimài chī ba!", "ru": "Сегодня слишком устал, не хочется готовить — давай закажем доставку еды!" },
+    { "id": "s2_607", "level": 2, "lesson": 6, "source": "life", "hanzi": "最近我在减肥呢，晚上不能吃高热量的面条和包子了！", "pinyin": "Zuìjìn wǒ zài jiǎnféi ne, wǎnshang bù néng chī gāo rèliàng de miàntiáo hé bāozi le!", "ru": "В последнее время я на диете, по вечерам нельзя есть калорийную лапшу и пирожки баоцзы!" },
+    { "id": "s2_608", "level": 2, "lesson": 6, "source": "life", "hanzi": "下班以后我经常去家旁边的健身房锻炼一个小时。", "pinyin": "Xiàbān yǐhòu wǒ jīngcháng qù jiā pángbiān de jiànshēnfáng duànliàn yī gè xiǎoshí.", "ru": "После работы я часто хожу в тренажёрный зал рядом с домом тренироваться один час." },
+    { "id": "s2_609", "level": 2, "lesson": 6, "source": "life", "hanzi": "北京街头有很多共享自行车，手机扫一下就能骑，特别方便！", "pinyin": "Běijīng jiētóu yǒu hěn duō gòngxiǎng zìxíngchē, shǒujī sǎo yīxià jiù néng qí, tèbié fāngbiàn!", "ru": "На улицах Пекина очень много прокатных велосипедов: отсканировал телефоном — и можно ехать, очень удобно!" },
+    { "id": "s2_610", "level": 2, "lesson": 6, "source": "life", "hanzi": "这家清真饭馆的羊肉面条做得一绝，汤特别鲜！", "pinyin": "Zhè jiā qīngzhēn fànguǎn de yángròu miàntiáo zuò de yījué, tāng tèbié xiān!", "ru": "Лапша с бараниной в этом халяльном ресторанчике просто бесподобна, бульон невероятно наваристый!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l6_d1",
+      "level": "2",
+      "lesson": 6,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "林娜，你最近怎么瘦了这么多？瘦了有四五公斤吧！", "pinyin": "Lín Nà, nǐ zuìjìn zěnme shòu le zhème duō? Shòu le yǒu sì wǔ gōngjīn ba!", "ru": "Линна, почему ты в последнее время так сильно похудела? Наверное, килограммов на четыре-пять!" },
+        { "speaker": "B", "hanzi": "因为我最近一直在减肥！每天下班以后都去健身房锻炼，晚上也很少吃米饭和面条了。", "pinyin": "Yīnwèi wǒ zuìjìn yīzhí zài jiǎnféi! Měitiān xiàbān yǐhòu dōu qù jiànshēnfáng duànliàn, wǎnshang yě hěn shǎo chī mǐfàn hé miàntiáo le.", "ru": "Потому что я в последнее время сижу на диете! Каждый день после работы хожу тренироваться в фитнес-клуб, а по вечерам почти не ем рис и лапшу." }
+      ],
+      "question": "На сколько килограммов похудела Линна?",
+      "options": ["На 4–5 килограммов (四五公斤)", "На 10 килограммов", "На 1 килограмм"],
+      "correct": 0,
+      "note": "В диалоге сказано: «瘦了有四五公斤吧» — похудела на 4–5 килограммов."
+    },
+    {
+      "id": "st_2_l6_d2",
+      "level": "2",
+      "lesson": 6,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，中午咱们去学校门外那家店吃羊肉面条吧？", "pinyin": "Dàwèi, zhōngwǔ zánmen qù xuéxiào mén wài nà jiā diàn chī yángròu miàntiáo ba?", "ru": "Дэвид, давай в полдень сходим в ту лапшичную за воротами университета поедим лапши с бараниной?" },
+        { "speaker": "B", "hanzi": "外面太阳太晒了，我不想出去。咱们直接用手机点外卖吧，二十分钟就能送到！", "pinyin": "Wàimian tàiyáng tài shài le, wǒ bù xiǎng chūqù. Zánmen zhíjiē yòng shǒujī diǎn wàimài ba, èrshí fēnzhōng jiù néng sòngdào!", "ru": "На улице солнце слишком печёт, не хочу выходить. Давай просто закажем доставку через телефон — через двадцать минут уже привезут!" }
+      ],
+      "question": "Почему Дэвид предложил заказать доставку еды?",
+      "options": ["На улице слишком сильно печёт солнце", "У него сломался велосипед", "Ресторан закрыт на ремонт"],
+      "correct": 0,
+      "note": "Дэвид сказал: «外面太阳太晒了，我不想出去» — на улице слишком печёт солнце."
+    },
+    {
+      "id": "st_2_l6_d3",
+      "level": "2",
+      "lesson": 6,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王明，你每天怎么去公司上班？", "pinyin": "Wáng Míng, nǐ měitiān zěnme qù gōngsī shàngbān?", "ru": "Ван Мин, как ты каждый день добираешься на работу в компанию?" },
+        { "speaker": "B", "hanzi": "因为我家离公司不远，而且骑车还能锻炼身体，所以我经常骑自行车上班。", "pinyin": "Yīnwèi wǒ jiā lí gōngsī bù yuǎn, érqiě qíchē hái néng duànliàn shēntǐ, suǒyǐ wǒ jīngcháng qí zìxíngchē shàngbān.", "ru": "Потому что мой дом недалеко от компании, к тому же езда на велосипеде помогает тренировать тело, поэтому я часто езжу на работу на велосипеде." }
+      ],
+      "question": "На чём Ван Мин часто ездит на работу?",
+      "options": ["На велосипеде (骑自行车)", "На такси", "На метро"],
+      "correct": 0,
+      "note": "Ван Мин ответил: «我经常骑自行车上班» — часто ездит на работу на велосипеде."
+    },
+    {
+      "id": "st_2_l6_t1",
+      "level": "2",
+      "lesson": 6,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "以前我特别喜欢点外卖，也很少运动，体重增加了十公斤。后来医生建议我多锻炼身体，所以我办了一张健身房的卡，每天骑自行车上下班。现在半年过去了，我不但瘦了下来，精神也比以前好多了！", "pinyin": "Yǐqián wǒ tèbié xǐhuan diǎn wàimài, yě hěn shǎo yùndòng, tǐzhòng zēngjiā le shí gōngjīn. Hòulái yīshēng jiànyì wǒ duō duànliàn shēntǐ, suǒyǐ wǒ bàn le yī zhāng jiànshēnfáng de kǎ, měitiān qí zìxíngchē shàngxiàbān. Xiànzài bàn nián guòqù le, wǒ bùdàn shòu le xiàlai, jīngshén yě bǐ yǐqián hǎo duō le!", "ru": "Раньше я очень любил заказывать доставку еды и почти не занимался спортом, из-за чего поправился на десять килограммов. Потом врач посоветовал мне больше тренироваться, поэтому я оформил абонемент в тренажёрный зал и каждый день стал ездить на работу и обратно на велосипеде. Прошло полгода — я не только похудел, но и чувствую себя намного бодрее, чем раньше!" }
+      ],
+      "question": "На сколько килограммов рассказчик поправился раньше?",
+      "options": ["На 10 килограммов (十公斤)", "На 5 килограммов", "На 2 килограмма"],
+      "correct": 0,
+      "note": "В тексте сказано: «体重增加了十公斤» — вес увеличился на 10 килограммов."
+    }
+  ]
+}

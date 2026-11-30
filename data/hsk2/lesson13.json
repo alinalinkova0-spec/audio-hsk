@@ -1,0 +1,94 @@
+{
+  "level": 2,
+  "lesson": 13,
+  "title": "Урок 13. Состояние предметов, дом и прогулки",
+  "grammar": ["глагол + 着", "开 / 关", "拿着 / 穿着"],
+  "words": [
+    { "id": "w2_1301", "level": 2, "lesson": 13, "hanzi": "着", "pinyin": "zhe", "ru": "суффикс длительного состояния" },
+    { "id": "w2_1302", "level": 2, "lesson": 13, "hanzi": "关", "pinyin": "guān", "ru": "закрывать, выключать" },
+    { "id": "w2_1303", "level": 2, "lesson": 13, "hanzi": "灯", "pinyin": "dēng", "ru": "лампа, свет, фонарь" },
+    { "id": "w2_1304", "level": 2, "lesson": 13, "hanzi": "风", "pinyin": "fēng", "ru": "ветер" },
+    { "id": "w2_1305", "level": 2, "lesson": 13, "hanzi": "散步", "pinyin": "sànbù", "ru": "гулять, прогуливаться" },
+    { "id": "w2_1306", "level": 2, "lesson": 13, "hanzi": "做饭", "pinyin": "zuòfàn", "ru": "готовить еду" },
+    { "id": "w2_1307", "level": 2, "lesson": 13, "hanzi": "拿", "pinyin": "ná", "ru": "брать, держать в руке, нести" },
+    { "id": "w2_1308", "level": 2, "lesson": 13, "hanzi": "窗户", "pinyin": "chuānghu", "ru": "окно", "tag": "life" },
+    { "id": "w2_1309", "level": 2, "lesson": 13, "hanzi": "空调", "pinyin": "kōngtiáo", "ru": "кондиционер", "tag": "life" },
+    { "id": "w2_1310", "level": 2, "lesson": 13, "hanzi": "钥匙", "pinyin": "yàoshi", "ru": "ключ", "tag": "life" },
+    { "id": "w2_1311", "level": 2, "lesson": 13, "hanzi": "伞", "pinyin": "sǎn", "ru": "зонт", "tag": "life" },
+    { "id": "w2_1312", "level": 2, "lesson": 13, "hanzi": "厨房", "pinyin": "chúfáng", "ru": "кухня", "tag": "life" },
+    { "id": "w2_1313", "level": 2, "lesson": 13, "hanzi": "手", "pinyin": "shǒu", "ru": "рука, кисть руки", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_1301", "level": 2, "lesson": 13, "source": "textbook", "hanzi": "门开着呢，请进吧！", "pinyin": "Mén kāizhe ne, qǐng jìn ba!", "ru": "Дверь открыта, входите, пожалуйста!" },
+    { "id": "s2_1302", "level": 2, "lesson": 13, "source": "textbook", "hanzi": "外面刮大风了，快把窗户关上吧！", "pinyin": "Wàimian guā dà fēng le, kuài bǎ chuānghu guānshàng ba!", "ru": "На улице поднялся сильный ветер, скорее закрой окно!" },
+    { "id": "s2_1303", "level": 2, "lesson": 13, "source": "textbook", "hanzi": "离开房间的时候，别忘了关灯。", "pinyin": "Líkāi fángjiān de shíhou, bié wàng le guāndēng.", "ru": "Когда выходишь из комнаты, не забудь выключить свет." },
+    { "id": "s2_1304", "level": 2, "lesson": 13, "source": "textbook", "hanzi": "晚饭以后，爸爸妈妈常常去公园散步。", "pinyin": "Wǎnfàn yǐhòu, bàba māma chángcháng qù gōngyuán sànbù.", "ru": "После ужина папа с мамой часто ходят гулять в парк." },
+    { "id": "s2_1305", "level": 2, "lesson": 13, "source": "textbook", "hanzi": "手里拿着一本书的那个人是我们的汉语老师。", "pinyin": "Shǒulǐ názhe yī běn shū de nàge rén shì wǒmen de Hànyǔ lǎoshī.", "ru": "Тот человек, который держит в руке книгу, — наш преподаватель китайского языка." },
+    { "id": "s2_1306", "level": 2, "lesson": 13, "source": "life", "hanzi": "屋子里太闷热了，开着空调会舒服很多！", "pinyin": "Wūzi lǐ tài mēnrè le, kāizhe kōngtiáo huì shūfu hěn duō!", "ru": "В комнате слишком душно и жарко, с включённым кондиционером станет намного комфортнее!" },
+    { "id": "s2_1307", "level": 2, "lesson": 13, "source": "life", "hanzi": "出门前检查一下：手机、钱包、钥匙都拿好了吗？", "pinyin": "Chūmén qián jiǎnchá yīxià: shǒujī, qiánbāo, yàoshi dōu ná hǎo le ma?", "ru": "Перед выходом из дома проверь: телефон, кошелёк и ключи взял?" },
+    { "id": "s2_1308", "level": 2, "lesson": 13, "source": "life", "hanzi": "天阴沉沉的，出门手里拿着一把伞比较保险。", "pinyin": "Tiān yīnchénchén de, chūmén shǒulǐ názhe yī bǎ sǎn bǐjiào bǎoxiǎn.", "ru": "Небо хмурое, выходя из дома, надёжнее взять с собой зонт." },
+    { "id": "s2_1309", "level": 2, "lesson": 13, "source": "life", "hanzi": "妈妈在厨房做饭呢，香味都飘到客厅来了！", "pinyin": "Māma zài chúfáng zuòfàn ne, xiāngwèi dōu piāo dào kètīng lái le!", "ru": "Мама готовит еду на кухне, аромат уже долетел до гостиной!" },
+    { "id": "s2_1310", "level": 2, "lesson": 13, "source": "life", "hanzi": "空调开着的时候，记得把门和窗户都关好，省电！", "pinyin": "Kōngtiáo kāizhe de shíhou, jìde bǎ mén hé chuānghu dōu guānhǎo, shěngdiàn!", "ru": "Когда работает кондиционер, не забудь плотно закрыть дверь и окна — так экономнее!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l13_d1",
+      "level": "2",
+      "lesson": 13,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "咦，教室里的灯怎么还开着呢？大家不是都下课回家了吗？", "pinyin": "Yí, jiàoshì lǐ de dēng zěnme hái kāizhe ne? Dàjiā bú shì dōu xiàkè huí jiā le ma?", "ru": "Ой, почему в аудитории всё ещё горит свет? Разве все не ушли домой после занятий?" },
+        { "speaker": "B", "hanzi": "大卫还在里面复习呢，他刚才跟我说再看二十分钟书就关灯走。", "pinyin": "Dàwèi hái zài lǐmiàn fùxí ne, tā gāngcái gēn wǒ shuō zài kàn èrshí fēnzhōng shū jiù guāndēng zǒu.", "ru": "Дэвид всё ещё внутри повторяет материал, он только что сказал мне, что почитает ещё двадцать минут, выключит свет и уйдёт." }
+      ],
+      "question": "Почему в аудитории всё ещё горит свет?",
+      "options": ["Дэвид всё ещё там повторяет материал", "Забыли выключить после урока", "В аудитории идёт собрание"],
+      "correct": 0,
+      "note": "В диалоге сказано: «大卫还在里面复习呢» — Дэвид всё ещё внутри повторяет материал."
+    },
+    {
+      "id": "st_2_l13_d2",
+      "level": "2",
+      "lesson": 13,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "糟糕！我把门关上了才发现，钥匙忘在桌子上面了！", "pinyin": "Zāogāo! Wǒ bǎ mén guānshàng le cái fāxiàn, yàoshi wàng zài zhuōzi shàngmian le!", "ru": "Вот беда! Я захлопнул дверь и только потом понял, что забыл ключи на столе!" },
+        { "speaker": "B", "hanzi": "别着急！我包里正好拿着备用钥匙，十分钟后就到家给你开门！", "pinyin": "Bié zháojí! Wǒ bāo lǐ zhènghǎo názhe bèiyòng yàoshi, shí fēnzhōng hòu jiù dào jiā gěi nǐ kāimén!", "ru": "Не переживай! У меня в сумке как раз с собой запасной ключ, через десять минут буду дома и открою тебе дверь!" }
+      ],
+      "question": "Где собеседник A забыл свои ключи?",
+      "options": ["На столе (在桌子上面)", "В кармане куртки", "В университете"],
+      "correct": 0,
+      "note": "Он сказал: «钥匙忘在桌子上面了» — забыл ключи на столе."
+    },
+    {
+      "id": "st_2_l13_d3",
+      "level": "2",
+      "lesson": 13,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "晚饭吃好了，咱们一起出去散步吧！", "pinyin": "Wǎnfàn chī hǎo le, zánmen yīqǐ chūqù sànbù ba!", "ru": "Ужин закончен, давай выйдем вместе прогуляться!" },
+        { "speaker": "B", "hanzi": "好啊！不过外面风有点儿大，你多穿一件外套再出去吧。", "pinyin": "Hǎo a! Búguò wàimian fēng yǒudiǎnr dà, nǐ duō chuān yī jiàn wàitào zài chūqù ba.", "ru": "Хорошо! Только на улице ветер сильный, надень ещё одну куртку перед выходом." }
+      ],
+      "question": "Почему перед прогулкой советуют надеть куртку?",
+      "options": ["На улице сильный ветер (外面风有点儿大)", "Идёт сильный дождь", "На улице снег"],
+      "correct": 0,
+      "note": "В диалоге сказали: «外面风有点儿大，你多穿一件外套»."
+    },
+    {
+      "id": "st_2_l13_t1",
+      "level": "2",
+      "lesson": 13,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "每天晚饭以后，我和妻子都喜欢去小区旁边的公园散步。公园里空气很好，还有很多老人在跳舞、聊天。散步四十分钟以后回家，睡前喝一杯热牛奶，晚上睡得特别香！", "pinyin": "Měitiān wǎnfàn yǐhòu, wǒ hé qīzi dōu xǐhuan qù xiǎoqū pángbiān de gōngyuán sànbù. Gōngyuán lǐ kōngqì hěn hǎo, hái yǒu hěn duō lǎorén zài tiàowǔ, liáotiān. Sànbù sìshí fēnzhōng yǐhòu huí jiā, shuìqián hē yī bēi rè niúnǎi, wǎnshang shuì de tèbié xiāng!", "ru": "Каждый день после ужина мы с женой любим ходить гулять в парк рядом с жилым комплексом. В парке очень свежий воздух, а ещё много пожилых людей танцуют и болтают. Погуляв сорок минут, мы возвращаемся домой, перед сном выпиваем стакан тёплого молока и ночью спим особенно крепко!" }
+      ],
+      "question": "Сколько минут рассказчик с женой обычно гуляют в парке?",
+      "options": ["40 минут (四十分钟)", "15 минут", "2 часа"],
+      "correct": 0,
+      "note": "В тексте сказано: «散步四十分钟以后回家» — погуляв 40 минут, возвращаются домой."
+    }
+  ]
+}

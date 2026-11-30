@@ -1,0 +1,98 @@
+{
+  "level": 1,
+  "lesson": 9,
+  "title": "Урок 9. Погода, фрукты и самочувствие",
+  "grammar": ["怎么样", "太……了", "冷 / 热"],
+  "words": [
+    { "id": "w901", "level": 1, "lesson": 9, "hanzi": "天气", "pinyin": "tiānqì", "ru": "погода" },
+    { "id": "w902", "level": 1, "lesson": 9, "hanzi": "怎么样", "pinyin": "zěnmeyàng", "ru": "как, каков" },
+    { "id": "w903", "level": 1, "lesson": 9, "hanzi": "太", "pinyin": "tài", "ru": "слишком, чересчур" },
+    { "id": "w904", "level": 1, "lesson": 9, "hanzi": "热", "pinyin": "rè", "ru": "жаркий, горячий" },
+    { "id": "w905", "level": 1, "lesson": 9, "hanzi": "冷", "pinyin": "lěng", "ru": "холодный" },
+    { "id": "w906", "level": 1, "lesson": 9, "hanzi": "下雨", "pinyin": "xiàyǔ", "ru": "идёт дождь" },
+    { "id": "w907", "level": 1, "lesson": 9, "hanzi": "小姐", "pinyin": "xiǎojiě", "ru": "девушка, барышня, мисс" },
+    { "id": "w908", "level": 1, "lesson": 9, "hanzi": "来", "pinyin": "lái", "ru": "приходить, приезжать" },
+    { "id": "w909", "level": 1, "lesson": 9, "hanzi": "身体", "pinyin": "shēntǐ", "ru": "тело, здоровье" },
+    { "id": "w910", "level": 1, "lesson": 9, "hanzi": "爱", "pinyin": "ài", "ru": "любить" },
+    { "id": "w911", "level": 1, "lesson": 9, "hanzi": "些", "pinyin": "xiē", "ru": "несколько, немного (счётн. сл.)" },
+    { "id": "w912", "level": 1, "lesson": 9, "hanzi": "水果", "pinyin": "shuǐguǒ", "ru": "фрукты" },
+    { "id": "w913", "level": 1, "lesson": 9, "hanzi": "水", "pinyin": "shuǐ", "ru": "вода" },
+    { "id": "w914", "level": 1, "lesson": 9, "hanzi": "下雪", "pinyin": "xiàxuě", "ru": "идёт снег", "tag": "life" },
+    { "id": "w915", "level": 1, "lesson": 9, "hanzi": "苹果", "pinyin": "píngguǒ", "ru": "яблоко", "tag": "life" },
+    { "id": "w916", "level": 1, "lesson": 9, "hanzi": "舒服", "pinyin": "shūfu", "ru": "комфортно, хорошо себя чувствовать", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s901", "level": 1, "lesson": 9, "source": "textbook", "hanzi": "昨天北京的天气怎么样？——太热了！", "pinyin": "Zuótiān Běijīng de tiānqì zěnmeyàng? —— Tài rè le!", "ru": "Какая вчера была погода в Пекине? — Было слишком жарко!" },
+    { "id": "s902", "level": 1, "lesson": 9, "source": "textbook", "hanzi": "明天会下雨吗？——明天不会下雨。", "pinyin": "Míngtiān huì xiàyǔ ma? —— Míngtiān bú huì xiàyǔ.", "ru": "Завтра пойдёт дождь? — Завтра дождя не будет." },
+    { "id": "s903", "level": 1, "lesson": 9, "source": "textbook", "hanzi": "王小姐今天没来学校，她身体不太好。", "pinyin": "Wáng xiǎojiě jīntiān méi lái xuéxiào, tā shēntǐ bú tài hǎo.", "ru": "Мисс Ван сегодня не пришла в школу, она не очень хорошо себя чувствует." },
+    { "id": "s904", "level": 1, "lesson": 9, "source": "textbook", "hanzi": "多吃些水果，多喝水，对身体好。", "pinyin": "Duō chī xiē shuǐguǒ, duō hē shuǐ, duì shēntǐ hǎo.", "ru": "Ешь побольше фруктов и пей побольше воды — это полезно для здоровья." },
+    { "id": "s905", "level": 1, "lesson": 9, "source": "textbook", "hanzi": "我女儿很爱吃水果，最爱吃苹果。", "pinyin": "Wǒ nǚ'ér hěn ài chī shuǐguǒ, zuì ài chī píngguǒ.", "ru": "Моя дочь очень любит есть фрукты, больше всего любит яблоки." },
+    { "id": "s906", "level": 1, "lesson": 9, "source": "life", "hanzi": "俄罗斯冬天太冷了，经常下雪！", "pinyin": "Éluósī dōngtiān tài lěng le, jīngcháng xiàxuě!", "ru": "Зимой в России слишком холодно, часто идёт снег!" },
+    { "id": "s907", "level": 1, "lesson": 9, "source": "life", "hanzi": "外面下雨了，你带伞了吗？别淋感冒了！", "pinyin": "Wàimian xiàyǔ le, nǐ dài sǎn le ma? Bié lín gǎnmào le!", "ru": "На улице дождь пошёл, ты взял зонт? Не простудись под дождём!" },
+    { "id": "s908", "level": 1, "lesson": 9, "source": "life", "hanzi": "今天天气真舒服，不冷也不热，咱们出去走走吧！", "pinyin": "Jīntiān tiānqì zhēn shūfu, bù lěng yě bú rè, zánmen chūqù zǒuzou ba!", "ru": "Сегодня погода просто чудесная, ни холодно, ни жарко, давай выйдем прогуляться!" },
+    { "id": "s909", "level": 1, "lesson": 9, "source": "life", "hanzi": "你看起来不太舒服，是不是发烧了？快多喝点儿热水！", "pinyin": "Nǐ kàn qǐlái bú tài shūfu, shì bú shì fāshāo le? Kuài duō hē diǎnr rèshuǐ!", "ru": "Ты выглядишь неважно, у тебя случайно не температура? Скорее попей побольше горячей воды!" },
+    { "id": "s910", "level": 1, "lesson": 9, "source": "life", "hanzi": "我顺路去超市买了些苹果和香蕉，一起吃吧！", "pinyin": "Wǒ shùnlù qù chāoshì mǎi le xiē píngguǒ hé xiāngjiāo, yīqǐ chī ba!", "ru": "Я по пути зашёл в супермаркет и купил немного яблок и бананов, давай поедим вместе!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l9_d1",
+      "level": "1",
+      "lesson": 9,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "李小姐，今天天气怎么样？会下雨吗？", "pinyin": "Lǐ xiǎojiě, jīntiān tiānqì zěnmeyàng? Huì xiàyǔ ma?", "ru": "Мисс Ли, какая сегодня погода? Дождь будет?" },
+        { "speaker": "B", "hanzi": "今天不会下雨，但是天气太冷了，你多穿点儿衣服吧。", "pinyin": "Jīntiān bú huì xiàyǔ, dànshì tiānqì tài lěng le, nǐ duō chuān diǎnr yīfu ba.", "ru": "Сегодня дождя не будет, но погода слишком холодная, оденься потеплее." }
+      ],
+      "question": "Какая сегодня погода по словам мисс Ли?",
+      "options": ["Слишком холодно, но без дождя", "Идёт сильный дождь", "Слишком жарко"],
+      "correct": 0,
+      "note": "Мисс Ли сказала: «不会下雨，但是天气太冷了» — дождя не будет, но слишком холодно."
+    },
+    {
+      "id": "st_1_l9_d2",
+      "level": "1",
+      "lesson": 9,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，你昨天怎么没来上课？身体不舒服吗？", "pinyin": "Dàwèi, nǐ zuótiān zěnme méi lái shàngkè? Shēntǐ bù shūfu ma?", "ru": "Дэвид, почему ты вчера не пришёл на занятия? Плохо себя чувствовал?" },
+        { "speaker": "B", "hanzi": "是啊，有点儿冷，不太舒服。医生让我多喝水、多吃些水果，今天好多了！", "pinyin": "Shì a, yǒudiǎnr lěng, bú tài shūfu. Yīshēng ràng wǒ duō hē shuǐ, duō chī xiē shuǐguǒ, jīntiān hǎo duō le!", "ru": "Да, знобило немного, неважно себя чувствовал. Врач велел пить побольше воды и есть побольше фруктов — сегодня уже намного лучше!" }
+      ],
+      "question": "Что врач посоветовал Дэвиду?",
+      "options": ["Пить побольше воды и есть побольше фруктов", "Не выходить на улицу неделю", "Пить кофе"],
+      "correct": 0,
+      "note": "Врач посоветовал: «多喝水、多吃些水果» — больше пить воды и есть фруктов."
+    },
+    {
+      "id": "st_1_l9_d3",
+      "level": "1",
+      "lesson": 9,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "妈妈，下午你想去商店买什么？", "pinyin": "Māma, xiàwǔ nǐ xiǎng qù shāngdiàn mǎi shénme?", "ru": "Мама, что ты хочешь купить в магазине после обеда?" },
+        { "speaker": "B", "hanzi": "我想买些水果。你爱吃苹果吗？", "pinyin": "Wǒ xiǎng mǎi xiē shuǐguǒ. Nǐ ài chī píngguǒ ma?", "ru": "Я хочу купить немного фруктов. Ты любишь яблоки?" },
+        { "speaker": "A", "hanzi": "我很爱吃苹果！", "pinyin": "Wǒ hěn ài chī píngguǒ!", "ru": "Я очень люблю яблоки!" }
+      ],
+      "question": "Какие фрукты очень любит первый собеседник?",
+      "options": ["Яблоки (苹果)", "Бананы", "Арбуз"],
+      "correct": 0,
+      "note": "Собеседник A ответил: «我很爱吃苹果» — «Я очень люблю яблоки»."
+    },
+    {
+      "id": "st_1_l9_t1",
+      "level": "1",
+      "lesson": 9,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "北京的秋天天气最好，不冷也不热，非常舒服。冬天有点儿冷，有时候还会下雪。不管什么天气，每天多喝水、多吃些水果，身体才会一直健康！", "pinyin": "Běijīng de qiūtiān tiānqì zuì hǎo, bù lěng yě bú rè, fēicháng shūfu. Dōngtiān yǒudiǎnr lěng, yǒushíhou hái huì xiàxuě. Bùguǎn shénme tiānqì, měitiān duō hē shuǐ, duō chī xiē shuǐguǒ, shēntǐ cái huì yīzhí jiànkāng!", "ru": "Осенью в Пекине самая лучшая погода: ни холодно, ни жарко, очень комфортно. Зимой немного холодно, иногда даже идёт снег. Но в любую погоду нужно каждый день пить побольше воды и есть побольше фруктов, чтобы здоровье всегда оставалось крепким!" }
+      ],
+      "question": "Какая погода в Пекине осенью?",
+      "options": ["Ни холодно, ни жарко, очень комфортно", "Часто идёт дождь", "Слишком жарко"],
+      "correct": 0,
+      "note": "В тексте сказано: «北京的秋天天气最好，不冷也不热，非常舒服»."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "level": 2,
+  "lesson": 7,
+  "title": "Урок 7. Дом, дорога и расстояние",
+  "grammar": ["A 离 B + прил.", "往 + направление + 走", "快 / 慢"],
+  "words": [
+    { "id": "w2_701", "level": 2, "lesson": 7, "hanzi": "离", "pinyin": "lí", "ru": "от, до (о расстоянии и времени)" },
+    { "id": "w2_702", "level": 2, "lesson": 7, "hanzi": "小时", "pinyin": "xiǎoshí", "ru": "час (длительность)" },
+    { "id": "w2_703", "level": 2, "lesson": 7, "hanzi": "慢", "pinyin": "màn", "ru": "медленный, медленно" },
+    { "id": "w2_704", "level": 2, "lesson": 7, "hanzi": "快", "pinyin": "kuài", "ru": "быстрый, быстро; скоро" },
+    { "id": "w2_705", "level": 2, "lesson": 7, "hanzi": "路", "pinyin": "lù", "ru": "дорога, путь, маршрут" },
+    { "id": "w2_706", "level": 2, "lesson": 7, "hanzi": "路口", "pinyin": "lùkǒu", "ru": "перекрёсток" },
+    { "id": "w2_707", "level": 2, "lesson": 7, "hanzi": "往", "pinyin": "wǎng", "ru": "в направлении, по направлению к" },
+    { "id": "w2_708", "level": 2, "lesson": 7, "hanzi": "右边", "pinyin": "yòubian", "ru": "правая сторона, справа" },
+    { "id": "w2_709", "level": 2, "lesson": 7, "hanzi": "前面", "pinyin": "qiánmian", "ru": "впереди, передняя сторона" },
+    { "id": "w2_710", "level": 2, "lesson": 7, "hanzi": "后面", "pinyin": "hòumian", "ru": "позади, сзади" },
+    { "id": "w2_711", "level": 2, "lesson": 7, "hanzi": "堵车", "pinyin": "dǔchē", "ru": "пробка, затор на дороге", "tag": "life" },
+    { "id": "w2_712", "level": 2, "lesson": 7, "hanzi": "红绿灯", "pinyin": "hónglǜdēng", "ru": "светофор", "tag": "life" },
+    { "id": "w2_713", "level": 2, "lesson": 7, "hanzi": "导航", "pinyin": "dǎoháng", "ru": "навигатор, навигация", "tag": "life" },
+    { "id": "w2_714", "level": 2, "lesson": 7, "hanzi": "迷路", "pinyin": "mílù", "ru": "заблудиться, сбиться с пути", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_701", "level": 2, "lesson": 7, "source": "textbook", "hanzi": "你家离公司远吗？——很远，坐地铁要一个小时。", "pinyin": "Nǐ jiā lí gōngsī yuǎn ma? —— Hěn yuǎn, zuò dìtiě yào yī gè xiǎoshí.", "ru": "Твой дом далеко от компании? — Очень далеко, на метро ехать целый час." },
+    { "id": "s2_702", "level": 2, "lesson": 7, "source": "textbook", "hanzi": "从这儿往前走，到前面的路口往右拐就到了。", "pinyin": "Cóng zhèr wǎng qián zǒu, dào qiánmian de lùkǒu wǎng yòu guǎi jiù dào le.", "ru": "Отсюда идите прямо вперёд, на ближайшем перекрёстке поверните направо — и сразу придёте." },
+    { "id": "s2_703", "level": 2, "lesson": 7, "source": "textbook", "hanzi": "走得太慢了，快一点儿吧，电影马上要开始了！", "pinyin": "Zǒu de tài màn le, kuài yīdiǎnr ba, diànyǐng mǎshàng yào kāishǐ le!", "ru": "Идём слишком медленно, давай побыстрее, фильм вот-вот начнётся!" },
+    { "id": "s2_704", "level": 2, "lesson": 7, "source": "textbook", "hanzi": "学校在医院的左边，银行在医院的右边。", "pinyin": "Xuéxiào zài yīyuàn de zuǒbian, yínháng zài yīyuàn de yòubian.", "ru": "Школа находится слева от больницы, а банк — справа от больницы." },
+    { "id": "s2_705", "level": 2, "lesson": 7, "source": "textbook", "hanzi": "小狗在椅子后面睡觉，不在前面。", "pinyin": "Xiǎo gǒu zài yǐzi hòumian shuìjiào, bú zài qiánmian.", "ru": "Щенок спит позади стула, а не впереди." },
+    { "id": "s2_706", "level": 2, "lesson": 7, "source": "life", "hanzi": "今天早高峰路上堵车堵得厉害，我差点儿迟到！", "pinyin": "Jīntiān zǎo gāofēng lùshang dǔchē dǔ de lìhai, wǒ chàdiǎnr chídào!", "ru": "Сегодня в утренний час пик на дорогах страшные пробки, я чуть не опоздал!" },
+    { "id": "s2_707", "level": 2, "lesson": 7, "source": "life", "hanzi": "过了前面那个红绿灯，再往左走一百米就是地铁站。", "pinyin": "Guò le qiánmian nàge hónglǜdēng, zài wǎng zuǒ zǒu yībǎi mǐ jiù shì dìtiězhàn.", "ru": "Пройдёшь тот светофор впереди, потом повернёшь налево и через сто метров будет станция метро." },
+    { "id": "s2_708", "level": 2, "lesson": 7, "source": "life", "hanzi": "新城市路况不熟，出门最好打开手机导航，免得迷路！", "pinyin": "Xīn chéngshì lùkuàng bù shú, chūmén zuì hǎo dǎkāi shǒujī dǎoháng, miǎnde mílù!", "ru": "В незнакомом городе дороги не знаешь — выходя из дома, лучше включить навигатор на телефоне, чтобы не заблудиться!" },
+    { "id": "s2_709", "level": 2, "lesson": 7, "source": "life", "hanzi": "老师，您说得太快了，我没听清，能说慢一点儿吗？", "pinyin": "Lǎoshī, nín shuō de tài kuài le, wǒ méi tīngqīng, néng shuō màn yīdiǎnr ma?", "ru": "Учитель, вы говорите слишком быстро, я не расслышал, можно говорить помедленнее?" },
+    { "id": "s2_710", "level": 2, "lesson": 7, "source": "life", "hanzi": "我家离火车站特别近，走路五分钟就能到！", "pinyin": "Wǒ jiā lí huǒchēzhàn tèbié jìn, zǒulù wǔ fēnzhōng jiù néng dào!", "ru": "Мой дом совсем близко к вокзалу, пешком можно дойти за пять минут!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l7_d1",
+      "level": "2",
+      "lesson": 7,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，离这儿最近的银行在哪儿？", "pinyin": "Qǐngwèn, lí zhèr zuìjìn de yínháng zài nǎr?", "ru": "Подскажите, пожалуйста, где ближайший отсюда банк?" },
+        { "speaker": "B", "hanzi": "从这个路口往前走，过了红绿灯往右边看，就在医院旁边。", "pinyin": "Cóng zhège lùkǒu wǎng qián zǒu, guò le hónglǜdēng wǎng yòubian kàn, jiù zài yīyuàn pángbiān.", "ru": "От этого перекрёстка идите прямо, пройдёте светофор, посмотрите направо — он прямо рядом с больницей." },
+        { "speaker": "A", "hanzi": "走路要多长时间？——大概五六分钟就到了。", "pinyin": "Zǒulù yào duō cháng shíjiān? —— Dàgài wǔ liù fēnzhōng jiù dào le.", "ru": "Сколько времени идти пешком? — Примерно пять-шесть минут." }
+      ],
+      "question": "Где находится ближайший банк?",
+      "options": ["Справа за светофором, рядом с больницей", "Слева от школы", "В часе езды на метро"],
+      "correct": 0,
+      "note": "Прохожий объяснил: «过了红绿灯往右边看，就在医院旁边»."
+    },
+    {
+      "id": "st_2_l7_d2",
+      "level": "2",
+      "lesson": 7,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "喂，安娜，你怎么还没到咖啡馆呀？我等了半个小时了！", "pinyin": "Wèi, Ānnà, nǐ zěnme hái méi dào kāfēiguǎn ya? Wǒ děng le bàn gè xiǎoshí le!", "ru": "Алло, Анна, почему ты всё ещё не доехала до кофейни? Я жду уже полчаса!" },
+        { "speaker": "B", "hanzi": "对不起！我刚才没开导航，在老城区迷路了，而且路上又堵车，我再过十分钟一定到！", "pinyin": "Duìbuqǐ! Wǒ gāngcái méi kāi dǎoháng, zài lǎo chéngqū mílù le, érqiě lùshang yòu dǔchē, wǒ zài guò shí fēnzhōng yīdìng dào!", "ru": "Извини! Я не включила навигатор и заблудилась в старом районе, к тому же на дорогах ещё и пробка — через десять минут точно буду!" }
+      ],
+      "question": "Почему Анна опоздала в кофейню?",
+      "options": ["Заблудилась без навигатора и попала в пробку", "Забыла о встрече", "Уехала не в тот город"],
+      "correct": 0,
+      "note": "Анна сказала: «没开导航，在老城区迷路了，而且路上又堵车»."
+    },
+    {
+      "id": "st_2_l7_d3",
+      "level": "2",
+      "lesson": 7,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王明，你新搬的家离学校远不远？", "pinyin": "Wáng Míng, nǐ xīn bān de jiā lí xuéxiào yuǎn bù yuǎn?", "ru": "Ван Мин, твой новый дом далеко от университета?" },
+        { "speaker": "B", "hanzi": "比以前近多了！以前坐公共汽车要一个小时，现在坐地铁只要十五分钟。", "pinyin": "Bǐ yǐqián jìn duō le! Yǐqián zuò gōnggòng qìchē yào yī gè xiǎoshí, xiànzài zuò dìtiě zhǐ yào shíwǔ fēnzhōng.", "ru": "Намного ближе, чем раньше! Раньше на автобусе приходилось ехать целый час, а теперь на метро всего пятнадцать минут." }
+      ],
+      "question": "Сколько времени теперь занимает дорога Ван Мина на метро до университета?",
+      "options": ["15 минут (十五分钟)", "1 час (一个小时)", "40 минут"],
+      "correct": 0,
+      "note": "Ван Мин сказал: «现在坐地铁只要十五分钟» — на метро всего пятнадцать минут."
+    },
+    {
+      "id": "st_2_l7_t1",
+      "level": "2",
+      "lesson": 7,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "刚来中国旅游的时候，我最怕迷路，因为很多路名都记不住。后来我学会了用中国的手机导航，只要输入想去的地方，怎么走、坐几路车、在哪个路口往左还是往右转，上面写得清清楚楚，再也不怕走错路了！", "pinyin": "Gāng lái Zhōngguó lǚyóu de shíhou, wǒ zuì pà mílù, yīnwèi hěn duō lùmíng dōu jì bú zhù. Hòulái wǒ xuéhuì le yòng Zhōngguó de shǒujī dǎoháng, zhǐyào shūrù xiǎng qù de dìfang, zěnme zǒu, zuò jǐ lù chē, zài nǎge lùkǒu wǎng zuǒ háishi wǎng yòu zhuǎn, shàngmian xiě de qīngqīngchǔchǔ, zài yě bú pà zǒucuò lù le!", "ru": "Когда я только приехал путешествовать в Китай, больше всего боялся заблудиться, потому что не мог запомнить названия улиц. Потом я научился пользоваться китайским навигатором на телефоне: достаточно ввести нужное место — и там предельно чётко написано, как идти, на какой автобус сесть и на каком перекрёстке повернуть налево или направо. Больше я не боюсь пойти не туда!" }
+      ],
+      "question": "Чего рассказчик больше всего боялся, когда только приехал в Китай?",
+      "options": ["Заблудиться (迷路)", "Острой еды", "Холодной погоды"],
+      "correct": 0,
+      "note": "В тексте сказано: «我最怕迷路，因为很多路名都记不住» — больше всего боялся заблудиться."
+    }
+  ]
+}

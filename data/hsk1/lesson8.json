@@ -1,0 +1,98 @@
+{
+  "level": 1,
+  "lesson": 8,
+  "title": "Урок 8. Время, часы и распорядок дня",
+  "grammar": ["几点几分", "……的时候", "前 / 后"],
+  "words": [
+    { "id": "w801", "level": 1, "lesson": 8, "hanzi": "现在", "pinyin": "xiànzài", "ru": "сейчас, теперь" },
+    { "id": "w802", "level": 1, "lesson": 8, "hanzi": "点", "pinyin": "diǎn", "ru": "час (времени)" },
+    { "id": "w803", "level": 1, "lesson": 8, "hanzi": "分", "pinyin": "fēn", "ru": "минута" },
+    { "id": "w804", "level": 1, "lesson": 8, "hanzi": "中午", "pinyin": "zhōngwǔ", "ru": "полдень, обеденное время" },
+    { "id": "w805", "level": 1, "lesson": 8, "hanzi": "吃饭", "pinyin": "chīfàn", "ru": "кушать, обедать/ужинать" },
+    { "id": "w806", "level": 1, "lesson": 8, "hanzi": "时候", "pinyin": "shíhou", "ru": "время, момент, когда" },
+    { "id": "w807", "level": 1, "lesson": 8, "hanzi": "回", "pinyin": "huí", "ru": "возвращаться" },
+    { "id": "w808", "level": 1, "lesson": 8, "hanzi": "我们", "pinyin": "wǒmen", "ru": "мы" },
+    { "id": "w809", "level": 1, "lesson": 8, "hanzi": "电影", "pinyin": "diànyǐng", "ru": "фильм, кино" },
+    { "id": "w810", "level": 1, "lesson": 8, "hanzi": "住", "pinyin": "zhù", "ru": "жить, проживать" },
+    { "id": "w811", "level": 1, "lesson": 8, "hanzi": "前", "pinyin": "qián", "ru": "до, перед, впереди" },
+    { "id": "w812", "level": 1, "lesson": 8, "hanzi": "北京", "pinyin": "Běijīng", "ru": "Пекин" },
+    { "id": "w813", "level": 1, "lesson": 8, "hanzi": "早上", "pinyin": "zǎoshang", "ru": "утро", "tag": "life" },
+    { "id": "w814", "level": 1, "lesson": 8, "hanzi": "晚上", "pinyin": "wǎnshang", "ru": "вечер", "tag": "life" },
+    { "id": "w815", "level": 1, "lesson": 8, "hanzi": "起床", "pinyin": "qǐchuáng", "ru": "вставать с постели", "tag": "life" },
+    { "id": "w816", "level": 1, "lesson": 8, "hanzi": "回家", "pinyin": "huí jiā", "ru": "возвращаться домой", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s801", "level": 1, "lesson": 8, "source": "textbook", "hanzi": "请问，现在几点？——现在十点十分。", "pinyin": "Qǐngwèn, xiànzài jǐ diǎn? —— Xiànzài shí diǎn shí fēn.", "ru": "Скажите, пожалуйста, сколько сейчас времени? — Сейчас десять часов десять минут." },
+    { "id": "s802", "level": 1, "lesson": 8, "source": "textbook", "hanzi": "中午十二点我们一起去吃饭吧！", "pinyin": "Zhōngwǔ shí'èr diǎn wǒmen yīqǐ qù chīfàn ba!", "ru": "Давай в двенадцать часов дня вместе пойдём пообедаем!" },
+    { "id": "s803", "level": 1, "lesson": 8, "source": "textbook", "hanzi": "你什么时候回家？——下午五点前回家。", "pinyin": "Nǐ shénme shíhou huí jiā? —— Xiàwǔ wǔ diǎn qián huí jiā.", "ru": "Когда ты вернёшься домой? — Вернусь домой до пяти часов вечера." },
+    { "id": "s804", "level": 1, "lesson": 8, "source": "textbook", "hanzi": "晚上七点半我们去看电影，好吗？", "pinyin": "Wǎnshang qī diǎn bàn wǒmen qù kàn diànyǐng, hǎo ma?", "ru": "Вечером в половине восьмого пойдём смотреть фильм, хорошо?" },
+    { "id": "s805", "level": 1, "lesson": 8, "source": "textbook", "hanzi": "李老师在北京住了三年了。", "pinyin": "Lǐ lǎoshī zài Běijīng zhù le sān nián le.", "ru": "Учитель Ли живёт в Пекине уже три года." },
+    { "id": "s806", "level": 1, "lesson": 8, "source": "life", "hanzi": "糟糕，已经八点一刻了，我快迟到了！", "pinyin": "Zāogāo, yǐjīng bā diǎn yī kè le, wǒ kuài chídào le!", "ru": "Ой, уже четверть девятого, я сейчас опоздаю!" },
+    { "id": "s807", "level": 1, "lesson": 8, "source": "life", "hanzi": "你平时早上几点起床？——我一般七点半起床。", "pinyin": "Nǐ píngshí zǎoshang jǐ diǎn qǐchuáng? —— Wǒ yībān qī diǎn bàn qǐchuáng.", "ru": "Во сколько ты обычно встаёшь по утрам? — Я обычно встаю в семь тридцать." },
+    { "id": "s808", "level": 1, "lesson": 8, "source": "life", "hanzi": "吃饭的时候不要看手机，对眼睛不好。", "pinyin": "Chīfàn de shíhou bú yào kàn shǒujī, duì yǎnjing bù hǎo.", "ru": "Во время еды не смотри в телефон, это вредно для глаз." },
+    { "id": "s809", "level": 1, "lesson": 8, "source": "life", "hanzi": "电影几点开始？我们提前十分钟到电影院吧！", "pinyin": "Diànyǐng jǐ diǎn kāishǐ? Wǒmen tíqián shí fēnzhōng dào diànyǐngyuàn ba!", "ru": "Во сколько начинается фильм? Давай приедем в кинотеатр за десять минут!" },
+    { "id": "s810", "level": 1, "lesson": 8, "source": "life", "hanzi": "我在北京住的时候，每天中午都去学校食堂吃饭。", "pinyin": "Wǒ zài Běijīng zhù de shíhou, měitiān zhōngwǔ dōu qù xuéxiào shítáng chīfàn.", "ru": "Когда я жил в Пекине, каждый день в обед ходил есть в университетскую столовую." }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l8_d1",
+      "level": "1",
+      "lesson": 8,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，现在几点了？", "pinyin": "Dàwèi, xiànzài jǐ diǎn le?", "ru": "Дэвид, который сейчас час?" },
+        { "speaker": "B", "hanzi": "现在十一点四十了。中午我们去哪儿吃饭？", "pinyin": "Xiànzài shíyī diǎn sìshí le. Zhōngwǔ wǒmen qù nǎr chīfàn?", "ru": "Сейчас одиннадцать сорок. Куда пойдём обедать в полдень?" },
+        { "speaker": "A", "hanzi": "十二点我们去学校旁边的中国饭馆吃饭吧！", "pinyin": "Shí'èr diǎn wǒmen qù xuéxiào pángbiān de Zhōngguó fànguǎn chīfàn ba!", "ru": "В двенадцать часов давай пойдём пообедаем в китайском ресторанчике рядом со школой!" }
+      ],
+      "question": "Во сколько друзья собираются пойти обедать?",
+      "options": ["В 12:00 (十二点)", "В 11:40 (十一点四十)", "В 13:00 (一点)"],
+      "correct": 0,
+      "note": "Они договорились пойти обедать в двенадцать часов: «十二点我们去...吃饭吧»."
+    },
+    {
+      "id": "st_1_l8_d2",
+      "level": "1",
+      "lesson": 8,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "小王，你今晚什么时候回家？", "pinyin": "Xiǎo Wáng, nǐ jīnwǎn shénme shíhou huí jiā?", "ru": "Сяо Ван, когда ты сегодня вечером вернёшься домой?" },
+        { "speaker": "B", "hanzi": "我六点前回家。晚上七点半我想和朋友一起去看电影。", "pinyin": "Wǒ liù diǎn qián huí jiā. Wǎnshang qī diǎn bàn wǒ xiǎng hé péngyou yīqǐ qù kàn diànyǐng.", "ru": "Я вернусь домой до шести. А в семь тридцать вечера хочу пойти с другом в кино." }
+      ],
+      "question": "До скольких часов Сяо Ван вернётся домой?",
+      "options": ["До 6:00 вечера (六点前)", "В 7:30 вечера (七点半)", "После 8:00 вечера"],
+      "correct": 0,
+      "note": "Сяо Ван сказал: «我六点前回家» — он вернётся домой до шести часов."
+    },
+    {
+      "id": "st_1_l8_d3",
+      "level": "1",
+      "lesson": 8,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，王老师现在在北京吗？", "pinyin": "Qǐngwèn, Wáng lǎoshī xiànzài zài Běijīng ma?", "ru": "Скажите, пожалуйста, учитель Ван сейчас в Пекине?" },
+        { "speaker": "B", "hanzi": "在，她就住在我们学校旁边，星期五前都在北京。", "pinyin": "Zài, tā jiù zhù zài wǒmen xuéxiào pángbiān, xīngqīwǔ qián dōu zài Běijīng.", "ru": "Да, она живёт прямо рядом с нашей школой и до пятницы будет в Пекине." }
+      ],
+      "question": "Где живёт учитель Ван?",
+      "options": ["Рядом со школой в Пекине", "В больнице", "В России"],
+      "correct": 0,
+      "note": "В диалоге указано: «她就住在我们学校旁边» — она живёт прямо рядом со школой."
+    },
+    {
+      "id": "st_1_l8_t1",
+      "level": "1",
+      "lesson": 8,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "我每天早上七点起床，八点去学校上课。中午十二点一刻我和同学一起吃饭。下午五点回家，晚上有空的时候喜欢看中国电影。", "pinyin": "Wǒ měitiān zǎoshang qī diǎn qǐchuáng, bā diǎn qù xuéxiào shàngkè. Zhōngwǔ shí'èr diǎn yī kè wǒ hé tóngxué yīqǐ chīfàn. Xiàwǔ wǔ diǎn huí jiā, wǎnshang yǒu kòng de shíhou xǐhuan kàn Zhōngguó diànyǐng.", "ru": "Каждый день утром я встаю в семь часов, в восемь иду в школу на занятия. В полдень в двенадцать пятнадцать мы с одногруппниками вместе обедаем. В пять вечера я возвращаюсь домой, а вечером, когда есть свободное время, люблю смотреть китайские фильмы." }
+      ],
+      "question": "Во сколько рассказчик обычно встаёт утром?",
+      "options": ["В 7:00 (七点)", "В 8:00 (八点)", "В 12:15 (十二点一刻)"],
+      "correct": 0,
+      "note": "В тексте сказано: «我每天早上七点起床» — «Каждый день утром я встаю в 7 часов»."
+    }
+  ]
+}

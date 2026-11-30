@@ -1,0 +1,98 @@
+{
+  "level": 1,
+  "lesson": 13,
+  "title": "Урок 13. Поездки, метро и направления",
+  "grammar": ["怎么走", "坐地铁 / 出租车", "远 / 近"],
+  "words": [
+    { "id": "w1301", "level": 1, "lesson": 13, "hanzi": "到", "pinyin": "dào", "ru": "прибывать, добираться, до" },
+    { "id": "w1302", "level": 1, "lesson": 13, "hanzi": "火车站", "pinyin": "huǒchēzhàn", "ru": "железнодорожный вокзал" },
+    { "id": "w1303", "level": 1, "lesson": 13, "hanzi": "飞机场", "pinyin": "fēijīchǎng", "ru": "аэропорт" },
+    { "id": "w1304", "level": 1, "lesson": 13, "hanzi": "怎么", "pinyin": "zěnme", "ru": "как, каким образом" },
+    { "id": "w1305", "level": 1, "lesson": 13, "hanzi": "走", "pinyin": "zǒu", "ru": "идти (пешком), уходить" },
+    { "id": "w1306", "level": 1, "lesson": 13, "hanzi": "地铁", "pinyin": "dìtiě", "ru": "метро" },
+    { "id": "w1307", "level": 1, "lesson": 13, "hanzi": "公共汽车", "pinyin": "gōnggòng qìchē", "ru": "рейсовый автобус" },
+    { "id": "w1308", "level": 1, "lesson": 13, "hanzi": "出租车", "pinyin": "chūzūchē", "ru": "такси" },
+    { "id": "w1309", "level": 1, "lesson": 13, "hanzi": "远", "pinyin": "yuǎn", "ru": "далёкий, далеко" },
+    { "id": "w1310", "level": 1, "lesson": 13, "hanzi": "近", "pinyin": "jìn", "ru": "близкий, близко" },
+    { "id": "w1311", "level": 1, "lesson": 13, "hanzi": "地铁站", "pinyin": "dìtiězhàn", "ru": "станция метро", "tag": "life" },
+    { "id": "w1312", "level": 1, "lesson": 13, "hanzi": "打车", "pinyin": "dǎchē", "ru": "ехать на такси / вызвать такси", "tag": "life" },
+    { "id": "w1313", "level": 1, "lesson": 13, "hanzi": "左", "pinyin": "zuǒ", "ru": "левый, налево", "tag": "life" },
+    { "id": "w1314", "level": 1, "lesson": 13, "hanzi": "右", "pinyin": "yòu", "ru": "правый, направо", "tag": "life" },
+    { "id": "w1315", "level": 1, "lesson": 13, "hanzi": "一直走", "pinyin": "yīzhí zǒu", "ru": "идти прямо", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s1301", "level": 1, "lesson": 13, "source": "textbook", "hanzi": "请问，到火车站怎么走？——你可以坐地铁去。", "pinyin": "Qǐngwèn, dào huǒchēzhàn zěnme zǒu? —— Nǐ kěyǐ zuò dìtiě qù.", "ru": "Подскажите, пожалуйста, как добраться до вокзала? — Можете поехать на метро." },
+    { "id": "s1302", "level": 1, "lesson": 13, "source": "textbook", "hanzi": "飞机场离这儿远吗？——很远，坐出租车要四十分钟。", "pinyin": "Fēijīchǎng lí zhèr yuǎn ma? —— Hěn yuǎn, zuò chūzūchē yào sìshí fēnzhōng.", "ru": "Аэропорт далеко отсюда? — Очень далеко, на такси ехать сорок минут." },
+    { "id": "s1303", "level": 1, "lesson": 13, "source": "textbook", "hanzi": "学校离我家很近，我每天走路去学校。", "pinyin": "Xuéxiào lí wǒ jiā hěn jìn, wǒ měitiān zǒulù qù xuéxiào.", "ru": "Школа очень близко от моего дома, я каждый день хожу в школу пешком." },
+    { "id": "s1304", "level": 1, "lesson": 13, "source": "textbook", "hanzi": "你怎么去医院？——我坐公共汽车去。", "pinyin": "Nǐ zěnme qù yīyuàn? —— Wǒ zuò gōnggòng qìchē qù.", "ru": "Как ты поедешь в больницу? — Я поеду на автобусе." },
+    { "id": "s1305", "level": 1, "lesson": 13, "source": "textbook", "hanzi": "坐地铁到北京站只要十五分钟，非常方便。", "pinyin": "Zuò dìtiě dào Běijīngzhàn zhǐ yào shíwǔ fēnzhōng, fēicháng fāngbiàn.", "ru": "На метро до Пекинского вокзала всего пятнадцать минут, очень удобно." },
+    { "id": "s1306", "level": 1, "lesson": 13, "source": "life", "hanzi": "不好意思，请问最近的地铁站怎么走？——往前一直走，然后往右转就到了！", "pinyin": "Bù hǎoyìsi, qǐngwèn zuìjìn de dìtiězhàn zěnme zǒu? —— Wǎng qián yīzhí zǒu, ránhòu wǎng yòu zhuǎn jiù dào le!", "ru": "Извините, подскажите, как пройти к ближайшей станции метро? — Идите прямо вперёд, а потом поверните направо, и сразу придёте!" },
+    { "id": "s1307", "level": 1, "lesson": 13, "source": "life", "hanzi": "外面下雨了，咱们别坐公共汽车了，直接打车回家吧！", "pinyin": "Wàimian xiàyǔ le, zánmen bié zuò gōnggòng qìchē le, zhíjiē dǎchē huí jiā ba!", "ru": "На улице дождь пошёл, давай не поедем на автобусе, а сразу вызовем такси домой!" },
+    { "id": "s1308", "level": 1, "lesson": 13, "source": "life", "hanzi": "下班高峰期路上太堵了，打车不如坐地铁快。", "pinyin": "Xiàbān gāofēngqī lùshang tài dǔ le, dǎchē bùrú zuò dìtiě kuài.", "ru": "В вечерний час пик на дорогах слишком большие пробки — на такси медленнее, чем на метро." },
+    { "id": "s1309", "level": 1, "lesson": 13, "source": "life", "hanzi": "出了地铁站往左走两百米就是那家咖啡馆了。", "pinyin": "Chū le dìtiězhàn wǎng zuǒ zǒu liǎngbǎi mǐ jiù shì nà jiā kāfēiguǎn le.", "ru": "Выйдешь из метро, пройдёшь налево двести метров — и там будет та кофейня." },
+    { "id": "s1310", "level": 1, "lesson": 13, "source": "life", "hanzi": "师傅，麻烦送我去飞机场，我赶十点的飞机！", "pinyin": "Shīfu, máfan sòng wǒ qù fēijīchǎng, wǒ gǎn shí diǎn de fēijī!", "ru": "Водитель, отвезите меня, пожалуйста, в аэропорт, я спешу на десятичасовой самолёт!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l13_d1",
+      "level": "1",
+      "lesson": 13,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，这儿离火车站远吗？", "pinyin": "Qǐngwèn, zhèr lí huǒchēzhàn yuǎn ma?", "ru": "Скажите, пожалуйста, отсюда далеко до вокзала?" },
+        { "speaker": "B", "hanzi": "不太远，坐公共汽车十分钟就到了。", "pinyin": "Bú tài yuǎn, zuò gōnggòng qìchē shí fēnzhōng jiù dào le.", "ru": "Не очень далеко, на автобусе доедете всего за десять минут." },
+        { "speaker": "A", "hanzi": "那怎么走去公共汽车站？", "pinyin": "Nà zěnme zǒu qù gōnggòng qìchēzhàn?", "ru": "А как пройти к автобусной остановке?" },
+        { "speaker": "B", "hanzi": "往前一直走，就在前面！", "pinyin": "Wǎng qián yīzhí zǒu, jiù zài qiánmian!", "ru": "Идите прямо вперёд, она прямо там!" }
+      ],
+      "question": "Сколько минут ехать до вокзала на автобусе?",
+      "options": ["10 минут (十分钟)", "40 минут", "1 час"],
+      "correct": 0,
+      "note": "Прохожий сказал: «坐公共汽车十分钟就到了» — на автобусе доедете за 10 минут."
+    },
+    {
+      "id": "st_1_l13_d2",
+      "level": "1",
+      "lesson": 13,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "李明，我们明天早上七点去飞机场，怎么去最快？", "pinyin": "Lǐ Míng, wǒmen míngtiān zǎoshang qī diǎn qù fēijīchǎng, zěnme qù zuì kuài?", "ru": "Ли Мин, мы завтра в семь утра едем в аэропорт, как добраться быстрее всего?" },
+        { "speaker": "B", "hanzi": "飞机场离这儿很远，早上七点路上车少，我们直接打车去吧，四十分钟就能到！", "pinyin": "Fēijīchǎng lí zhèr hěn yuǎn, zǎoshang qī diǎn lùshang chē shǎo, wǒmen zhíjiē dǎchē qù ba, sìshí fēnzhōng jiù néng dào!", "ru": "Аэропорт далеко отсюда, но в семь утра на дорогах мало машин — давай сразу вызовем такси, за сорок минут доедем!" }
+      ],
+      "question": "Почему друзья решили поехать в аэропорт на такси?",
+      "options": ["В 7 утра мало машин на дорогах", "Метро в аэропорт не ходит", "Аэропорт находится в 5 минутах пешком"],
+      "correct": 0,
+      "note": "Ли Мин объяснил: «早上七点路上车少，我们直接打车去吧» — в 7 утра мало машин, на такси доедут за 40 минут."
+    },
+    {
+      "id": "st_1_l13_d3",
+      "level": "1",
+      "lesson": 13,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，你每天怎么去大学上课？", "pinyin": "Dàwèi, nǐ měitiān zěnme qù dàxué shàngkè?", "ru": "Дэвид, как ты каждый день добираешься на пары в университет?" },
+        { "speaker": "B", "hanzi": "我家离大学很近，走十分钟就到了，所以我每天走路去。", "pinyin": "Wǒ jiā lí dàxué hěn jìn, zǒu shí fēnzhōng jiù dào le, suǒyǐ wǒ měitiān zǒulù qù.", "ru": "Мой дом очень близко к университету, пешком идти всего десять минут, поэтому я каждый день хожу пешком." }
+      ],
+      "question": "Как Дэвид каждый день добирается в университет?",
+      "options": ["Ходит пешком (走路去)", "Ездит на метро", "Ездит на такси"],
+      "correct": 0,
+      "note": "Дэвид сказал: «我每天走路去» — каждый день ходит пешком."
+    },
+    {
+      "id": "st_1_l13_t1",
+      "level": "1",
+      "lesson": 13,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "在北京出行非常方便。如果去的地方很近，可以走路或者骑自行车；如果比较远，坐地铁最快，因为地铁不会堵车；要是带了很多行李去火车站或者飞机场，打车最舒服！", "pinyin": "Zài Běijīng chūxíng fēicháng fāngbiàn. Rúguǒ qù de dìfang hěn jìn, kěyǐ zǒulù huòzhě qí zìxíngchē; rúguǒ bǐjiào yuǎn, zuò dìtiě zuì kuài, yīnwèi dìtiě bú huì dǔchē; yàoshi dài le hěn duō xíngli qù huǒchēzhàn huòzhě fēijīchǎng, dǎchē zuì shūfu!", "ru": "Передвигаться по Пекину очень удобно. Если место близко, можно пойти пешком или на велосипеде; если довольно далеко, быстрее всего на метро, потому что в метро не бывает пробок; а если везёшь много багажа на вокзал или в аэропорт — комфортнее всего взять такси!" }
+      ],
+      "question": "Какой транспорт в Пекине самый быстрый на дальние расстояния, потому что там нет пробок?",
+      "options": ["Метро (坐地铁)", "Автобус (坐公共汽车)", "Такси (打车)"],
+      "correct": 0,
+      "note": "В тексте сказано: «坐地铁最快，因为地铁不会堵车» — на метро быстрее всего, так как нет пробок."
+    }
+  ]
+}

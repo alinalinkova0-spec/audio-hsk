@@ -1,0 +1,96 @@
+{
+  "level": 2,
+  "lesson": 2,
+  "title": "Урок 2. Ежедневные привычки, здоровье и режим дня",
+  "grammar": ["每 + сущ. + 都", "多 + глагол", "知道"],
+  "words": [
+    { "id": "w2_201", "level": 2, "lesson": 2, "hanzi": "生病", "pinyin": "shēngbìng", "ru": "заболеть, болеть" },
+    { "id": "w2_202", "level": 2, "lesson": 2, "hanzi": "每", "pinyin": "měi", "ru": "каждый" },
+    { "id": "w2_203", "level": 2, "lesson": 2, "hanzi": "药", "pinyin": "yào", "ru": "лекарство" },
+    { "id": "w2_204", "level": 2, "lesson": 2, "hanzi": "出院", "pinyin": "chūyuàn", "ru": "выписаться из больницы" },
+    { "id": "w2_205", "level": 2, "lesson": 2, "hanzi": "高", "pinyin": "gāo", "ru": "высокий" },
+    { "id": "w2_206", "level": 2, "lesson": 2, "hanzi": "米", "pinyin": "mǐ", "ru": "метр; рис (зерно)" },
+    { "id": "w2_207", "level": 2, "lesson": 2, "hanzi": "知道", "pinyin": "zhīdào", "ru": "знать" },
+    { "id": "w2_208", "level": 2, "lesson": 2, "hanzi": "时间", "pinyin": "shíjiān", "ru": "время" },
+    { "id": "w2_209", "level": 2, "lesson": 2, "hanzi": "休息", "pinyin": "xiūxi", "ru": "отдыхать, перерыв" },
+    { "id": "w2_210", "level": 2, "lesson": 2, "hanzi": "忙", "pinyin": "máng", "ru": "занятой, спешить" },
+    { "id": "w2_211", "level": 2, "lesson": 2, "hanzi": "感冒", "pinyin": "gǎnmào", "ru": "простуда, простудиться", "tag": "life" },
+    { "id": "w2_212", "level": 2, "lesson": 2, "hanzi": "熬夜", "pinyin": "áoyè", "ru": "сидеть допоздна, засиживаться ночью", "tag": "life" },
+    { "id": "w2_213", "level": 2, "lesson": 2, "hanzi": "习惯", "pinyin": "xíguàn", "ru": "привычка, привыкать", "tag": "life" },
+    { "id": "w2_214", "level": 2, "lesson": 2, "hanzi": "早睡早起", "pinyin": "zǎo shuì zǎo qǐ", "ru": "рано ложиться и рано вставать", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_201", "level": 2, "lesson": 2, "source": "textbook", "hanzi": "你每天早上几点起床？——我每天六点半起床。", "pinyin": "Nǐ měitiān zǎoshang jǐ diǎn qǐchuáng? —— Wǒ měitiān liù diǎn bàn qǐchuáng.", "ru": "Во сколько ты встаёшь каждое утро? — Я встаю каждый день в шесть тридцать." },
+    { "id": "s2_202", "level": 2, "lesson": 2, "source": "textbook", "hanzi": "他生病了，现在在医院吃药、休息呢。", "pinyin": "Tā shēngbìng le, xiànzài zài yīyuàn chī yào, xiūxi ne.", "ru": "Он заболел и сейчас в больнице принимает лекарства и отдыхает." },
+    { "id": "s2_203", "level": 2, "lesson": 2, "source": "textbook", "hanzi": "你知道王老师什么时候出院吗？——我知道，下星期一出院。", "pinyin": "Nǐ zhīdào Wáng lǎoshī shénme shíhou chūyuàn ma? —— Wǒ zhīdào, xià xīngqīyī chūyuàn.", "ru": "Ты знаешь, когда учитель Ван выпишется из больницы? — Знаю, в следующий понедельник." },
+    { "id": "s2_204", "level": 2, "lesson": 2, "source": "textbook", "hanzi": "大卫今年二十岁，身高一米八五，非常高！", "pinyin": "Dàwèi jīnnián èrshí suì, shēngāo yī mǐ bāwǔ, fēicháng gāo!", "ru": "Дэвиду в этом году двадцать лет, рост метр восемьдесят пять — очень высокий!" },
+    { "id": "s2_205", "level": 2, "lesson": 2, "source": "textbook", "hanzi": "医生说以后要多休息，不要太忙了。", "pinyin": "Yīshēng shuō yǐhòu yào duō xiūxi, bú yào tài máng le.", "ru": "Врач сказал, что впредь нужно больше отдыхать и не перегружать себя работой." },
+    { "id": "s2_206", "level": 2, "lesson": 2, "source": "life", "hanzi": "最近天气变化大，我一不小心感冒了，嗓子有点儿疼。", "pinyin": "Zuìjìn tiānqì biànhuà dà, wǒ yī bù xiǎoxīn gǎnmào le, sǎngzi yǒudiǎnr téng.", "ru": "В последнее время погода сильно скачет, я по неосторожности простудился, немного болит горло." },
+    { "id": "s2_207", "level": 2, "lesson": 2, "source": "life", "hanzi": "年轻人别总熬夜刷手机，早睡早起才是好习惯！", "pinyin": "Niánqīngrén bié zǒng áoyè shuā shǒujī, zǎo shuì zǎo qǐ cái shì hǎo xíguàn!", "ru": "Молодёжь, не сидите вечно ночами в телефоне — рано ложиться и рано вставать вот настоящая хорошая привычка!" },
+    { "id": "s2_208", "level": 2, "lesson": 2, "source": "life", "hanzi": "这药一天吃几次？——饭后吃，一天三次，每次两片。", "pinyin": "Zhè yào yī tiān chī jǐ cì? —— Fànhòu chī, yī tiān sān cì, měi cì liǎng piàn.", "ru": "Сколько раз в день принимать это лекарство? — После еды, три раза в день по две таблетки." },
+    { "id": "s2_209", "level": 2, "lesson": 2, "source": "life", "hanzi": "工作再忙也要抽出时间锻炼身体，健康最重要！", "pinyin": "Gōngzuò zài máng yě yào chōuchū shíjiān duànliàn shēntǐ, jiànkāng zuì zhòngyào!", "ru": "Как бы ни был занят на работе, нужно выкраивать время на спорт — здоровье важнее всего!" },
+    { "id": "s2_210", "level": 2, "lesson": 2, "source": "life", "hanzi": "你每天都有喝热水的习惯吗？对肠胃特别好。", "pinyin": "Nǐ měitiān dōu yǒu hē rèshuǐ de xíguàn ma? Duì chángwèi tèbié hǎo.", "ru": "У тебя есть привычка каждый день пить горячую воду? Это очень полезно для желудка." }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l2_d1",
+      "level": "2",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "李明，你知道张老师为什么今天没来上课吗？", "pinyin": "Lǐ Míng, nǐ zhīdào Zhāng lǎoshī wèishénme jīntiān méi lái shàngkè ma?", "ru": "Ли Мин, ты знаешь, почему учитель Чжан сегодня не пришёл на занятие?" },
+        { "speaker": "B", "hanzi": "我知道，张老师生病住院了。医生说他下星期三才能出院。", "pinyin": "Wǒ zhīdào, Zhāng lǎoshī shēngbìng zhùyuàn le. Yīshēng shuō tā xià xīngqīsān cái néng chūyuàn.", "ru": "Знаю, учитель Чжан заболел и лёг в больницу. Врач сказал, что выписаться он сможет только в следующую среду." },
+        { "speaker": "A", "hanzi": "那我们下午一起去医院看看他吧！", "pinyin": "Nà wǒmen xiàwǔ yīqǐ qù yīyuàn kànkan tā ba!", "ru": "Тогда давай после обеда вместе сходим в больницу навестим его!" }
+      ],
+      "question": "Когда учитель Чжан сможет выписаться из больницы?",
+      "options": ["В следующую среду (下星期三)", "Завтра утром", "Через месяц"],
+      "correct": 0,
+      "note": "Ли Мин сказал: «医生说他下星期三才能出院» — сможет выписаться в следующую среду."
+    },
+    {
+      "id": "st_2_l2_d2",
+      "level": "2",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "安娜，你最近怎么天天打哈欠，是不是昨晚又熬夜了？", "pinyin": "Ānnà, nǐ zuìjìn zěnme tiāntiān dǎ hāqian, shì bú shì zuówǎn yòu áoyè le?", "ru": "Анна, почему ты в последнее время каждый день зеваешь, неужели вчера вечером снова сидела допоздна?" },
+        { "speaker": "B", "hanzi": "唉，最近准备考试太忙了，每天凌晨两点才睡觉。我也知道这样不好，考完试一定养成早睡早起的好习惯！", "pinyin": "Ài, zuìjìn zhǔnbèi kǎoshì tài máng le, měitiān língchén liǎng diǎn cái shuìjiào. Wǒ yě zhīdào zhèyàng bù hǎo, kǎo wán shì yīdìng yǎngchéng zǎo shuì zǎo qǐ de hǎo xíguàn!", "ru": "Эх, в последнее время так занята подготовкой к экзамену, что каждый день ложусь спать только в два ночи. Я и сама знаю, что это вредно, вот сдам экзамен — обязательно выработаю привычку рано ложиться и рано вставать!" }
+      ],
+      "question": "Почему Анна в последнее время ложится спать в два часа ночи?",
+      "options": ["Она занята подготовкой к экзамену", "Она каждый вечер ходит в кино", "Она работает в ночную смену"],
+      "correct": 0,
+      "note": "Анна объяснила: «最近准备考试太忙了，每天凌晨两点才睡觉»."
+    },
+    {
+      "id": "st_2_l2_d3",
+      "level": "2",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，照片里那个很高的男生是谁？", "pinyin": "Qǐngwèn, zhàopiàn lǐ nàge hěn gāo de nánshēng shì shéi?", "ru": "Скажи, пожалуйста, кто тот очень высокий парень на фотографии?" },
+        { "speaker": "B", "hanzi": "他是我哥哥，他有一米九高，最喜欢打篮球！", "pinyin": "Tā shì wǒ gēge, tā yǒu yī mǐ jiǔ gāo, zuì xǐhuan dǎ lánqiú!", "ru": "Это мой старший брат, его рост метр девяносто, больше всего он любит играть в баскетбол!" }
+      ],
+      "question": "Какой рост у старшего брата собеседника B?",
+      "options": ["1 метр 90 сантиметров (一米九)", "1 метр 75 сантиметров", "1 метр 80 сантиметров"],
+      "correct": 0,
+      "note": "В диалоге указано: «他有一米九高» — его рост метр девяносто."
+    },
+    {
+      "id": "st_2_l2_t1",
+      "level": "2",
+      "lesson": 2,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "很多人工作一忙就忘记按时吃饭，晚上还经常熬夜，时间长了很容易生病、感冒。其实，早睡早起、每天多喝水、抽出半个小时运动，这些简单的小习惯就能让我们的身体越来越健康！", "pinyin": "Hěn duō rén gōngzuò yī máng jiù wàngjì ànshí chīfàn, wǎnshang hái jīngcháng áoyè, shíjiān cháng le hěn róngyì shēngbìng, gǎnmào. Qíshí, zǎo shuì zǎo qǐ, měitiān duō hē shuǐ, chōuchū bàn gè xiǎoshí yùndòng, zhèxiē jiǎndān de xiǎo xíguàn jiù néng ràng wǒmen de shēntǐ yuèláiyuè jiànkāng!", "ru": "Многие люди, как только завалены работой, забывают вовремя поесть, а по вечерам ещё и часто засиживаются допоздна — со временем от этого легко заболеть или простудиться. На самом деле, если рано ложиться и рано вставать, каждый день пить побольше воды и уделять полчаса спорту, эти простые привычки сделают наше тело всё здоровее!" }
+      ],
+      "question": "Сколько времени в день в тексте советуют уделять спорту?",
+      "options": ["Полчаса (半个小时)", "Два часа", "Пять минут"],
+      "correct": 0,
+      "note": "В тексте сказано: «抽出半个小时运动» — выкраивать полчаса на спорт."
+    }
+  ]
+}

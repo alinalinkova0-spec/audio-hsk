@@ -1,0 +1,94 @@
+{
+  "level": 2,
+  "lesson": 11,
+  "title": "Урок 11. Сравнение качеств, люди и способности",
+  "grammar": ["A 比 B + прил.", "A 没有 B + прил.", "可能"],
+  "words": [
+    { "id": "w2_1101", "level": 2, "lesson": 11, "hanzi": "比", "pinyin": "bǐ", "ru": "чем (предлог сравнения)" },
+    { "id": "w2_1102", "level": 2, "lesson": 11, "hanzi": "男", "pinyin": "nán", "ru": "мужской, мужчина" },
+    { "id": "w2_1103", "level": 2, "lesson": 11, "hanzi": "女", "pinyin": "nǚ", "ru": "женский, женщина" },
+    { "id": "w2_1104", "level": 2, "lesson": 11, "hanzi": "孩子", "pinyin": "háizi", "ru": "ребёнок, дети" },
+    { "id": "w2_1105", "level": 2, "lesson": 11, "hanzi": "说话", "pinyin": "shuōhuà", "ru": "говорить, разговаривать" },
+    { "id": "w2_1106", "level": 2, "lesson": 11, "hanzi": "可能", "pinyin": "kěnéng", "ru": "возможно, может быть" },
+    { "id": "w2_1107", "level": 2, "lesson": 11, "hanzi": "去年", "pinyin": "qùnián", "ru": "прошлый год" },
+    { "id": "w2_1108", "level": 2, "lesson": 11, "hanzi": "聪明", "pinyin": "cōngming", "ru": "умный, сообразительный", "tag": "life" },
+    { "id": "w2_1109", "level": 2, "lesson": 11, "hanzi": "努力", "pinyin": "nǔlì", "ru": "стараться, усердный", "tag": "life" },
+    { "id": "w2_1110", "level": 2, "lesson": 11, "hanzi": "差不多", "pinyin": "chàbuduō", "ru": "почти, примерно одинаково", "tag": "life" },
+    { "id": "w2_1111", "level": 2, "lesson": 11, "hanzi": "声音", "pinyin": "shēngyīn", "ru": "голос, звук", "tag": "life" },
+    { "id": "w2_1112", "level": 2, "lesson": 11, "hanzi": "更", "pinyin": "gèng", "ru": "ещё более", "tag": "life" },
+    { "id": "w2_1113", "level": 2, "lesson": 11, "hanzi": "年轻", "pinyin": "niánqīng", "ru": "молодой", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_1101", "level": 2, "lesson": 11, "source": "textbook", "hanzi": "哥哥比我高，但是他没有我跑得快。", "pinyin": "Gēge bǐ wǒ gāo, dànshì tā méiyǒu wǒ pǎo de kuài.", "ru": "Старший брат выше меня, но он бегает не так быстро, как я." },
+    { "id": "s2_1102", "level": 2, "lesson": 11, "source": "textbook", "hanzi": "今天的天气比昨天冷多了，多穿一件衣服吧！", "pinyin": "Jīntiān de tiānqì bǐ zuótiān lěng duō le, duō chuān yī jiàn yīfu ba!", "ru": "Сегодняшняя погода намного холоднее вчерашней, надень ещё одну кофту!" },
+    { "id": "s2_1103", "level": 2, "lesson": 11, "source": "textbook", "hanzi": "这个男孩子很聪明，学东西比别的孩子快。", "pinyin": "Zhège nánháizi hěn cōngming, xué dōngxi bǐ biéde háizi kuài.", "ru": "Этот мальчик очень умный, учится всему быстрее других детей." },
+    { "id": "s2_1104", "level": 2, "lesson": 11, "source": "textbook", "hanzi": "她今年汉语说得比去年流利多了！", "pinyin": "Tā jīnnián Hànyǔ shuō de bǐ qùnián liúlì duō le!", "ru": "В этом году она говорит по-китайски намного беглее, чем в прошлом!" },
+    { "id": "s2_1105", "level": 2, "lesson": 11, "source": "textbook", "hanzi": "天阴了，下午可能会下雨，出门带把伞吧。", "pinyin": "Tiān yīn le, xiàwǔ kěnéng huì xiàyǔ, chūmén dài bǎ sǎn ba.", "ru": "Небо затянуло тучами, после обеда, возможно, пойдёт дождь — возьми зонт, когда пойдёшь." },
+    { "id": "s2_1106", "level": 2, "lesson": 11, "source": "life", "hanzi": "我觉得网上买东西比去商场便宜不少，而且还能送货上门！", "pinyin": "Wǒ juéde wǎngshàng mǎi dōngxi bǐ qù shāngchǎng piányi bù shǎo, érqiě hái néng sònghuò shàngmén!", "ru": "Я считаю, что покупать вещи онлайн намного дешевле, чем в торговом центре, к тому же ещё и привозят прямо до двери!" },
+    { "id": "s2_1107", "level": 2, "lesson": 11, "source": "life", "hanzi": "那个女歌手的声音真好听，唱歌比很多专业演员还棒！", "pinyin": "Nàge nǚ gēshǒu de shēngyīn zhēn hǎotīng, chànggē bǐ hěn duō zhuānyè yǎnyuán hái bàng!", "ru": "У той певицы такой красивый голос — поёт даже круче многих профессиональных артистов!" },
+    { "id": "s2_1108", "level": 2, "lesson": 11, "source": "life", "hanzi": "我们俩身高差不多，体重也差不多，衣服可以换着穿！", "pinyin": "Wǒmen liǎ shēngāo chàbuduō, tǐzhòng yě chàbuduō, yīfu kěyǐ huànzhe chuān!", "ru": "Мы с ней почти одного роста и веса, можем меняться одеждой!" },
+    { "id": "s2_1109", "level": 2, "lesson": 11, "source": "life", "hanzi": "聪明固然重要，但是比聪明更重要的是每天坚持努力！", "pinyin": "Cōngming gùrán zhòngyào, dànshì bǐ cōngming gèng zhòngyào de shì měitiān jiānchí nǔlì!", "ru": "Ум, конечно, важен, но ещё важнее ума — каждый день упорно стараться!" },
+    { "id": "s2_1110", "level": 2, "lesson": 11, "source": "life", "hanzi": "张阿姨虽然五十岁了，但是看起来比实际年龄年轻十岁！", "pinyin": "Zhāng āyí suīrán wǔshí suì le, dànshì kàn qǐlái bǐ shíjì niánlíng niánqīng shí suì!", "ru": "Тётушке Чжан хоть и пятьдесят лет, но выглядит она на десять лет моложе своего возраста!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l11_d1",
+      "level": "2",
+      "lesson": 11,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王老师，您觉得大卫和安娜谁的汉语说得更好？", "pinyin": "Wáng lǎoshī, nín juéde Dàwèi hé Ānnà shéi de Hànyǔ shuō de gèng hǎo?", "ru": "Учитель Ван, как вы считаете, кто лучше говорит по-китайски — Дэвид или Анна?" },
+        { "speaker": "B", "hanzi": "他们俩的水平差不多。大卫说话比安娜快，但是安娜的发音比大卫更标准，而且学习也更努力！", "pinyin": "Tāmen liǎ de shuǐpíng chàbuduō. Dàwèi shuōhuà bǐ Ānnà kuài, dànshì Ānnà de fāyīn bǐ Dàwèi gèng biāozhǔn, érqiě xuéxí yě gèng nǔlì!", "ru": "У них двоих уровень примерно одинаковый. Дэвид говорит быстрее Анны, но у Анны произношение более правильное, да и учится она усерднее!" }
+      ],
+      "question": "В чём Анна превосходит Дэвида по словам учителя Вана?",
+      "options": ["У неё более правильное произношение и она усерднее учится", "Она говорит намного быстрее Дэвида", "Она дольше живёт в Китае"],
+      "correct": 0,
+      "note": "Учитель сказал: «安娜的发音比大卫更标准，而且学习也更努力»."
+    },
+    {
+      "id": "st_2_l11_d2",
+      "level": "2",
+      "lesson": 11,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "林娜，你听过这首中文歌吗？那个男歌手的声音真好听！", "pinyin": "Lín Nà, nǐ tīng guo zhè shǒu Zhōngwén gē ma? Nàge nán gēshǒu de shēngyīn zhēn hǎotīng!", "ru": "Линна, ты слышала эту китайскую песню? У этого певца такой красивый голос!" },
+        { "speaker": "B", "hanzi": "听过！我去年去北京旅游的时候天天听，他现场唱歌比录音里还要好听！", "pinyin": "Tīng guo! Wǒ qùnián qù Běijīng lǚyóu de shíhou tiāntiān tīng, tā xiànchǎng chànggē bǐ lùyīn lǐ hái yào hǎotīng!", "ru": "Слышала! Когда я в прошлом году ездила в Пекин, слушала её каждый день — вживую он поёт даже лучше, чем в записи!" }
+      ],
+      "question": "Когда Линна каждый день слушала эту песню?",
+      "options": ["Когда в прошлом году ездила путешествовать в Пекин", "Вчера на уроке китайского", "На прошлой неделе в караоке"],
+      "correct": 0,
+      "note": "Линна сказала: «我去年去北京旅游的时候天天听»."
+    },
+    {
+      "id": "st_2_l11_d3",
+      "level": "2",
+      "lesson": 11,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "右边那个穿红衣服的小女孩是谁？真可爱！", "pinyin": "Yòubian nàge chuān hóng yīfu de xiǎo nǚháizi shì shéi? Zhēn kě'ài!", "ru": "Кто эта маленькая девочка в красном справа? Такая милая!" },
+        { "speaker": "B", "hanzi": "她是我妹妹的女儿，今年六岁了，比我儿子小两岁。", "pinyin": "Tā shì wǒ mèimei de nǚ'ér, jīnnián liù suì le, bǐ wǒ érzi xiǎo liǎng suì.", "ru": "Это дочь моей младшей сестры, ей в этом году шесть лет, она на два года младше моего сына." }
+      ],
+      "question": "Сколько лет сыну собеседника B?",
+      "options": ["8 лет (на два года старше шестилетней девочки)", "6 лет", "4 года"],
+      "correct": 0,
+      "note": "Девочке 6 лет, и она на два года младше сына («比我儿子小两岁»), значит сыну 8 лет."
+    },
+    {
+      "id": "st_2_l11_t1",
+      "level": "2",
+      "lesson": 11,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "我觉得今年的自己比去年进步了很多。去年我刚来中国的时候，买东西不敢说话，坐地铁也怕迷路。现在经过一年的努力，我不但能跟中国朋友流利地聊天，还学会了唱好几首中文歌！", "pinyin": "Wǒ juéde jīnniān de zìjǐ bǐ qùnián jìnbù le hěn duō. Qùnián wǒ gāng lái Zhōngguó de shíhou, mǎi dōngxi bù gǎn shuōhuà, zuò dìtiě yě pà mílù. Xiànzài jīngguò yī nián de nǔlì, wǒ bùdàn néng gēn Zhōngguó péngyou liúlì de liáotiān, hái xuéhuì le chàng hǎo jǐ shǒu Zhōngwén gē!", "ru": "Я чувствую, что в этом году продвинулся намного дальше, чем в прошлом. В прошлом году, когда я только приехал в Китай, стеснялся заговорить в магазине и боялся заблудиться в метро. Теперь, спустя год усердной работы, я не только могу бегло болтать с китайскими друзьями, но и научился петь несколько китайских песен!" }
+      ],
+      "question": "Чего рассказчик боялся в прошлом году, когда только приехал в Китай?",
+      "options": ["Стеснялся говорить при покупках и боялся заблудиться в метро", "Боялся высоты", "Боялся холодной зимы"],
+      "correct": 0,
+      "note": "В тексте сказано: «买东西不敢说话，坐地铁也怕迷路»."
+    }
+  ]
+}

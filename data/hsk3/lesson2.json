@@ -1,0 +1,99 @@
+{
+  "level": 3,
+  "lesson": 2,
+  "title": "Возвращение домой и покупки",
+  "grammar": ["进来 / 出去 / 回来"],
+  "words": [
+    { "id": "w319", "level": 3, "lesson": 2, "hanzi": "进来", "pinyin": "jìnlai", "ru": "войти (сюда)" },
+    { "id": "w320", "level": 3, "lesson": 2, "hanzi": "出去", "pinyin": "chūqu", "ru": "выйти (туда)" },
+    { "id": "w321", "level": 3, "lesson": 2, "hanzi": "回来", "pinyin": "huílai", "ru": "вернуться (сюда)" },
+    { "id": "w322", "level": 3, "lesson": 2, "hanzi": "回去", "pinyin": "huíqu", "ru": "вернуться (туда)" },
+    { "id": "w323", "level": 3, "lesson": 2, "hanzi": "超市", "pinyin": "chāoshì", "ru": "супермаркет" },
+    { "id": "w324", "level": 3, "lesson": 2, "hanzi": "购物", "pinyin": "gòuwù", "ru": "делать покупки, шопинг" },
+    { "id": "w325", "level": 3, "lesson": 2, "hanzi": "新鲜", "pinyin": "xīnxiān", "ru": "свежий" },
+    { "id": "w326", "level": 3, "lesson": 2, "hanzi": "水果", "pinyin": "shuǐguǒ", "ru": "фрукты" },
+    { "id": "w327", "level": 3, "lesson": 2, "hanzi": "牛奶", "pinyin": "niúnǎi", "ru": "молоко" },
+    { "id": "w328", "level": 3, "lesson": 2, "hanzi": "鸡蛋", "pinyin": "jīdàn", "ru": "куриное яйцо" },
+    { "id": "w329", "level": 3, "lesson": 2, "hanzi": "打折", "pinyin": "dǎzhé", "ru": "делать скидку, распродажа" },
+    { "id": "w330", "level": 3, "lesson": 2, "hanzi": "便宜", "pinyin": "piányi", "ru": "дешёвый, недорогой" },
+    { "id": "w331", "level": 3, "lesson": 2, "hanzi": "价格", "pinyin": "jiàgé", "ru": "цена, стоимость" },
+    { "id": "w332", "level": 3, "lesson": 2, "hanzi": "付钱", "pinyin": "fùqián", "ru": "платить деньги" },
+    { "id": "w333", "level": 3, "lesson": 2, "hanzi": "忘记", "pinyin": "wàngjì", "ru": "забывать" },
+    { "id": "w334", "level": 3, "lesson": 2, "hanzi": "钥匙", "pinyin": "yàoshi", "ru": "ключ" },
+    { "id": "w335", "level": 3, "lesson": 2, "hanzi": "门口", "pinyin": "ménkǒu", "ru": "вход, у двери" },
+    { "id": "w336", "level": 3, "lesson": 2, "hanzi": "楼下", "pinyin": "lóuxià", "ru": "внизу (у дома, этажом ниже)" }
+  ],
+  "sentences": [
+    { "id": "s311", "level": 3, "lesson": 2, "source": "textbook", "hanzi": "外面风太大了，你快进来喝杯热茶吧。", "pinyin": "Wàimiàn fēng tài dà le, nǐ kuài jìnlai hē bēi rè chá ba.", "ru": "На улице слишком сильный ветер, заходи скорее выпить чашку горячего чая." },
+    { "id": "s312", "level": 3, "lesson": 2, "source": "textbook", "hanzi": "爸爸刚出去买水果了，大概二十分钟以后回来。", "pinyin": "Bàba gāng chūqu mǎi shuǐguǒ le, dàgài èrshí fēnzhōng yǐhòu huílai.", "ru": "Папа только что вышел купить фруктов, вернётся примерно через двадцать минут." },
+    { "id": "s313", "level": 3, "lesson": 2, "source": "textbook", "hanzi": "这家超市的水果不仅新鲜，而且价格也很便宜。", "pinyin": "Zhè jiā chāoshì de shuǐguǒ bùjǐn xīnxiān, érqiě jiàgé yě hěn piányi.", "ru": "Фрукты в этом супермаркете не только свежие, но и по цене очень недорогие." },
+    { "id": "s314", "level": 3, "lesson": 2, "source": "textbook", "hanzi": "周末商场里的衣服都在打折，很多人在排队付钱。", "pinyin": "Zhōumò shāngchǎng lǐ de yīfu dōu zài dǎzhé, hěn duō rén zài páiduì fùqián.", "ru": "На выходных одежда в торговом центре со скидками, много людей стоит в очереди на оплату." },
+    { "id": "s315", "level": 3, "lesson": 2, "source": "textbook", "hanzi": "我到家门口才发现自己忘记带钥匙了。", "pinyin": "Wǒ dào jiā ménkǒu cái fāxiàn zìjǐ wàngjì dài yàoshi le.", "ru": "Я только у двери дома обнаружил, что забыл взять ключи." },
+    { "id": "s316", "level": 3, "lesson": 2, "source": "life", "hanzi": "我下楼去超市买盒牛奶和鸡蛋，你要不要顺便带点儿什么？", "pinyin": "Wǒ xiàlóu qù chāoshì mǎi hé niúnǎi hé jīdàn, nǐ yào bú yào shùnbiàn dài diǎnr shénme?", "ru": "Я спускаюсь в супермаркет за молоком и яйцами — тебе заодно захватить что-нибудь?" },
+    { "id": "s317", "level": 3, "lesson": 2, "source": "life", "hanzi": "快递已经放到楼下门口了，你待会儿下去拿一下吧。", "pinyin": "Kuàidì yǐjīng fàng dào lóuxià ménkǒu le, nǐ dāihuǐr xiàqu ná yīxià ba.", "ru": "Посылку уже оставили внизу у подъезда, спустись забери её попозже." },
+    { "id": "s318", "level": 3, "lesson": 2, "source": "life", "hanzi": "结账的时候用手机扫码付钱特别快，根本不用带现金。", "pinyin": "Jiézhàng de shíhou yòng shǒujī sǎomǎ fùqián tèbié kuài, gēnběn bú yòng dài xiànjīn.", "ru": "На кассе платить по QR-коду с телефона очень быстро, наличные вообще носить не нужно." },
+    { "id": "s319", "level": 3, "lesson": 2, "source": "life", "hanzi": "晚上八点以后超市的面包和牛奶经常打折，特别划算。", "pinyin": "Wǎnshang bā diǎn yǐhòu chāoshì de miànbāo hé niúnǎi jīngcháng dǎzhé, tèbié huásuàn.", "ru": "После восьми вечера в супермаркете часто скидки на выпечку и молоко — очень выгодно." },
+    { "id": "s320", "level": 3, "lesson": 2, "source": "life", "hanzi": "你先回去休息吧，我把手头这点儿事情办完就回来。", "pinyin": "Nǐ xiān huíqu xiūxi ba, wǒ bǎ shǒutóu zhè diǎnr shìqing bàn wán jiù huílai.", "ru": "Ты возвращайся отдыхать первым, а я закончу текущие дела и сразу вернусь." }
+  ],
+  "stories": [
+    {
+      "id": "st_3_l2_d1",
+      "level": "3",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "喂，小李，你现在还在公司吗？", "pinyin": "Wèi, Xiǎo Lǐ, nǐ xiànzài hái zài gōngsī ma?", "ru": "Алло, Сяо Ли, ты сейчас ещё в офисе?" },
+        { "speaker": "B", "hanzi": "没有，我已经出来了，正在楼下超市买牛奶和鸡蛋呢，十分钟就回来。", "pinyin": "Méiyǒu, wǒ yǐjīng chūlai le, zhèngzài lóuxià chāoshì mǎi niúnǎi hé jīdàn ne, shí fēnzhōng jiù huílai.", "ru": "Нет, я уже вышел, как раз покупаю молоко и яйца в супермаркете внизу, через десять минут вернусь." }
+      ],
+      "question": "Где сейчас находится Сяо Ли?",
+      "options": ["В супермаркете внизу", "На рабочем месте в офисе", "В метро по дороге на вокзал"],
+      "correct": 0,
+      "note": "Сяо Ли сказал, что уже вышел и сейчас покупает молоко и яйца в супермаркете внизу (正在楼下超市买牛奶和鸡蛋)."
+    },
+    {
+      "id": "st_3_l2_d2",
+      "level": "3",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "你怎么站在门口不进去呀？", "pinyin": "Nǐ zěnme zhàn zài ménkǒu bú jìnqu ya?", "ru": "Почему ты стоишь у двери и не заходишь?" },
+        { "speaker": "B", "hanzi": "别提了，刚才出去倒垃圾，风把门吹关上了，我又忘记带钥匙了，只好等室友回来开门。", "pinyin": "Bié tí le, gāngcái chūqu dào lājī, fēng bǎ mén chuī guān shàng le, wǒ yòu wàngjì dài yàoshi le, zhǐhǎo děng shìyǒu huílai kāimén.", "ru": "Даже не спрашивай: вышел вынести мусор, ветром захлопнуло дверь, а ключи я забыл взять — теперь жду, когда сосед вернётся и откроет." }
+      ],
+      "question": "Почему собеседник стоит перед дверью?",
+      "options": ["Дверь захлопнулась ветром, а ключи остались внутри", "Он ждёт курьера с ужином", "В квартире идёт ремонт"],
+      "correct": 0,
+      "note": "Ветром захлопнуло дверь, а он забыл взять ключи (忘记带钥匙了) и ждёт соседа."
+    },
+    {
+      "id": "st_3_l2_d3",
+      "level": "3",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "这双运动鞋打折以后多少钱？", "pinyin": "Zhè shuāng yùndòngxié dǎzhé yǐhòu duōshao qián?", "ru": "Сколько стоят эти кроссовки со скидкой?" },
+        { "speaker": "B", "hanzi": "原价四百块，今天打八折，只要三百二十块，您可以进来试穿一下。", "pinyin": "Yuánjià sìbǎi kuài, jīntiān dǎ bā zhé, zhǐ yào sānbǎi èrshí kuài, nín kěyǐ jìnlai shìchuān yīxià.", "ru": "Обычная цена 400 юаней, сегодня скидка 20% (打八折), всего 320 юаней — можете зайти примерить." }
+      ],
+      "question": "Сколько стоят кроссовки с учётом сегодняшней скидки?",
+      "options": ["320 юаней", "400 юаней", "280 юаней"],
+      "correct": 0,
+      "note": "При скидке 20% от 400 юаней итоговая цена составляет 320 юаней (只要三百二十块)."
+    },
+    {
+      "id": "st_3_l2_t1",
+      "level": "3",
+      "lesson": 2,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "周末下午，妈妈去家附近的超市购物。那里的苹果和香蕉特别新鲜，而且正好在打折，价格比平时便宜了一半。她买了一大袋水果和两盒牛奶，付钱以后就高高兴兴地回家了。", "pinyin": "Zhōumò xiàwǔ, māma qù jiā fùjìn de chāoshì gòuwù. Nàlǐ de píngguǒ hé xiāngjiāo tèbié xīnxiān, érqiě zhènghǎo zài dǎzhé, jiàgé bǐ píngshí piányi le yībàn. Tā mǎi le yī dà dài shuǐguǒ hé liǎng hé niúnǎi, fùqián yǐhòu jiù gāogāoxìngxìng de huí jiā le.", "ru": "В выходные днём мама пошла за покупками в супермаркет рядом с домом. Яблоки и бананы там были очень свежими и как раз продавались со скидкой — вдвое дешевле обычного. Она купила большой пакет фруктов и две упаковки молока, расплатилась и довольная вернулась домой." }
+      ],
+      "question": "Почему мама купила фрукты в супермаркете?",
+      "options": ["Они были очень свежими и продавались вдвое дешевле обычного", "Другие магазины в городе были закрыты", "Ей нужен был только хлеб"],
+      "correct": 0,
+      "note": "Фрукты были свежими (特别新鲜) и продавались со скидкой в полцены (便宜了一半)."
+    }
+  ]
+}

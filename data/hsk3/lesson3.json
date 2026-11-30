@@ -1,0 +1,102 @@
+{
+  "level": 3,
+  "lesson": 3,
+  "title": "Напитки, кафе и выбор в магазине",
+  "grammar": ["还是 vs 或者", "……极了"],
+  "exerciseMix": ["card", "tone", "read", "tone", "read"],
+  "words": [
+    { "id": "w337", "level": 3, "lesson": 3, "hanzi": "饮料", "pinyin": "yǐnliào", "ru": "напиток" },
+    { "id": "w338", "level": 3, "lesson": 3, "hanzi": "咖啡", "pinyin": "kāfēi", "ru": "кофе" },
+    { "id": "w339", "level": 3, "lesson": 3, "hanzi": "绿茶", "pinyin": "lǜchá", "ru": "зелёный чай" },
+    { "id": "w340", "level": 3, "lesson": 3, "hanzi": "果汁", "pinyin": "guǒzhī", "ru": "фруктовый сок" },
+    { "id": "w341", "level": 3, "lesson": 3, "hanzi": "还是", "pinyin": "háishi", "ru": "или (в вопросе)" },
+    { "id": "w342", "level": 3, "lesson": 3, "hanzi": "或者", "pinyin": "huòzhě", "ru": "или, либо (в утверждении)" },
+    { "id": "w343", "level": 3, "lesson": 3, "hanzi": "极了", "pinyin": "jíle", "ru": "чрезвычайно, до крайности" },
+    { "id": "w344", "level": 3, "lesson": 3, "hanzi": "甜", "pinyin": "tián", "ru": "сладкий" },
+    { "id": "w345", "level": 3, "lesson": 3, "hanzi": "苦", "pinyin": "kǔ", "ru": "горький" },
+    { "id": "w346", "level": 3, "lesson": 3, "hanzi": "冰", "pinyin": "bīng", "ru": "лёд, ледяной" },
+    { "id": "w347", "level": 3, "lesson": 3, "hanzi": "糖", "pinyin": "táng", "ru": "сахар, конфета" },
+    { "id": "w348", "level": 3, "lesson": 3, "hanzi": "服务员", "pinyin": "fúwùyuán", "ru": "официант, продавец" },
+    { "id": "w349", "level": 3, "lesson": 3, "hanzi": "菜单", "pinyin": "càidān", "ru": "меню" },
+    { "id": "w350", "level": 3, "lesson": 3, "hanzi": "点", "pinyin": "diǎn", "ru": "заказывать (еду, напитки)" },
+    { "id": "w351", "level": 3, "lesson": 3, "hanzi": "选择", "pinyin": "xuǎnzé", "ru": "выбирать, выбор" },
+    { "id": "w352", "level": 3, "lesson": 3, "hanzi": "味道", "pinyin": "wèidào", "ru": "вкус, аромат" },
+    { "id": "w353", "level": 3, "lesson": 3, "hanzi": "打包", "pinyin": "dǎbāo", "ru": "упаковать с собой" },
+    { "id": "w354", "level": 3, "lesson": 3, "hanzi": "免费", "pinyin": "miǎnfèi", "ru": "бесплатный, бесплатно" }
+  ],
+  "sentences": [
+    { "id": "s321", "level": 3, "lesson": 3, "source": "textbook", "hanzi": "请问，您想喝咖啡还是绿茶？", "pinyin": "Qǐngwèn, nín xiǎng hē kāfēi háishi lǜchá?", "ru": "Скажите, пожалуйста, вы хотите выпить кофе или зелёный чай?" },
+    { "id": "s322", "level": 3, "lesson": 3, "source": "textbook", "hanzi": "周末我喜欢在家里喝杯果汁或者看看书。", "pinyin": "Zhōumò wǒ xǐhuan zài jiālǐ hē bēi guǒzhī huòzhě kànkan shū.", "ru": "На выходных я люблю дома выпить стакан сока или почитать книгу." },
+    { "id": "s323", "level": 3, "lesson": 3, "source": "textbook", "hanzi": "这家咖啡馆的蛋糕甜而不腻，味道好极了！", "pinyin": "Zhè jiā kāfēiguǎn de dàngāo tián ér bú nì, wèidào hǎo jíle!", "ru": "Пирожные в этой кофейне сладкие, но не приторные, вкус просто потрясающий!" },
+    { "id": "s324", "level": 3, "lesson": 3, "source": "textbook", "hanzi": "服务员，请给我拿一张菜单，我们准备点饮料了。", "pinyin": "Fúwùyuán, qǐng gěi wǒ ná yī zhāng càidān, wǒmen zhǔnbèi diǎn yǐnliào le.", "ru": "Официант, принесите, пожалуйста, меню, мы готовы заказать напитки." },
+    { "id": "s325", "level": 3, "lesson": 3, "source": "textbook", "hanzi": "今天的冰美式太苦了，麻烦帮我加一点儿糖吧。", "pinyin": "Jīntiān de bīng Měishì tài kǔ le, máfan bāng wǒ jiā yīdiǎnr táng ba.", "ru": "Сегодняшний айс-американо слишком горький, добавьте мне, пожалуйста, немного сахара." },
+    { "id": "s326", "level": 3, "lesson": 3, "source": "life", "hanzi": "您是在店里喝还是打包带走？", "pinyin": "Nín shì zài diàn lǐ hē háishi dǎbāo dàizǒu?", "ru": "Вы будете пить здесь или упаковать с собой?" },
+    { "id": "s327", "level": 3, "lesson": 3, "source": "life", "hanzi": "我点了一杯三分糖、去冰的茉莉绿茶，清爽极了！", "pinyin": "Wǒ diǎn le yī bēi sānfēn táng, qùbīng de mòlì lǜchá, qīngshuǎng jíle!", "ru": "Я заказал жасминовый зелёный чай с 30% сахара и без льда — освежает невероятно!" },
+    { "id": "s328", "level": 3, "lesson": 3, "source": "life", "hanzi": "店里新推出了好几种果汁，我都不知道该选择哪一种了。", "pinyin": "Diàn lǐ xīn tuīchū le hǎo jǐ zhǒng guǒzhī, wǒ dōu bù zhīdào gāi xuǎnzé nǎ yī zhǒng le.", "ru": "В кафе появилось сразу несколько новых соков, я даже не знаю, какой выбрать." },
+    { "id": "s329", "level": 3, "lesson": 3, "source": "life", "hanzi": "中午点套餐的话，饮料是免费送的，特别划算。", "pinyin": "Zhōngwǔ diǎn tàocān de huà, yǐnliào shì miǎnfèi sòng de, tèbié huásuàn.", "ru": "Если в обед заказать комбо-набор, напиток дают бесплатно — очень выгодно." },
+    { "id": "s330", "level": 3, "lesson": 3, "source": "life", "hanzi": "晚上喝咖啡容易睡不着，你还是喝杯温牛奶或者花茶吧。", "pinyin": "Wǎnshang hē kāfēi róngyì shuì bù zháo, nǐ háishi hē bēi wēn niúnǎi huòzhě huāchá ba.", "ru": "От кофе вечером легко не уснуть — выпей лучше тёплого молока или цветочного чая." }
+  ],
+  "stories": [
+    {
+      "id": "st_3_l3_d1",
+      "level": "3",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "欢迎光临！请问您喝点儿什么？咖啡还是果汁？", "pinyin": "Huānyíng guānglín! Qǐngwèn nín hē diǎnr shénme? Kāfēi háishi guǒzhī?", "ru": "Добро пожаловать! Что будете пить? Кофе или сок?" },
+        { "speaker": "B", "hanzi": "给我一杯冰咖啡吧，少放点儿糖。", "pinyin": "Gěi wǒ yī bēi bīng kāfēi ba, shǎo fàng diǎnr táng.", "ru": "Мне, пожалуйста, стакан холодного кофе и положите поменьше сахара." },
+        { "speaker": "A", "hanzi": "好的，您是在这儿喝还是打包？", "pinyin": "Hǎo de, nín shì zài zhèr hē háishi dǎbāo?", "ru": "Хорошо, вы будете пить здесь или с собой?" },
+        { "speaker": "B", "hanzi": "打包，我待会儿还要赶地铁呢。", "pinyin": "Dǎbāo, wǒ dāihuǐr hái yào gǎn dìtiě ne.", "ru": "С собой, мне скоро нужно спешить на метро." }
+      ],
+      "question": "Почему покупатель просит упаковать напиток с собой?",
+      "options": ["Ему скоро нужно спешить на метро", "В кафе нет свободных столиков", "Он покупает кофе для коллеги в офисе"],
+      "correct": 0,
+      "note": "Покупатель ответил: «打包，我待会儿还要赶地铁呢» — ему скоро нужно успеть на метро."
+    },
+    {
+      "id": "st_3_l3_d2",
+      "level": "3",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "快尝尝我刚买的手打柠檬茶，酸酸甜甜的，好喝极了！", "pinyin": "Kuài chángchang wǒ gāng mǎi de shǒudǎ níngméngchá, suānsuān tiántián de, hǎohē jíle!", "ru": "Попробуй скорее лимонный чай, который я только что купил — кисло-сладкий, невероятно вкусный!" },
+        { "speaker": "B", "hanzi": "哇，味道确实很清爽！不过里面冰块太多了，我嗓子有点儿不舒服，还是喝热绿茶吧。", "pinyin": "Wa, wèidào quèshí hěn qīngshuǎng! Búguò lǐmiàn bīngkuài tài duō le, wǒ sǎngzi yǒudiǎnr bù shūfu, háishi hē rè lǜchá ba.", "ru": "Ого, вкус и правда очень освежающий! Но там слишком много льда, а у меня горло побаливает — выпью лучше горячий зелёный чай." }
+      ],
+      "question": "Почему второй собеседник отказывается от лимонного чая?",
+      "options": ["В напитке слишком много льда, а у него побаливает горло", "Чай кажется ему слишком горьким", "Он вообще не пьёт чай вечером"],
+      "correct": 0,
+      "note": "Из-за дискомфорта в горле он решил не пить напиток со льдом и выбрать горячий зелёный чай (冰块太多了，我嗓子有点儿不舒服)."
+    },
+    {
+      "id": "st_3_l3_d3",
+      "level": "3",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "今天买两杯饮料可以免费送一块小蛋糕，你要什么口味的？", "pinyin": "Jīntiān mǎi liǎng bēi yǐnliào kěyǐ miǎnfèi sòng yī kuài xiǎo dàngāo, nǐ yào shénme kǒuwèi de?", "ru": "Сегодня при покупке двух напитков бесплатно дают кусочек торта — какой вкус ты хочешь?" },
+        { "speaker": "B", "hanzi": "巧克力或者草莓的都可以，我不挑，你来选择吧！", "pinyin": "Qiǎokèlì huòzhě cǎoméi de dōu kěyǐ, wǒ bù tiāo, nǐ lái xuǎnzé ba!", "ru": "Подойдёт шоколадный или клубничный, я не привередливый, выбирай сам!" }
+      ],
+      "question": "При каком условии в кафе бесплатно дают кусочек торта?",
+      "options": ["При покупке двух напитков", "При оплате наличными на кассе", "При заказе завтрака до девяти утра"],
+      "correct": 0,
+      "note": "В диалоге сказано: «买两杯饮料可以免费送一块小蛋糕» — при покупке двух напитков."
+    },
+    {
+      "id": "st_3_l3_t1",
+      "level": "3",
+      "lesson": 3,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "公司楼下新开了一家茶饮店，每天中午都有很多同事去排队。那里不仅可以选甜度和冰块，还能用手机提前点单，到了店里直接拿走，方便极了。我最喜欢点一杯无糖绿茶或者鲜榨橙汁。", "pinyin": "Gōngsī lóuxià xīn kāi le yī jiā cháyǐndiàn, měitiān zhōngwǔ dōu yǒu hěn duō tóngshì qù páiduì. Nàlǐ bùjǐn kěyǐ xuǎn tiándù hé bīngkuài, hái néng yòng shǒujī tíqián diǎndān, dào le diàn lǐ zhíjiē názǒu, fāngbiàn jíle. Wǒ zuì xǐhuan diǎn yī bēi wútáng lǜchá huòzhě xiānzhà chéngzhī.", "ru": "Внизу под нашим офисом открылась новая чайная, каждый день в обед туда выстраивается очередь из коллег. Там можно не только выбрать сладость и количество льда, но и заранее сделать заказ с телефона, а потом просто забрать в зале — невероятно удобно. Больше всего я люблю заказывать зелёный чай без сахара или свежевыжатый апельсиновый сок." }
+      ],
+      "question": "Почему автор считает новую чайную очень удобной?",
+      "options": ["Можно заранее заказать с телефона и сразу забрать готовый напиток", "Все напитки там бесплатные для сотрудников офиса", "Она работает круглосуточно без выходных"],
+      "correct": 0,
+      "note": "В тексте отмечено, что можно заранее сделать заказ с телефона и сразу забрать без ожидания (用手机提前点单，到了店里直接拿走)."
+    }
+  ]
+}

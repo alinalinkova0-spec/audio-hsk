@@ -1,0 +1,96 @@
+{
+  "level": 2,
+  "lesson": 8,
+  "title": "Урок 8. Повседневные дела, приглашения и просьбы",
+  "grammar": ["再 + глагол", "让 + лицо + делать", "告诉"],
+  "words": [
+    { "id": "w2_801", "level": 2, "lesson": 8, "hanzi": "再", "pinyin": "zài", "ru": "снова, ещё раз (в будущем)" },
+    { "id": "w2_802", "level": 2, "lesson": 8, "hanzi": "让", "pinyin": "ràng", "ru": "позволять, велеть, заставлять" },
+    { "id": "w2_803", "level": 2, "lesson": 8, "hanzi": "告诉", "pinyin": "gàosu", "ru": "сообщать, рассказывать, сказать" },
+    { "id": "w2_804", "level": 2, "lesson": 8, "hanzi": "等", "pinyin": "děng", "ru": "ждать" },
+    { "id": "w2_805", "level": 2, "lesson": 8, "hanzi": "找", "pinyin": "zhǎo", "ru": "искать; давать сдачу" },
+    { "id": "w2_806", "level": 2, "lesson": 8, "hanzi": "事情", "pinyin": "shìqing", "ru": "дело, событие, вопрос" },
+    { "id": "w2_807", "level": 2, "lesson": 8, "hanzi": "白", "pinyin": "bái", "ru": "белый; напрасно" },
+    { "id": "w2_808", "level": 2, "lesson": 8, "hanzi": "黑", "pinyin": "hēi", "ru": "чёрный, тёмный" },
+    { "id": "w2_809", "level": 2, "lesson": 8, "hanzi": "约", "pinyin": "yuē", "ru": "договариваться, приглашать", "tag": "life" },
+    { "id": "w2_810", "level": 2, "lesson": 8, "hanzi": "顺便", "pinyin": "shùnbiàn", "ru": "заодно, попутно, кстати", "tag": "life" },
+    { "id": "w2_811", "level": 2, "lesson": 8, "hanzi": "换", "pinyin": "huàn", "ru": "менять, обменивать", "tag": "life" },
+    { "id": "w2_812", "level": 2, "lesson": 8, "hanzi": "着急", "pinyin": "zháojí", "ru": "волноваться, торопиться", "tag": "life" },
+    { "id": "w2_813", "level": 2, "lesson": 8, "hanzi": "有事", "pinyin": "yǒushì", "ru": "быть занятым, иметь дела", "tag": "life" },
+    { "id": "w2_814", "level": 2, "lesson": 8, "hanzi": "麻烦", "pinyin": "máfan", "ru": "беспокоить, хлопотный", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_801", "level": 2, "lesson": 8, "source": "textbook", "hanzi": "不好意思，我刚才没听清楚，请您再说一遍！", "pinyin": "Bù hǎoyìsi, wǒ gāngcái méi tīng qīngchu, qǐng nín zài shuō yī biàn!", "ru": "Извините, я только что не расслышал, повторите, пожалуйста, ещё раз!" },
+    { "id": "s2_802", "level": 2, "lesson": 8, "source": "textbook", "hanzi": "王老师让我告诉你，明天上午九点在教室开会。", "pinyin": "Wáng lǎoshī ràng wǒ gàosu nǐ, míngtiān shàngwǔ jiǔ diǎn zài jiàoshì kāihuì.", "ru": "Учитель Ван просил меня передать тебе, что завтра в девять утра в аудитории собрание." },
+    { "id": "s2_803", "level": 2, "lesson": 8, "source": "textbook", "hanzi": "你在这儿等我一会儿，我上去拿本书就下来。", "pinyin": "Nǐ zài zhèr děng wǒ yīhuìr, wǒ shàngqù ná běn shū jiù xiàlai.", "ru": "Подожди меня здесь минутку, я поднимусь возьму книгу и сразу спущусь." },
+    { "id": "s2_804", "level": 2, "lesson": 8, "source": "textbook", "hanzi": "请问，李医生在吗？我有点儿事情找他。", "pinyin": "Qǐngwèn, Lǐ yīshēng zài ma? Wǒ yǒudiǎnr shìqing zhǎo tā.", "ru": "Скажите, пожалуйста, доктор Ли на месте? У меня к нему небольшое дело." },
+    { "id": "s2_805", "level": 2, "lesson": 8, "source": "textbook", "hanzi": "这件黑色的太贵了，我们再看看那件白色的吧！", "pinyin": "Zhè jiàn hēisè de tài guì le, wǒmen zài kànkan nà jiàn báisè de ba!", "ru": "Эта чёрная слишком дорогая, давай ещё посмотрим вон ту белую!" },
+    { "id": "s2_806", "level": 2, "lesson": 8, "source": "life", "hanzi": "别着急，时间还早呢，慢慢来！", "pinyin": "Bié zháojí, shíjiān hái zǎo ne, mànmàn lái!", "ru": "Не торопись и не волнуйся, времени ещё полно, делай всё спокойно!" },
+    { "id": "s2_807", "level": 2, "lesson": 8, "source": "life", "hanzi": "你去超市的时候，顺便帮我买两瓶水回来吧，麻烦了！", "pinyin": "Nǐ qù chāoshì de shíhou, shùnbiàn bāng wǒ mǎi liǎng píng shuǐ huílai ba, máfan le!", "ru": "Когда пойдёшь в супермаркет, купи мне заодно две бутылки воды, спасибо за хлопоты!" },
+    { "id": "s2_808", "level": 2, "lesson": 8, "source": "life", "hanzi": "今天下午我临时有事，咱们换个时间再约吧！", "pinyin": "Jīntiān xiàwǔ wǒ línshí yǒushì, zánmen huàn gè shíjiān zài yuē ba!", "ru": "Сегодня после обеда у меня неожиданно появились дела, давай перенесём встречу на другое время!" },
+    { "id": "s2_809", "level": 2, "lesson": 8, "source": "life", "hanzi": "服务员，麻烦帮我们换一下这两个杯子，谢谢！", "pinyin": "Fúwùyuán, máfan bāng wǒmen huàn yīxià zhè liǎng gè bēizi, xièxie!", "ru": "Официант, будьте добры, поменяйте нам, пожалуйста, эти два стакана, спасибо!" },
+    { "id": "s2_810", "level": 2, "lesson": 8, "source": "life", "hanzi": "要是你到了火车站，记得第一时间发微信告诉我一声！", "pinyin": "Yàoshi nǐ dào le huǒchēzhàn, jìde dì yī shíjiān fā Wēixìn gàosu wǒ yī shēng!", "ru": "Как доберёшься до вокзала, не забудь сразу написать мне в WeChat и сообщить!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l8_d1",
+      "level": "2",
+      "lesson": 8,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "喂，大卫，你现在忙不忙？", "pinyin": "Wèi, Dàwèi, nǐ xiànzài máng bù máng?", "ru": "Алло, Дэвид, ты сейчас занят?" },
+        { "speaker": "B", "hanzi": "不太忙，怎么了？有什么事情吗？", "pinyin": "Bú tài máng, zěnme le? Yǒu shénme shìqing ma?", "ru": "Не очень занят, а что? Есть какое-то дело?" },
+        { "speaker": "A", "hanzi": "张老师让我告诉你，明天的汉语课换到三楼302教室了，别走错了！", "pinyin": "Zhāng lǎoshī ràng wǒ gàosu nǐ, míngtiān de Hànyǔ kè huàn dào sān lóu sān líng èr jiàoshì le, bié zǒucuò le!", "ru": "Учитель Чжан просил передать тебе, что завтрашний урок китайского перенесли в 302-ю аудиторию на третьем этаже — не перепутай!" }
+      ],
+      "question": "Что учитель Чжан попросил передать Дэвиду?",
+      "options": ["Завтрашний урок перенесли в 302-ю аудиторию", "Завтрашний урок отменяется", "Нужно принести учебник в библиотеку"],
+      "correct": 0,
+      "note": "В диалоге сказано: «明天的汉语课换到三楼302教室了» — перенесли в 302-ю аудиторию."
+    },
+    {
+      "id": "st_2_l8_d2",
+      "level": "2",
+      "lesson": 8,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "林娜，我一会儿要去学校旁边的商店买东西，你需要我顺便帮你带点儿什么吗？", "pinyin": "Lín Nà, wǒ yīhuìr yào qù xuéxiào pángbiān de shāngdiàn mǎi dōngxi, nǐ xūyào wǒ shùnbiàn bāng nǐ dài diǎnr shénme ma?", "ru": "Линна, я скоро пойду за покупками в магазин рядом с университетом, тебе нужно что-нибудь захватить заодно?" },
+        { "speaker": "B", "hanzi": "太好了！麻烦你顺便帮我买两盒牛奶和一袋苹果吧，我等会儿把钱转给你！", "pinyin": "Tài hǎo le! Máfan nǐ shùnbiàn bāng wǒ mǎi liǎng hé niúnǎi hé yī dài píngguǒ ba, wǒ děnghuìr bǎ qián zhuǎn gěi nǐ!", "ru": "Здорово! Будь добра, купи мне заодно две пачки молока и пакет яблок, я чуть позже переведу тебе деньги!" }
+      ],
+      "question": "Что Линна попросила купить для неё заодно?",
+      "options": ["Две пачки молока и пакет яблок", "Книгу и тетрадь", "Чай и кофе"],
+      "correct": 0,
+      "note": "Линна попросила: «顺便帮我买两盒牛奶和一袋苹果吧»."
+    },
+    {
+      "id": "st_2_l8_d3",
+      "level": "2",
+      "lesson": 8,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "您好，这件黑衣服多少钱？", "pinyin": "Nín hǎo, zhè jiàn hēi yīfu duōshao qián?", "ru": "Здравствуйте, сколько стоит эта чёрная вещь?" },
+        { "speaker": "B", "hanzi": "八百块钱。如果您觉得贵，可以再看看旁边那件白色的，只要四百块。", "pinyin": "Bābǎi kuài qián. Rúguǒ nín juéde guì, kěyǐ zài kànkan pángbiān nà jiàn báisè de, zhǐ yào sìbǎi kuài.", "ru": "Восемьсот юаней. Если вам кажется дорого, можете ещё посмотреть вон ту белую рядом — она стоит всего четыреста юаней." }
+      ],
+      "question": "Сколько стоит белая вещь рядом?",
+      "options": ["400 юаней (四百块)", "800 юаней (八百块)", "200 юаней"],
+      "correct": 0,
+      "note": "Продавец сказал: «旁边那件白色的，只要四百块» — белая стоит 400 юаней."
+    },
+    {
+      "id": "st_2_l8_t1",
+      "level": "2",
+      "lesson": 8,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "在中国生活，邻里和同学之间经常互相帮忙。比如谁去超市买东西，都会顺便问一句大家要不要带什么；如果临时有事不能按时见面，也会提前发微信告诉对方，换个时间再约。这样大家相处起来都觉得很舒服！", "pinyin": "Zài Zhōngguó shēnghuó, línlǐ hé tóngxué zhījiān jīngcháng hùxiāng bāngmáng. Bǐrú shéi qù chāoshì mǎi dōngxi, dōu huì shùnbiàn wèn yī jù dàjiā yào bú yào dài shénme; rúguǒ línshí yǒushì bù néng ànshí jiànmiàn, yě huì tíqián fā Wēixìn gàosu duìfāng, huàn gè shíjiān zài yuē. Zhèyàng dàjiā xiāngchǔ qǐlái dōu juéde hěn shūfu!", "ru": "В Китае соседи и одногруппники часто помогают друг другу. Например, если кто-то идёт в супермаркет за покупками, обязательно заодно спросит, не нужно ли кому-нибудь что-то захватить; а если вдруг появились срочные дела и не получается встретиться вовремя, заранее напишут в WeChat и перенесут встречу на другое время. Благодаря этому всем очень комфортно общаться друг с другом!" }
+      ],
+      "question": "Что делают в Китае, если из-за срочных дел не получается прийти на встречу вовремя?",
+      "options": ["Заранее пишут в WeChat и переносят встречу на другое время", "Просто не приходят и молчат", "Отправляют телеграмму"],
+      "correct": 0,
+      "note": "В тексте сказано: «提前发微信告诉对方，换个时间再约»."
+    }
+  ]
+}

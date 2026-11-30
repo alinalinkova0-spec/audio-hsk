@@ -1,0 +1,99 @@
+{
+  "level": 1,
+  "lesson": 2,
+  "title": "Урок 2. Знакомство, имя и профессия",
+  "grammar": ["叫", "是", "吗"],
+  "words": [
+    { "id": "w201", "level": 1, "lesson": 2, "hanzi": "叫", "pinyin": "jiào", "ru": "звать, называться" },
+    { "id": "w202", "level": 1, "lesson": 2, "hanzi": "什么", "pinyin": "shénme", "ru": "что, какой" },
+    { "id": "w203", "level": 1, "lesson": 2, "hanzi": "名字", "pinyin": "míngzi", "ru": "имя" },
+    { "id": "w204", "level": 1, "lesson": 2, "hanzi": "我", "pinyin": "wǒ", "ru": "я" },
+    { "id": "w205", "level": 1, "lesson": 2, "hanzi": "是", "pinyin": "shì", "ru": "быть, являться" },
+    { "id": "w206", "level": 1, "lesson": 2, "hanzi": "老师", "pinyin": "lǎoshī", "ru": "учитель, преподаватель" },
+    { "id": "w207", "level": 1, "lesson": 2, "hanzi": "吗", "pinyin": "ma", "ru": "вопросительная частица" },
+    { "id": "w208", "level": 1, "lesson": 2, "hanzi": "学生", "pinyin": "xuésheng", "ru": "ученик, студент" },
+    { "id": "w209", "level": 1, "lesson": 2, "hanzi": "人", "pinyin": "rén", "ru": "человек" },
+    { "id": "w210", "level": 1, "lesson": 2, "hanzi": "中国", "pinyin": "Zhōngguó", "ru": "Китай" },
+    { "id": "w211", "level": 1, "lesson": 2, "hanzi": "美国", "pinyin": "Měiguó", "ru": "США, Америка" },
+    { "id": "w212", "level": 1, "lesson": 2, "hanzi": "俄罗斯", "pinyin": "Éluósī", "ru": "Россия", "tag": "life" },
+    { "id": "w213", "level": 1, "lesson": 2, "hanzi": "姓", "pinyin": "xìng", "ru": "фамилия, носить фамилию", "tag": "life" },
+    { "id": "w214", "level": 1, "lesson": 2, "hanzi": "同学", "pinyin": "tóngxué", "ru": "одногруппник, соученик", "tag": "life" },
+    { "id": "w215", "level": 1, "lesson": 2, "hanzi": "认识", "pinyin": "rènshi", "ru": "познакомиться, знать", "tag": "life" },
+    { "id": "w216", "level": 1, "lesson": 2, "hanzi": "高兴", "pinyin": "gāoxìng", "ru": "радостный, довольный", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s201", "level": 1, "lesson": 2, "source": "textbook", "hanzi": "你叫什么名字？——我叫李月。", "pinyin": "Nǐ jiào shénme míngzi? —— Wǒ jiào Lǐ Yuè.", "ru": "Как тебя зовут? — Меня зовут Ли Юэ." },
+    { "id": "s202", "level": 1, "lesson": 2, "source": "textbook", "hanzi": "你是老师吗？——我不是老师，我是学生。", "pinyin": "Nǐ shì lǎoshī ma? —— Wǒ bú shì lǎoshī, wǒ shì xuésheng.", "ru": "Ты учитель? — Я не учитель, я студент." },
+    { "id": "s203", "level": 1, "lesson": 2, "source": "textbook", "hanzi": "你是中国人吗？——不是，我是美国人。", "pinyin": "Nǐ shì Zhōngguórén ma? —— Bú shì, wǒ shì Měiguórén.", "ru": "Ты китаец? — Нет, я американец." },
+    { "id": "s204", "level": 1, "lesson": 2, "source": "textbook", "hanzi": "她叫王朋，她是我的老师。", "pinyin": "Tā jiào Wáng Péng, tā shì wǒ de lǎoshī.", "ru": "Её зовут Ван Пэн, она мой учитель." },
+    { "id": "s205", "level": 1, "lesson": 2, "source": "textbook", "hanzi": "请问，您是张老师吗？", "pinyin": "Qǐngwèn, nín shì Zhāng lǎoshī ma?", "ru": "Скажите, пожалуйста, вы учитель Чжан?" },
+    { "id": "s206", "level": 1, "lesson": 2, "source": "life", "hanzi": "你好！我是俄罗斯人，很高兴认识你！", "pinyin": "Nǐ hǎo! Wǒ shì Éluósīrén, hěn gāoxìng rènshi nǐ!", "ru": "Привет! Я из России, очень рад с тобой познакомиться!" },
+    { "id": "s207", "level": 1, "lesson": 2, "source": "life", "hanzi": "请问您贵姓？——免贵姓王，叫我小王就行。", "pinyin": "Qǐngwèn nín guìxìng? —— Miǎnguì xìng Wáng, jiào wǒ Xiǎo Wáng jiù xíng.", "ru": "Как ваша драгоценная фамилия? — Моя фамилия Ван, зовите меня просто Сяо Ван." },
+    { "id": "s208", "level": 1, "lesson": 2, "source": "life", "hanzi": "我是新来的同学，请多多关照！", "pinyin": "Wǒ shì xīn lái de tóngxué, qǐng duōduō guānzhào!", "ru": "Я новенький одногруппник, прошу любить и жаловать!" },
+    { "id": "s209", "level": 1, "lesson": 2, "source": "life", "hanzi": "他是我大学同学，我们认识很久了。", "pinyin": "Tā shì wǒ dàxué tóngxué, wǒmen rènshi hěn jiǔ le.", "ru": "Он мой однокурсник, мы знакомы уже очень давно." },
+    { "id": "s210", "level": 1, "lesson": 2, "source": "life", "hanzi": "不好意思，我没听清，你叫什么名字？", "pinyin": "Bù hǎoyìsi, wǒ méi tīngqīng, nǐ jiào shénme míngzi?", "ru": "Извини, я не расслышал, как тебя зовут?" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l2_d1",
+      "level": "1",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "你好！你叫什么名字？", "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?", "ru": "Привет! Как тебя зовут?" },
+        { "speaker": "B", "hanzi": "我叫大卫。你是学生吗？", "pinyin": "Wǒ jiào Dàwèi. Nǐ shì xuésheng ma?", "ru": "Меня зовут Дэвид. Ты студент?" },
+        { "speaker": "A", "hanzi": "我不是学生，我是老师。你是美国人吗？", "pinyin": "Wǒ bú shì xuésheng, wǒ shì lǎoshī. Nǐ shì Měiguórén ma?", "ru": "Я не студент, я учитель. Ты американец?" },
+        { "speaker": "B", "hanzi": "是的，我是美国人。", "pinyin": "Shì de, wǒ shì Měiguórén.", "ru": "Да, я американец." }
+      ],
+      "question": "Кем является первый собеседник (A)?",
+      "options": ["Учителем", "Студентом", "Директором"],
+      "correct": 0,
+      "note": "Собеседник A сказал: «我不是学生，我是老师» — «Я не студент, я учитель»."
+    },
+    {
+      "id": "st_1_l2_d2",
+      "level": "1",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "你好！我是俄罗斯人，我叫安娜。你呢？", "pinyin": "Nǐ hǎo! Wǒ shì Éluósīrén, wǒ jiào Ānnà. Nǐ ne?", "ru": "Привет! Я из России, меня зовут Анна. А ты?" },
+        { "speaker": "B", "hanzi": "你好，安娜！我是中国人，我姓李，叫李明。很高兴认识你！", "pinyin": "Nǐ hǎo, Ānnà! Wǒ shì Zhōngguórén, wǒ xìng Lǐ, jiào Lǐ Míng. Hěn gāoxìng rènshi nǐ!", "ru": "Привет, Анна! Я китаец, моя фамилия Ли, зовут Ли Мин. Очень рад познакомиться!" }
+      ],
+      "question": "Какая фамилия у второго собеседника?",
+      "options": ["Ли (李)", "Ван (王)", "Чжан (张)"],
+      "correct": 0,
+      "note": "Он представился: «我姓李，叫李明» — «Моя фамилия Ли, зовут Ли Мин»."
+    },
+    {
+      "id": "st_1_l2_d3",
+      "level": "1",
+      "lesson": 2,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，她是李老师吗？", "pinyin": "Qǐngwèn, tā shì Lǐ lǎoshī ma?", "ru": "Скажите, пожалуйста, она учитель Ли?" },
+        { "speaker": "B", "hanzi": "不是，她不是李老师，她是王老师。", "pinyin": "Bú shì, tā bú shì Lǐ lǎoshī, tā shì Wáng lǎoshī.", "ru": "Нет, она не учитель Ли, она учитель Ван." }
+      ],
+      "question": "Кто эта женщина?",
+      "options": ["Учитель Ван", "Учитель Ли", "Студентка"],
+      "correct": 0,
+      "note": "В диалоге уточнили: «她是王老师» — «Она учитель Ван»."
+    },
+    {
+      "id": "st_1_l2_t1",
+      "level": "1",
+      "lesson": 2,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "大家好！我叫伊万，我是俄罗斯人。现在我在中国学习，我是大学生。这位是我的中国同学王朋，我们很高兴认识大家！", "pinyin": "Dàjiā hǎo! Wǒ jiào Yīwàn, wǒ shì Éluósīrén. Xiànzài wǒ zài Zhōngguó xuéxí, wǒ shì dàxuéshēng. Zhè wèi shì wǒ de Zhōngguó tóngxué Wáng Péng, wǒmen hěn gāoxìng rènshi dàjiā!", "ru": "Всем привет! Меня зовут Иван, я из России. Сейчас я учусь в Китае, я студент университета. Это мой китайский одногруппник Ван Пэн, мы очень рады со всеми познакомиться!" }
+      ],
+      "question": "Кто такой Ван Пэн?",
+      "options": ["Китайский одногруппник Ивана", "Преподаватель Ивана", "Американский студент"],
+      "correct": 0,
+      "note": "Иван представил его: «这位是我的中国同学王朋» — «Это мой китайский одногруппник Ван Пэн»."
+    }
+  ]
+}

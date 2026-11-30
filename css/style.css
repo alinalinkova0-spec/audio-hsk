@@ -1,0 +1,23 @@
+@import url('./layout.css?v=1');
+@import url('./components.css?v=1');
+
+:root {
+  --bg: #F5F4EC;
+  --card: #FFFFFF;
+  --fg: #1F2622;
+  --muted: #68736D;
+  --border: #DCE2DA;
+  --accent: #2A6F4E;
+  --accent-hover: #20573D;
+  --beak: #E07A22;
+  --jade: #2A6F4E;
+  --ok: #2A6F4E;
+  --bad: #C84B31;
+  --hanzi-color: #1B221E;
+  --pinyin-color: #1F7350;
+  --ru-color: #3A3630;
+  --task-color: #647069;
+  --idk-bg: #FDF4E6;
+  --idk-border: #E5BC82;
+  --idk-color: #8A4E12;
+}

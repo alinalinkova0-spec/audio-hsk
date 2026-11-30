@@ -1,0 +1,101 @@
+{
+  "level": 1,
+  "lesson": 3,
+  "title": "Урок 3. Семья, близкие и возраст",
+  "grammar": ["有 / 没有", "几岁", "多大"],
+  "exerciseMix": ["tone", "card", "read", "tone", "card"],
+  "words": [
+    { "id": "w301", "level": 1, "lesson": 3, "hanzi": "家", "pinyin": "jiā", "ru": "семья, дом" },
+    { "id": "w302", "level": 1, "lesson": 3, "hanzi": "有", "pinyin": "yǒu", "ru": "иметь, есть" },
+    { "id": "w303", "level": 1, "lesson": 3, "hanzi": "没有", "pinyin": "méiyǒu", "ru": "не иметь, нет" },
+    { "id": "w304", "level": 1, "lesson": 3, "hanzi": "口", "pinyin": "kǒu", "ru": "счётное слово для членов семьи" },
+    { "id": "w305", "level": 1, "lesson": 3, "hanzi": "女儿", "pinyin": "nǚ'ér", "ru": "дочь" },
+    { "id": "w306", "level": 1, "lesson": 3, "hanzi": "几", "pinyin": "jǐ", "ru": "сколько (до 10)" },
+    { "id": "w307", "level": 1, "lesson": 3, "hanzi": "岁", "pinyin": "suì", "ru": "год (о возрасте)" },
+    { "id": "w308", "level": 1, "lesson": 3, "hanzi": "了", "pinyin": "le", "ru": "частица изменения состояния" },
+    { "id": "w309", "level": 1, "lesson": 3, "hanzi": "今年", "pinyin": "jīnnián", "ru": "в этом году" },
+    { "id": "w310", "level": 1, "lesson": 3, "hanzi": "多大", "pinyin": "duō dà", "ru": "сколько лет" },
+    { "id": "w311", "level": 1, "lesson": 3, "hanzi": "爸爸", "pinyin": "bàba", "ru": "папа", "tag": "life" },
+    { "id": "w312", "level": 1, "lesson": 3, "hanzi": "妈妈", "pinyin": "māma", "ru": "мама", "tag": "life" },
+    { "id": "w313", "level": 1, "lesson": 3, "hanzi": "哥哥", "pinyin": "gēge", "ru": "старший брат", "tag": "life" },
+    { "id": "w314", "level": 1, "lesson": 3, "hanzi": "姐姐", "pinyin": "jiějie", "ru": "старшая сестра", "tag": "life" },
+    { "id": "w315", "level": 1, "lesson": 3, "hanzi": "弟弟", "pinyin": "dìdi", "ru": "младший брат", "tag": "life" },
+    { "id": "w316", "level": 1, "lesson": 3, "hanzi": "妹妹", "pinyin": "mèimei", "ru": "младшая сестра", "tag": "life" },
+    { "id": "w317", "level": 1, "lesson": 3, "hanzi": "儿子", "pinyin": "érzi", "ru": "сын", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s301", "level": 1, "lesson": 3, "source": "textbook", "hanzi": "你家有几口人？——我家有四口人。", "pinyin": "Nǐ jiā yǒu jǐ kǒu rén? —— Wǒ jiā yǒu sì kǒu rén.", "ru": "Сколько человек в твоей семье? — В моей семье четыре человека." },
+    { "id": "s302", "level": 1, "lesson": 3, "source": "textbook", "hanzi": "我有爸爸、妈妈和一个妹妹，我没有哥哥。", "pinyin": "Wǒ yǒu bàba, māma hé yī gè mèimei, wǒ méiyǒu gēge.", "ru": "У меня есть папа, мама и младшая сестра, а старшего брата у меня нет." },
+    { "id": "s303", "level": 1, "lesson": 3, "source": "textbook", "hanzi": "你的女儿今年几岁了？——她今年六岁了。", "pinyin": "Nǐ de nǚ'ér jīnnián jǐ suì le? —— Tā jīnnián liù suì le.", "ru": "Сколько лет твоей дочери в этом году? — Ей в этом году шесть лет." },
+    { "id": "s304", "level": 1, "lesson": 3, "source": "textbook", "hanzi": "请问，你姐姐今年多大了？", "pinyin": "Qǐngwèn, nǐ jiějie jīnnián duō dà le?", "ru": "Скажи, пожалуйста, сколько лет твоей старшей сестре?" },
+    { "id": "s305", "level": 1, "lesson": 3, "source": "textbook", "hanzi": "李老师的女儿今年二十岁了，她是大学生。", "pinyin": "Lǐ lǎoshī de nǚ'ér jīnnián èrshí suì le, tā shì dàxuéshēng.", "ru": "Дочери учителя Ли в этом году двадцать лет, она студентка университета." },
+    { "id": "s306", "level": 1, "lesson": 3, "source": "life", "hanzi": "哇，你们俩长得真像，她是你的双胞胎姐姐吗？", "pinyin": "Wa, nǐmen liǎ zhǎng de zhēn xiàng, tā shì nǐ de shuāngbāotāi jiějie ma?", "ru": "Ого, вы двое так похожи, она твоя сестра-близнец?" },
+    { "id": "s307", "level": 1, "lesson": 3, "source": "life", "hanzi": "我弟弟还在上小学呢，每天可调皮了！", "pinyin": "Wǒ dìdi hái zài shàng xiǎoxué ne, měitiān kě tiáopí le!", "ru": "Мой младший брат ещё учится в начальной школе, такой озорной каждый день!" },
+    { "id": "s308", "level": 1, "lesson": 3, "source": "life", "hanzi": "周末我经常回家陪爸爸妈妈一起吃晚饭。", "pinyin": "Zhōumò wǒ jīngcháng huí jiā péi bàba māma yīqǐ chī wǎnfàn.", "ru": "На выходных я часто езжу домой поужинать вместе с папой и мамой." },
+    { "id": "s309", "level": 1, "lesson": 3, "source": "life", "hanzi": "你是家里的独生子女，还是有兄弟姐妹？", "pinyin": "Nǐ shì jiālǐ de dúshēng zǐnǚ, háishi yǒu xiōngdì jiěmèi?", "ru": "Ты единственный ребёнок в семье или у тебя есть братья и сёстры?" },
+    { "id": "s310", "level": 1, "lesson": 3, "source": "life", "hanzi": "看这张全家福，那时候我妹妹才三岁。", "pinyin": "Kàn zhè zhāng quánjiāfú, nà shíhou wǒ mèimei cái sān suì.", "ru": "Посмотри на это семейное фото, тогда моей младшей сестрёнке было всего три года." }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l3_d1",
+      "level": "1",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "赵明，这是你的家人吗？你们家有几口人？", "pinyin": "Zhào Míng, zhè shì nǐ de jiārén ma? Nǐmen jiā yǒu jǐ kǒu rén?", "ru": "Чжао Мин, это твоя семья? Сколько человек в вашей семье?" },
+        { "speaker": "B", "hanzi": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。", "pinyin": "Wǒ jiā yǒu wǔ kǒu rén: bàba, māma, gēge, mèimei hé wǒ.", "ru": "В моей семье пять человек: папа, мама, старший брат, младшая сестра и я." },
+        { "speaker": "A", "hanzi": "你妹妹今年几岁了？", "pinyin": "Nǐ mèimei jīnnián jǐ suì le?", "ru": "Сколько лет твоей младшей сестре в этом году?" },
+        { "speaker": "B", "hanzi": "她今年八岁了，是小学生。", "pinyin": "Tā jīnnián bā suì le, shì xiǎoxuéshēng.", "ru": "Ей в этом году восемь лет, она школьница." }
+      ],
+      "question": "Сколько детей в семье Чжао Мина?",
+      "options": ["Трое (старший брат, Чжао Мин и младшая сестра)", "Двое (только Чжао Мин и сестра)", "Четверо"],
+      "correct": 0,
+      "note": "В семье пять человек: родители и трое детей (哥哥、妹妹和我)."
+    },
+    {
+      "id": "st_1_l3_d2",
+      "level": "1",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "林娜，这张照片里站在你旁边的男生是你哥哥吗？", "pinyin": "Lín Nà, zhè zhāng zhàopiàn lǐ zhàn zài nǐ pángbiān de nánshēng shì nǐ gēge ma?", "ru": "Линна, парень, который стоит рядом с тобой на этом фото, — твой старший брат?" },
+        { "speaker": "B", "hanzi": "哈哈，不是哥哥，他是我弟弟！他今年十八岁，比我高很多，大家总以为他是我哥哥。", "pinyin": "Hāhā, bú shì gēge, tā shì wǒ dìdi! Tā jīnnián shíbā suì, bǐ wǒ gāo hěnduō, dàjiā zǒng yǐwéi tā shì wǒ gēge.", "ru": "Ха-ха, это не старший брат, это мой младший брат! Ему в этом году восемнадцать, он намного выше меня, и все вечно думают, что он мой старший брат." }
+      ],
+      "question": "Почему все принимают младшего брата Линны за старшего?",
+      "options": ["Потому что он намного выше её ростом", "Потому что он уже работает врачом", "Потому что он старше её на пять лет"],
+      "correct": 0,
+      "note": "Линна сказала: «比我高很多，大家总以为他是我哥哥» — «он намного выше меня, поэтому все думают, что он старший брат»."
+    },
+    {
+      "id": "st_1_l3_d3",
+      "level": "1",
+      "lesson": 3,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，陈老师有儿子吗？", "pinyin": "Qǐngwèn, Chén lǎoshī yǒu érzi ma?", "ru": "Скажите, пожалуйста, у учителя Чэнь есть сын?" },
+        { "speaker": "B", "hanzi": "她没有儿子，她有一个女儿。她女儿今年九岁了。", "pinyin": "Tā méiyǒu érzi, tā yǒu yī gè nǚ'ér. Tā nǚ'ér jīnnián jiǔ suì le.", "ru": "У неё нет сына, у неё есть дочь. Её дочери в этом году девять лет." }
+      ],
+      "question": "Кто из детей есть у учителя Чэнь?",
+      "options": ["Девятилетняя дочь", "Девятилетний сын", "Сын и дочь"],
+      "correct": 0,
+      "note": "В диалоге сказано: «她没有儿子，她有一个女儿。她女儿今年九岁了» — у неё девятилетняя дочь."
+    },
+    {
+      "id": "st_1_l3_t1",
+      "level": "1",
+      "lesson": 3,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "大家好，我叫苏菲。我家有四口人：爸爸、妈妈、姐姐和我。我姐姐今年二十五岁，她是英语老师。我今年二十岁，在大学学习汉语。我们一家人都很喜欢一起聊天。", "pinyin": "Dàjiā hǎo, wǒ jiào Sūfēi. Wǒ jiā yǒu sì kǒu rén: bàba, māma, jiějie hé wǒ. Wǒ jiějie jīnnián èrshíwǔ suì, tā shì Yīngyǔ lǎoshī. Wǒ jīnnián èrshí suì, zài dàxué xuéxí Hànyǔ. Wǒmen yījiārén dōu hěn xǐhuan yīqǐ liáotiān.", "ru": "Всем привет, меня зовут Софи. В моей семье четыре человека: папа, мама, старшая сестра и я. Моей старшей сестре в этом году двадцать пять лет, она преподаватель английского языка. Мне в этом году двадцать лет, я учу китайский язык в университете. Вся наша семья очень любит болтать вместе." }
+      ],
+      "question": "Кем работает старшая сестра Софи?",
+      "options": ["Преподавателем английского языка", "Преподавателем китайского языка", "Она ещё учится в университете"],
+      "correct": 0,
+      "note": "Софи рассказала: «我姐姐今年二十五岁，她是英语老师» — «Моей старшей сестре 25 лет, она учитель английского»."
+    }
+  ]
+}

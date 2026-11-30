@@ -1,0 +1,97 @@
+{
+  "level": 1,
+  "lesson": 14,
+  "title": "Урок 14. Опыт в прошлом и подготовка",
+  "grammar": ["глагол + 过", "旁边 / 外面", "准备考试"],
+  "words": [
+    { "id": "w1401", "level": 1, "lesson": 14, "hanzi": "过", "pinyin": "guo", "ru": "суффикс опыта действия в прошлом" },
+    { "id": "w1402", "level": 1, "lesson": 14, "hanzi": "旅游", "pinyin": "lǚyóu", "ru": "путешествовать, туризм" },
+    { "id": "w1403", "level": 1, "lesson": 14, "hanzi": "照片", "pinyin": "zhàopiàn", "ru": "фотография" },
+    { "id": "w1404", "level": 1, "lesson": 14, "hanzi": "好看", "pinyin": "hǎokàn", "ru": "красивый (на вид), интересный" },
+    { "id": "w1405", "level": 1, "lesson": 14, "hanzi": "旁边", "pinyin": "pángbiān", "ru": "рядом, сбоку" },
+    { "id": "w1406", "level": 1, "lesson": 14, "hanzi": "外面", "pinyin": "wàimian", "ru": "снаружи, на улице" },
+    { "id": "w1407", "level": 1, "lesson": 14, "hanzi": "帮助", "pinyin": "bāngzhù", "ru": "помогать, помощь" },
+    { "id": "w1408", "level": 1, "lesson": 14, "hanzi": "准备", "pinyin": "zhǔnbèi", "ru": "готовиться, подготавливать" },
+    { "id": "w1409", "level": 1, "lesson": 14, "hanzi": "考试", "pinyin": "kǎoshì", "ru": "экзамен, сдавать экзамен" },
+    { "id": "w1410", "level": 1, "lesson": 14, "hanzi": "次", "pinyin": "cì", "ru": "раз (счётное слово)" },
+    { "id": "w1411", "level": 1, "lesson": 14, "hanzi": "拍照", "pinyin": "pāizhào", "ru": "фотографировать, делать фото", "tag": "life" },
+    { "id": "w1412", "level": 1, "lesson": 14, "hanzi": "长城", "pinyin": "Chángchéng", "ru": "Великая Китайская стена", "tag": "life" },
+    { "id": "w1413", "level": 1, "lesson": 14, "hanzi": "复习", "pinyin": "fùxí", "ru": "повторять (пройденное)", "tag": "life" },
+    { "id": "w1414", "level": 1, "lesson": 14, "hanzi": "加油", "pinyin": "jiāyóu", "ru": "удачи! поднажми! вперёд!", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s1401", "level": 1, "lesson": 14, "source": "textbook", "hanzi": "你去过中国吗？——我去过两次北京。", "pinyin": "Nǐ qù guo Zhōngguó ma? —— Wǒ qù guo liǎng cì Běijīng.", "ru": "Ты бывал в Китае? — Я дважды бывал в Пекине." },
+    { "id": "s1402", "level": 1, "lesson": 14, "source": "textbook", "hanzi": "这张照片真好看！是在哪儿拍的？", "pinyin": "Zhè zhāng zhàopiàn zhēn hǎokàn! Shì zài nǎr pāi de?", "ru": "Эта фотография такая красивая! Где она сделана?" },
+    { "id": "s1403", "level": 1, "lesson": 14, "source": "textbook", "hanzi": "站在李老师旁边的那个人是谁？", "pinyin": "Zhàn zài Lǐ lǎoshī pángbiān de nàge rén shì shéi?", "ru": "Кто тот человек, который стоит рядом с учителем Ли?" },
+    { "id": "s1404", "level": 1, "lesson": 14, "source": "textbook", "hanzi": "下个月我要参加汉语考试，最近一直在准备。", "pinyin": "Xià gè yuè wǒ yào cānjiā Hànyǔ kǎoshì, zuìjìn yīzhí zài zhǔnbèi.", "ru": "В следующем месяце я буду сдавать экзамен по китайскому, в последнее время всё время готовлюсь." },
+    { "id": "s1405", "level": 1, "lesson": 14, "source": "textbook", "hanzi": "谢谢你经常帮助我学习汉语！", "pinyin": "Xièxie nǐ jīngcháng bāngzhù wǒ xuéxí Hànyǔ!", "ru": "Спасибо, что часто помогаешь мне учить китайский язык!" },
+    { "id": "s1406", "level": 1, "lesson": 14, "source": "life", "hanzi": "你爬过长城吗？有一句话叫“不到长城非好汉”！", "pinyin": "Nǐ pá guo Chángchéng ma? Yǒu yī jù huà jiào 'bú dào Chángchéng fēi hǎohàn'!", "ru": "Ты поднимался на Великую Китайскую стену? Есть поговорка: «Кто не бывал на Великой стене, тот не молодец»!" },
+    { "id": "s1407", "level": 1, "lesson": 14, "source": "life", "hanzi": "不好意思，能麻烦你帮我们拍张照片吗？", "pinyin": "Bù hǎoyìsi, néng máfan nǐ bāng wǒmen pāi zhāng zhàopiàn ma?", "ru": "Извините, не могли бы вы помочь нам сделать фотографию?" },
+    { "id": "s1408", "level": 1, "lesson": 14, "source": "life", "hanzi": "外面风太大了，咱们进去里面复习吧！", "pinyin": "Wàimian fēng tài dà le, zánmen jìnqù lǐmiàn fùxí ba!", "ru": "На улице слишком сильный ветер, давай зайдём внутрь повторять материал!" },
+    { "id": "s1409", "level": 1, "lesson": 14, "source": "life", "hanzi": "别紧张，你已经准备得很充分了，明天考试加油！", "pinyin": "Bié jǐnzhāng, nǐ yǐjīng zhǔnbèi de hěn chōngfèn le, míngtiān kǎoshì jiāyóu!", "ru": "Не волнуйся, ты уже отлично подготовился — удачи завтра на экзамене!" },
+    { "id": "s1410", "level": 1, "lesson": 14, "source": "life", "hanzi": "我还没吃过正宗的北京烤鸭呢，下次去旅游一定要尝尝！", "pinyin": "Wǒ hái méi chī guo zhèngzōng de Běijīng kǎoyā ne, xià cì qù lǚyóu yīdìng yào chángchang!", "ru": "Я ещё ни разу не пробовал настоящую пекинскую утку, в следующую поездку обязательно надо попробовать!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l14_d1",
+      "level": "1",
+      "lesson": 14,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "安娜，你去过北京旅游吗？", "pinyin": "Ānnà, nǐ qù guo Běijīng lǚyóu ma?", "ru": "Анна, ты ездила путешествовать в Пекин?" },
+        { "speaker": "B", "hanzi": "去过！去年夏天我和朋友一起去的，我们还去长城拍了很多好看的照片。", "pinyin": "Qù guo! Qùnián xiàtiān wǒ hé péngyou yīqǐ qù de, wǒmen hái qù Chángchéng pāi le hěn duō hǎokàn de zhàopiàn.", "ru": "Ездила! Прошлым летом мы ездили вместе с другом, а ещё побывали на Великой Китайской стене и сделали много красивых фотографий." }
+      ],
+      "question": "Когда Анна ездила в Пекин?",
+      "options": ["Прошлым летом (去年夏天)", "Вчера", "Она ещё не была в Пекине"],
+      "correct": 0,
+      "note": "Анна ответила: «去年夏天我和朋友一起去的» — ездила прошлым летом с другом."
+    },
+    {
+      "id": "st_1_l14_d2",
+      "level": "1",
+      "lesson": 14,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，外面天气这么好，你怎么还在房间里看书啊？", "pinyin": "Dàwèi, wàimian tiānqì zhème hǎo, nǐ zěnme hái zài fángjiān lǐ kàn shū a?", "ru": "Дэвид, на улице такая прекрасная погода, почему ты всё ещё сидишь в комнате за книгами?" },
+        { "speaker": "B", "hanzi": "后天就要考HSK一级了，我正在复习生词、准备考试呢！", "pinyin": "Hòutiān jiù yào kǎo HSK yī jí le, wǒ zhèngzài fùxí shēngcí, zhǔnbèi kǎoshì ne!", "ru": "Послезавтра уже экзамен HSK 1, я как раз повторяю слова и готовлюсь к экзамену!" },
+        { "speaker": "A", "hanzi": "原来如此，加油！考完试我们一起出去玩！", "pinyin": "Yuánlái rúcǐ, jiāyóu! Kǎo wán shì wǒmen yīqǐ chūqù wán!", "ru": "Вот оно что, удачи! Как сдашь экзамен, пойдём вместе гулять!" }
+      ],
+      "question": "Почему Дэвид не выходит гулять в хорошую погоду?",
+      "options": ["Он повторяет слова и готовится к экзамену HSK 1", "Он плохо себя чувствует", "Он ждёт звонка от врача"],
+      "correct": 0,
+      "note": "Дэвид сказал: «我正在复习生词、准备考试呢» — повторяет слова и готовится к экзамену."
+    },
+    {
+      "id": "st_1_l14_d3",
+      "level": "1",
+      "lesson": 14,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "你看，这张照片里站在我旁边的是我的中国同学王明。", "pinyin": "Nǐ kàn, zhè zhāng zhàopiàn lǐ zhàn zài wǒ pángbiān de shì wǒ de Zhōngguó tóngxué Wáng Míng.", "ru": "Посмотри, на этой фотографии рядом со мной стоит мой китайский одногруппник Ван Мин." },
+        { "speaker": "B", "hanzi": "他看起来很热情！他平时帮助过你吗？", "pinyin": "Tā kàn qǐlái hěn rèqíng! Tā píngshí bāngzhù guo nǐ ma?", "ru": "Он выглядит очень дружелюбным! Он помогал тебе в учёбе?" },
+        { "speaker": "A", "hanzi": "帮助过很多次！每次我准备考试的时候，他都会帮我练习发音。", "pinyin": "Bāngzhù guo hěn duō cì! Měi cì wǒ zhǔnbèi kǎoshì de shíhou, tā dōu huì bāng wǒ liànxí fāyīn.", "ru": "Помогал много раз! Каждый раз, когда я готовлюсь к экзамену, он помогает мне тренировать произношение." }
+      ],
+      "question": "Как Ван Мин помогает одногруппнику перед экзаменами?",
+      "options": ["Помогает тренировать произношение (帮我练习发音)", "Готовит для него еду", "Отвозит его в аэропорт"],
+      "correct": 0,
+      "note": "В диалоге сказано: «他都会帮我练习发音» — помогает тренировать произношение."
+    },
+    {
+      "id": "st_1_l14_t1",
+      "level": "1",
+      "lesson": 14,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "我非常喜欢旅游，去过不少城市。每次出去玩，我都会拍很多好看的照片。下个月我要参加汉语考试了，最近没时间出去旅游，每天都在认真复习，希望考试能顺利通过！", "pinyin": "Wǒ fēicháng xǐhuan lǚyóu, qù guo bù shǎo chéngshì. Měi cì chūqù wán, wǒ dōu huì pāi hěn duō hǎokàn de zhàopiàn. Xià gè yuè wǒ yào cānjiā Hànyǔ kǎoshì le, zuìjìn méi shíjiān chūqù lǚyóu, měitiān dōu zài rènzhēn fùxí, xīwàng kǎoshì néng shùnlì tōngguò!", "ru": "Я очень люблю путешествовать и побывал во многих городах. В каждой поездке я делаю много красивых фотографий. В следующем месяце мне предстоит сдавать экзамен по китайскому, поэтому в последнее время некогда путешествовать — каждый день усердно повторяю материал и надеюсь успешно сдать экзамен!" }
+      ],
+      "question": "Почему рассказчик сейчас не ездит в путешествия?",
+      "options": ["Он усердно повторяет материал перед экзаменом по китайскому", "На улице слишком холодно", "У него сломался фотоаппарат"],
+      "correct": 0,
+      "note": "В тексте указано: «下个月我要参加汉语考试了...每天都在认真复习»."
+    }
+  ]
+}

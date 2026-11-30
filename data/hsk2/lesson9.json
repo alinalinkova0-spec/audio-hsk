@@ -1,0 +1,94 @@
+{
+  "level": 2,
+  "lesson": 9,
+  "title": "Урок 9. Результат действия, поиск и ошибки",
+  "grammar": ["глагол + 到 / 见 / 完 / 懂 / 错", "从……到……", "第一"],
+  "words": [
+    { "id": "w2_901", "level": 2, "lesson": 9, "hanzi": "错", "pinyin": "cuò", "ru": "ошибаться, неправильный, ошибка" },
+    { "id": "w2_902", "level": 2, "lesson": 9, "hanzi": "从", "pinyin": "cóng", "ru": "из, от, с (времени/места)" },
+    { "id": "w2_903", "level": 2, "lesson": 9, "hanzi": "第一", "pinyin": "dì-yī", "ru": "первый" },
+    { "id": "w2_904", "level": 2, "lesson": 9, "hanzi": "上班", "pinyin": "shàngbān", "ru": "идти на работу, работать" },
+    { "id": "w2_905", "level": 2, "lesson": 9, "hanzi": "懂", "pinyin": "dǒng", "ru": "понимать, разбираться" },
+    { "id": "w2_906", "level": 2, "lesson": 9, "hanzi": "完", "pinyin": "wán", "ru": "заканчивать, доделывать" },
+    { "id": "w2_907", "level": 2, "lesson": 9, "hanzi": "题", "pinyin": "tí", "ru": "вопрос, задача, тема" },
+    { "id": "w2_908", "level": 2, "lesson": 9, "hanzi": "找到", "pinyin": "zhǎodào", "ru": "найти", "tag": "life" },
+    { "id": "w2_909", "level": 2, "lesson": 9, "hanzi": "听懂", "pinyin": "tīngdǒng", "ru": "понять на слух", "tag": "life" },
+    { "id": "w2_910", "level": 2, "lesson": 9, "hanzi": "看见", "pinyin": "kànjiàn", "ru": "увидеть", "tag": "life" },
+    { "id": "w2_911", "level": 2, "lesson": 9, "hanzi": "下班", "pinyin": "xiàbān", "ru": "заканчивать работу, уходить с работы", "tag": "life" },
+    { "id": "w2_912", "level": 2, "lesson": 9, "hanzi": "作业", "pinyin": "zuòyè", "ru": "домашнее задание", "tag": "life" },
+    { "id": "w2_913", "level": 2, "lesson": 9, "hanzi": "清楚", "pinyin": "qīngchu", "ru": "чёткий, ясный, ясно", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_901", "level": 2, "lesson": 9, "source": "textbook", "hanzi": "不好意思，我打错电话了！——没关系。", "pinyin": "Bù hǎoyìsi, wǒ dǎcuò diànhuà le! —— Méi guānxi.", "ru": "Извините, я ошибся номером! — Ничего страшного." },
+    { "id": "s2_902", "level": 2, "lesson": 9, "source": "textbook", "hanzi": "从我家到公司坐地铁只要二十分钟。", "pinyin": "Cóng wǒ jiā dào gōngsī zuò dìtiě zhǐ yào èrshí fēnzhōng.", "ru": "От моего дома до компании на метро всего двадцать минут." },
+    { "id": "s2_903", "level": 2, "lesson": 9, "source": "textbook", "hanzi": "这是我第一次来中国旅游，什么都觉得很新鲜！", "pinyin": "Zhè shì wǒ dì-yī cì lái Zhōngguó lǚyóu, shénme dōu juéde hěn xīnxiān!", "ru": "Я впервые приехал путешествовать в Китай, всё кажется таким новым и интересным!" },
+    { "id": "s2_904", "level": 2, "lesson": 9, "source": "textbook", "hanzi": "今天的考试题太多了，我没做完。", "pinyin": "Jīntiān de kǎoshìtí tài duō le, wǒ méi zuòwán.", "ru": "Сегодняшних экзаменационных заданий было слишком много, я не успел доделать." },
+    { "id": "s2_905", "level": 2, "lesson": 9, "source": "textbook", "hanzi": "刚才老师说的话你听懂了吗？——我听懂了，但是第一题我做错了。", "pinyin": "Gāngcái lǎoshī shuō de huà nǐ tīngdǒng le ma? —— Wǒ tīngdǒng le, dànshì dì-yī tí wǒ zuòcuò le.", "ru": "Ты понял на слух то, что только что сказал учитель? — Понял, но первое задание я сделал неправильно." },
+    { "id": "s2_906", "level": 2, "lesson": 9, "source": "life", "hanzi": "找了半天，终于在沙发下面找到我的钥匙了！", "pinyin": "Zhǎo le bàntiān, zhōngyú zài shāfā xiàmian zhǎodào wǒ de yàoshi le!", "ru": "Искал полдня и наконец-то нашёл свои ключи под диваном!" },
+    { "id": "s2_907", "level": 2, "lesson": 9, "source": "life", "hanzi": "我每天从早上九点上班到下午六点下班，中午休息一个小时。", "pinyin": "Wǒ měitiān cóng zǎoshang jiǔ diǎn shàngbān dào xiàwǔ liù diǎn xiàbān, zhōngwǔ xiūxi yī gè xiǎoshí.", "ru": "Я каждый день работаю с девяти утра до шести вечера, а в полдень отдыхаю один час." },
+    { "id": "s2_908", "level": 2, "lesson": 9, "source": "life", "hanzi": "太棒了，我现在不用看字幕也能听懂中国电影了！", "pinyin": "Tài bàng le, wǒ xiànzài bú yòng kàn zìmù yě néng tīngdǒng Zhōngguó diànyǐng le!", "ru": "Круто, теперь я могу понимать китайские фильмы на слух даже без субтитров!" },
+    { "id": "s2_909", "level": 2, "lesson": 9, "source": "life", "hanzi": "你先把今天的作业写完，然后再看电视吧！", "pinyin": "Nǐ xiān bǎ jīntiān de zuòyè xiěwán, ránhòu zài kàn diànshì ba!", "ru": "Ты сначала допиши сегодняшнее домашнее задание, а уже потом смотри телевизор!" },
+    { "id": "s2_910", "level": 2, "lesson": 9, "source": "life", "hanzi": "字写得太小了，我没看清楚，这个字是不是写错了？", "pinyin": "Zì xiě de tài xiǎo le, wǒ méi kàn qīngchu, zhège zì shì bú shì xiěcuò le?", "ru": "Иероглиф написан слишком мелко, я не разглядел — он случайно не с ошибкой написан?" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l9_d1",
+      "level": "2",
+      "lesson": 9,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "大卫，今天的汉语考试怎么样？题都做完了吗？", "pinyin": "Dàwèi, jīntiān de Hànyǔ kǎoshì zěnmeyàng? Tí dōu zuòwán le ma?", "ru": "Дэвид, как прошёл сегодняшний экзамен по китайскому? Все задания успел сделать?" },
+        { "speaker": "B", "hanzi": "听力题我都听懂了，也全部做完了。但是阅读最后两道题时间不够，没做完。", "pinyin": "Tīnglìtí wǒ dōu tīngdǒng le, yě quánbù zuòwán le. Dànshì yuèdú zuìhòu liǎng dào tí shíjiān bú gòu, méi zuòwán.", "ru": "Задания по аудированию я все понял на слух и полностью доделал. Но на последние два задания по чтению не хватило времени, не успел закончить." }
+      ],
+      "question": "Какие задания Дэвид не успел доделать на экзамене?",
+      "options": ["Последние два задания по чтению", "Задания по аудированию", "Ни одного задания не успел"],
+      "correct": 0,
+      "note": "Дэвид сказал: «阅读最后两道题时间不够，没做完» — не успел доделать последние два задания по чтению."
+    },
+    {
+      "id": "st_2_l9_d2",
+      "level": "2",
+      "lesson": 9,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "林娜，你看见我的黑色笔记本了吗？我找了十分钟也没找到！", "pinyin": "Lín Nà, nǐ kànjiàn wǒ de hēisè bǐjìběn le ma? Wǒ zhǎo le shí fēnzhōng yě méi zhǎodào!", "ru": "Линна, ты не видела мой чёрный блокнот? Я искал десять минут и так и не нашёл!" },
+        { "speaker": "B", "hanzi": "你看，是不是在王明桌子上面？刚才我看见他拿错本子了！", "pinyin": "Nǐ kàn, shì bú shì zài Wáng Míng zhuōzi shàngmian? Gāngcái wǒ kànjiàn tā nácuò běnzi le!", "ru": "Посмотри, не на столе ли Ван Мина? Я только что видела, что он по ошибке взял не ту тетрадь!" }
+      ],
+      "question": "Где оказался чёрный блокнот?",
+      "options": ["На столе Ван Мина (он взял его по ошибке)", "Под диваном в гостиной", "В библиотеке"],
+      "correct": 0,
+      "note": "Линна сказала: «在王明桌子上面...刚才我看见他拿错本子了»."
+    },
+    {
+      "id": "st_2_l9_d3",
+      "level": "2",
+      "lesson": 9,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，你是第一次来上海吗？", "pinyin": "Qǐngwèn, nǐ shì dì-yī cì lái Shànghǎi ma?", "ru": "Скажите, пожалуйста, вы впервые приехали в Шанхай?" },
+        { "speaker": "B", "hanzi": "不是，这是我第二次来了。第一次是去年十月从北京坐火车来的。", "pinyin": "Bú shì, zhè shì wǒ dì-èr cì lái le. Dì-yī cì shì qùnián shí yuè cóng Běijīng zuò huǒchē lái de.", "ru": "Нет, я приехал уже во второй раз. В первый раз приезжал в октябре прошлого года на поезде из Пекина." }
+      ],
+      "question": "Сколько раз собеседник B приезжал в Шанхай?",
+      "options": ["Два раза (这是第二次来)", "Первый раз", "Ни разу"],
+      "correct": 0,
+      "note": "Он ответил: «这是我第二次来了» — приехал уже во второй раз."
+    },
+    {
+      "id": "st_2_l9_t1",
+      "level": "2",
+      "lesson": 9,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "刚开始学习汉语的时候，我经常听不懂中国人说话，写汉字也总是写错。但是我每天从早上八点到十点都坚持听录音、做练习。现在半年过去了，我不但能听懂日常对话，还能看懂简单的中文故事了！", "pinyin": "Gāng kāishǐ xuéxí Hànyǔ de shíhou, wǒ jīngcháng tīng bù dǒng Zhōngguórén shuōhuà, xiě Hànzì yě zǒngshì xiěcuò. Dànshì wǒ měitiān cóng zǎoshang bā diǎn dào shí diǎn dōu jiānchí tīng lùyīn, zuò liànxí. Xiànzài bàn nián guòqù le, wǒ bùdàn néng tīngdǒng rìcháng duìhuà, hái néng kàndǒng jiǎndān de Zhōngwén gùshi le!", "ru": "Когда я только начал учить китайский, я часто не понимал речь китайцев на слух, да и иероглифы вечно писал с ошибками. Но я каждый день с восьми до десяти утра упорно слушал аудиозаписи и делал упражнения. Прошло полгода — теперь я не только понимаю повседневные диалоги на слух, но и могу читать простые рассказы на китайском!" }
+      ],
+      "question": "Сколько часов каждое утро рассказчик занимался китайским?",
+      "options": ["Два часа (с 8:00 до 10:00)", "Один час", "Четыре часа"],
+      "correct": 0,
+      "note": "В тексте сказано: «每天从早上八点到十点都坚持听录音、做练习» — с 8 до 10 утра (2 часа)."
+    }
+  ]
+}

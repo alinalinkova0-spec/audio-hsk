@@ -1,0 +1,98 @@
+{
+  "level": 1,
+  "lesson": 7,
+  "title": "Урок 7. Где находится и работа",
+  "grammar": ["在 + место", "哪儿", "下面 / 里面"],
+  "words": [
+    { "id": "w701", "level": 1, "lesson": 7, "hanzi": "小", "pinyin": "xiǎo", "ru": "маленький" },
+    { "id": "w702", "level": 1, "lesson": 7, "hanzi": "猫", "pinyin": "māo", "ru": "кошка, кот" },
+    { "id": "w703", "level": 1, "lesson": 7, "hanzi": "在", "pinyin": "zài", "ru": "находиться, в, на" },
+    { "id": "w704", "level": 1, "lesson": 7, "hanzi": "哪儿", "pinyin": "nǎr", "ru": "где, куда" },
+    { "id": "w705", "level": 1, "lesson": 7, "hanzi": "狗", "pinyin": "gǒu", "ru": "собака" },
+    { "id": "w706", "level": 1, "lesson": 7, "hanzi": "椅子", "pinyin": "yǐzi", "ru": "стул" },
+    { "id": "w707", "level": 1, "lesson": 7, "hanzi": "下面", "pinyin": "xiàmian", "ru": "под, внизу" },
+    { "id": "w708", "level": 1, "lesson": 7, "hanzi": "工作", "pinyin": "gōngzuò", "ru": "работать, работа" },
+    { "id": "w709", "level": 1, "lesson": 7, "hanzi": "医院", "pinyin": "yīyuàn", "ru": "больница, госпиталь" },
+    { "id": "w710", "level": 1, "lesson": 7, "hanzi": "医生", "pinyin": "yīshēng", "ru": "врач, доктор" },
+    { "id": "w711", "level": 1, "lesson": 7, "hanzi": "桌子", "pinyin": "zhuōzi", "ru": "стол" },
+    { "id": "w712", "level": 1, "lesson": 7, "hanzi": "这儿", "pinyin": "zhèr", "ru": "здесь, тут", "tag": "life" },
+    { "id": "w713", "level": 1, "lesson": 7, "hanzi": "那儿", "pinyin": "nàr", "ru": "там, туда", "tag": "life" },
+    { "id": "w714", "level": 1, "lesson": 7, "hanzi": "上面", "pinyin": "shàngmian", "ru": "на, наверху", "tag": "life" },
+    { "id": "w715", "level": 1, "lesson": 7, "hanzi": "里面", "pinyin": "lǐmiàn", "ru": "внутри, в", "tag": "life" },
+    { "id": "w716", "level": 1, "lesson": 7, "hanzi": "公司", "pinyin": "gōngsī", "ru": "компания, фирма", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s701", "level": 1, "lesson": 7, "source": "textbook", "hanzi": "小猫在哪儿？——小猫在椅子下面。", "pinyin": "Xiǎo māo zài nǎr? —— Xiǎo māo zài yǐzi xiàmian.", "ru": "Где котёнок? — Котёнок под стулом." },
+    { "id": "s702", "level": 1, "lesson": 7, "source": "textbook", "hanzi": "小狗在桌子上面吗？——不在，小狗在桌子下面。", "pinyin": "Xiǎo gǒu zài zhuōzi shàngmian ma? —— Bú zài, xiǎo gǒu zài zhuōzi xiàmian.", "ru": "Щенок на столе? — Нет, щенок под столом." },
+    { "id": "s703", "level": 1, "lesson": 7, "source": "textbook", "hanzi": "你在哪儿工作？——我在学校工作。", "pinyin": "Nǐ zài nǎr gōngzuò? —— Wǒ zài xuéxiào gōngzuò.", "ru": "Где ты работаешь? — Я работаю в школе." },
+    { "id": "s704", "level": 1, "lesson": 7, "source": "textbook", "hanzi": "李医生在医院工作，他爸爸也是医生。", "pinyin": "Lǐ yīshēng zài yīyuàn gōngzuò, tā bàba yě shì yīshēng.", "ru": "Доктор Ли работает в больнице, его папа тоже врач." },
+    { "id": "s705", "level": 1, "lesson": 7, "source": "textbook", "hanzi": "我的书在桌子上面，你的杯子在里面。", "pinyin": "Wǒ de shū zài zhuōzi shàngmian, nǐ de bēizi zài lǐmiàn.", "ru": "Моя книга на столе, а твоя чашка внутри." },
+    { "id": "s706", "level": 1, "lesson": 7, "source": "life", "hanzi": "喂，你现在在哪儿呢？——我就在地铁站这儿等你！", "pinyin": "Wèi, nǐ xiànzài zài nǎr ne? —— Wǒ jiù zài dìtiězhàn zhèr děng nǐ!", "ru": "Алло, ты сейчас где? — Я прямо тут у станции метро тебя жду!" },
+    { "id": "s707", "level": 1, "lesson": 7, "source": "life", "hanzi": "我的手机找不到了，你看是不是在椅子下面？", "pinyin": "Wǒ de shǒujī zhǎo bú dào le, nǐ kàn shì bú shì zài yǐzi xiàmian?", "ru": "Не могу найти свой телефон, посмотри, не под стулом ли он?" },
+    { "id": "s708", "level": 1, "lesson": 7, "source": "life", "hanzi": "我哥哥在一家中国公司工作，每天都很忙。", "pinyin": "Wǒ gēge zài yī jiā Zhōngguó gōngsī gōngzuò, měitiān dōu hěn máng.", "ru": "Мой старший брат работает в одной китайской компании, каждый день очень занят." },
+    { "id": "s709", "level": 1, "lesson": 7, "source": "life", "hanzi": "请问，这儿附近有医院吗？——就在前面那儿。", "pinyin": "Qǐngwèn, zhèr fùjìn yǒu yīyuàn ma? —— Jiù zài qiánmian nàr.", "ru": "Подскажите, пожалуйста, здесь поблизости есть больница? — Прямо вон там впереди." },
+    { "id": "s710", "level": 1, "lesson": 7, "source": "life", "hanzi": "外面太冷了，快进来，屋子里面很暖和！", "pinyin": "Wàimian tài lěng le, kuài jìnlái, wūzi lǐmiàn hěn nuǎnhuo!", "ru": "На улице слишком холодно, скорее заходи, внутри дома очень тепло!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l7_d1",
+      "level": "1",
+      "lesson": 7,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "妈妈，你看见我的小猫了吗？", "pinyin": "Māma, nǐ kànjiàn wǒ de xiǎo māo le ma?", "ru": "Мама, ты не видела моего котёнка?" },
+        { "speaker": "B", "hanzi": "在桌子上面吗？", "pinyin": "Zài zhuōzi shàngmian ma?", "ru": "Он на столе?" },
+        { "speaker": "A", "hanzi": "不在桌子上面。啊，我看见了，它在椅子下面睡觉呢！", "pinyin": "Bú zài zhuōzi shàngmian. Ā, wǒ kànjiàn le, tā zài yǐzi xiàmian shuìjiào ne!", "ru": "Нет, не на столе. А, вижу, он спит под стулом!" }
+      ],
+      "question": "Где находится котёнок?",
+      "options": ["Под стулом (在椅子下面)", "На столе (在桌子上面)", "В коробке"],
+      "correct": 0,
+      "note": "Котёнок оказался под стулом: «它在椅子下面睡觉呢»."
+    },
+    {
+      "id": "st_1_l7_d2",
+      "level": "1",
+      "lesson": 7,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "你好，请问张医生今天在医院吗？", "pinyin": "Nǐ hǎo, qǐngwèn Zhāng yīshēng jīntiān zài yīyuàn ma?", "ru": "Здравствуйте, подскажите, пожалуйста, доктор Чжан сегодня в больнице?" },
+        { "speaker": "B", "hanzi": "在，他今天在医院工作，就在二楼里面那间办公室。", "pinyin": "Zài, tā jīntiān zài yīyuàn gōngzuò, jiù zài èr lóu lǐmiàn nà jiān bàngōngshì.", "ru": "Да, он сегодня работает в больнице, прямо в том кабинете внутри на втором этаже." }
+      ],
+      "question": "Где сегодня находится доктор Чжан?",
+      "options": ["В больнице на работе", "В школе на уроке", "Дома"],
+      "correct": 0,
+      "note": "Сотрудник ответил: «他今天在医院工作» — он сегодня работает в больнице."
+    },
+    {
+      "id": "st_1_l7_d3",
+      "level": "1",
+      "lesson": 7,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王明，你爸爸在哪儿工作？", "pinyin": "Wáng Míng, nǐ bàba zài nǎr gōngzuò?", "ru": "Ван Мин, где работает твой папа?" },
+        { "speaker": "B", "hanzi": "我爸爸在医院工作，他是医生。我妈妈在学校工作，她是老师。", "pinyin": "Wǒ bàba zài yīyuàn gōngzuò, tā shì yīshēng. Wǒ māma zài xuéxiào gōngzuò, tā shì lǎoshī.", "ru": "Мой папа работает в больнице, он врач. А мама работает в школе, она учитель." }
+      ],
+      "question": "Где работает мама Ван Мина?",
+      "options": ["В школе (在学校工作)", "В больнице (在医院工作)", "В компании (在公司工作)"],
+      "correct": 0,
+      "note": "Ван Мин сказал: «我妈妈在学校工作，她是老师» — мама работает в школе."
+    },
+    {
+      "id": "st_1_l7_t1",
+      "level": "1",
+      "lesson": 7,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "我家有一只小猫和一只小狗。小猫很喜欢在椅子下面休息，小狗喜欢在桌子旁边玩。我爸爸在一家公司工作，每天很晚回家，小狗总是在门里面等他。", "pinyin": "Wǒ jiā yǒu yī zhī xiǎo māo hé yī zhī xiǎo gǒu. Xiǎo māo hěn xǐhuan zài yǐzi xiàmian xiūxi, xiǎo gǒu xǐhuan zài zhuōzi pángbiān wán. Wǒ bàba zài yī jiā gōngsī gōngzuò, měitiān hěn wǎn huí jiā, xiǎo gǒu zǒngshì zài mén lǐmiàn děng tā.", "ru": "У нас дома живут котёнок и щенок. Котёнок очень любит отдыхать под стулом, а щенок любит играть рядом со столом. Мой папа работает в компании и каждый день возвращается поздно, а щенок всегда ждёт его внутри у двери." }
+      ],
+      "question": "Где любит отдыхать котёнок?",
+      "options": ["Под стулом (在椅子下面)", "На столе", "У двери"],
+      "correct": 0,
+      "note": "В тексте сказано: «小猫很喜欢在椅子下面休息» — котёнок любит отдыхать под стулом."
+    }
+  ]
+}

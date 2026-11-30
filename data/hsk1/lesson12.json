@@ -1,0 +1,96 @@
+{
+  "level": 1,
+  "lesson": 12,
+  "title": "Урок 12. Просьбы, хобби и встречи",
+  "grammar": ["能……吗", "一起 + глагол", "认识"],
+  "words": [
+    { "id": "w1201", "level": 1, "lesson": 12, "hanzi": "能", "pinyin": "néng", "ru": "мочь, быть в состоянии" },
+    { "id": "w1202", "level": 1, "lesson": 12, "hanzi": "坐", "pinyin": "zuò", "ru": "сидеть, садиться, ехать на" },
+    { "id": "w1203", "level": 1, "lesson": 12, "hanzi": "一起", "pinyin": "yīqǐ", "ru": "вместе" },
+    { "id": "w1204", "level": 1, "lesson": 12, "hanzi": "聊天", "pinyin": "liáotiān", "ru": "болтать, общаться" },
+    { "id": "w1205", "level": 1, "lesson": 12, "hanzi": "大学", "pinyin": "dàxué", "ru": "университет" },
+    { "id": "w1206", "level": 1, "lesson": 12, "hanzi": "唱歌", "pinyin": "chànggē", "ru": "петь песни" },
+    { "id": "w1207", "level": 1, "lesson": 12, "hanzi": "跳舞", "pinyin": "tiàowǔ", "ru": "танцевать" },
+    { "id": "w1208", "level": 1, "lesson": 12, "hanzi": "爱好", "pinyin": "àihào", "ru": "хобби, увлечение" },
+    { "id": "w1209", "level": 1, "lesson": 12, "hanzi": "运动", "pinyin": "yùndòng", "ru": "спорт, заниматься спортом", "tag": "life" },
+    { "id": "w1210", "level": 1, "lesson": 12, "hanzi": "跑步", "pinyin": "pǎobù", "ru": "бегать (трусцой)", "tag": "life" },
+    { "id": "w1211", "level": 1, "lesson": 12, "hanzi": "游泳", "pinyin": "yóuyǒng", "ru": "плавать", "tag": "life" },
+    { "id": "w1212", "level": 1, "lesson": 12, "hanzi": "有意思", "pinyin": "yǒu yìsi", "ru": "интересный", "tag": "life" },
+    { "id": "w1213", "level": 1, "lesson": 12, "hanzi": "KTV", "pinyin": "KTV", "ru": "караоке-клуб", "tag": "life" },
+    { "id": "w1214", "level": 1, "lesson": 12, "hanzi": "咖啡馆", "pinyin": "kāfēiguǎn", "ru": "кофейня", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s1201", "level": 1, "lesson": 12, "source": "textbook", "hanzi": "请问，我能坐这儿吗？——请坐！", "pinyin": "Qǐngwèn, wǒ néng zuò zhèr ma? —— Qǐng zuò!", "ru": "Скажите, пожалуйста, я могу здесь сесть? — Садитесь, пожалуйста!" },
+    { "id": "s1202", "level": 1, "lesson": 12, "source": "textbook", "hanzi": "认识你我也很高兴！我们一起去喝茶吧。", "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng! Wǒmen yīqǐ qù hē chá ba.", "ru": "Я тоже очень рад с тобой познакомиться! Давай пойдём вместе попьём чаю." },
+    { "id": "s1203", "level": 1, "lesson": 12, "source": "textbook", "hanzi": "我妹妹在大学学习汉语，她很喜欢唱歌、跳舞。", "pinyin": "Wǒ mèimei zài dàxué xuéxí Hànyǔ, tā hěn xǐhuan chànggē, tiàowǔ.", "ru": "Моя младшая сестра учит китайский в университете, ей очень нравится петь и танцевать." },
+    { "id": "s1204", "level": 1, "lesson": 12, "source": "textbook", "hanzi": "周末我们常常一起吃饭、聊天。", "pinyin": "Zhōumò wǒmen chángcháng yīqǐ chīfàn, liáotiān.", "ru": "На выходных мы часто вместе обедаем и болтаем." },
+    { "id": "s1205", "level": 1, "lesson": 12, "source": "textbook", "hanzi": "你有什么爱好？——我的爱好是听音乐和游泳。", "pinyin": "Nǐ yǒu shénme àihào? —— Wǒ de àihào shì tīng yīnyuè hé yóuyǒng.", "ru": "Какие у тебя хобби? — Мои хобби — слушать музыку и плавать." },
+    { "id": "s1206", "level": 1, "lesson": 12, "source": "life", "hanzi": "不好意思，旁边有人坐吗？我能坐这儿吗？", "pinyin": "Bù hǎoyìsi, pángbiān yǒu rén zuò ma? Wǒ néng zuò zhèr ma?", "ru": "Извините, рядом занято? Я могу здесь присесть?" },
+    { "id": "s1207", "level": 1, "lesson": 12, "source": "life", "hanzi": "今晚咱们一起去KTV唱歌吧，可热闹了！", "pinyin": "Jīnwǎn zánmen yīqǐ qù KTV chànggē ba, kě rènao le!", "ru": "Давай сегодня вечером сходим вместе в караоке попеть, там так весело!" },
+    { "id": "s1208", "level": 1, "lesson": 12, "source": "life", "hanzi": "这家咖啡馆环境真不错，很适合跟朋友一起聊天！", "pinyin": "Zhè jiā kāfēiguǎn huánjìng zhēn búcuò, hěn shìhé gēn péngyou yīqǐ liáotiān!", "ru": "В этой кофейне отличная обстановка, идеально подходит, чтобы поболтать с друзьями!" },
+    { "id": "s1209", "level": 1, "lesson": 12, "source": "life", "hanzi": "我每天早上都会去公园跑步，运动一下身体更舒服。", "pinyin": "Wǒ měitiān zǎoshang dōu huì qù gōngyuán pǎobù, yùndòng yīxià shēntǐ gèng shūfu.", "ru": "Каждое утро я хожу бегать в парк — после спорта чувствуешь себя гораздо лучше." },
+    { "id": "s1210", "level": 1, "lesson": 12, "source": "life", "hanzi": "学习汉语真有意思，还能认识很多中国朋友！", "pinyin": "Xuéxí Hànyǔ zhēn yǒu yìsi, hái néng rènshi hěn duō Zhōngguó péngyou!", "ru": "Учить китайский так интересно, а ещё можно познакомиться со многими китайскими друзьями!" }
+  ],
+  "stories": [
+    {
+      "id": "st_1_l12_d1",
+      "level": "1",
+      "lesson": 12,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "请问，这儿有人坐吗？我能坐这儿吗？", "pinyin": "Qǐngwèn, zhèr yǒu rén zuò ma? Wǒ néng zuò zhèr ma?", "ru": "Скажите, пожалуйста, здесь занято? Я могу здесь сесть?" },
+        { "speaker": "B", "hanzi": "没有人，请坐！你是这所大学的学生吗？", "pinyin": "Méiyǒu rén, qǐng zuò! Nǐ shì zhè suǒ dàxué de xuésheng ma?", "ru": "Никого нет, садитесь, пожалуйста! Вы студент этого университета?" },
+        { "speaker": "A", "hanzi": "是，我是俄罗斯留学生，很高兴认识你！", "pinyin": "Shì, wǒ shì Éluósī liúxuéshēng, hěn gāoxìng rènshi nǐ!", "ru": "Да, я иностранный студент из России, очень рад с вами познакомиться!" }
+      ],
+      "question": "Можно ли сесть на это место?",
+      "options": ["Да, там никого нет (没有人，请坐)", "Нет, там сидит учитель", "Место сломано"],
+      "correct": 0,
+      "note": "Собеседник B ответил: «没有人，请坐» — никого нет, садитесь."
+    },
+    {
+      "id": "st_1_l12_d2",
+      "level": "1",
+      "lesson": 12,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "安娜，周末你一般有什么爱好？喜欢做什么运动？", "pinyin": "Ānnà, zhōumò nǐ yībān yǒu shénme àihào? Xǐhuan zuò shénme yùndòng?", "ru": "Анна, какие у тебя обычно увлечения на выходных? Каким спортом любишь заниматься?" },
+        { "speaker": "B", "hanzi": "我喜欢游泳和跑步，有时候晚上也跟中国同学一起去KTV唱歌，特别有意思！", "pinyin": "Wǒ xǐhuan yóuyǒng hé pǎobù, yǒushíhou wǎnshang yě gēn Zhōngguó tóngxué yīqǐ qù KTV chànggē, tèbié yǒu yìsi!", "ru": "Я люблю плавать и бегать, а иногда по вечерам мы с китайскими одногруппниками ходим в караоке петь — очень здорово!" }
+      ],
+      "question": "Куда Анна иногда ходит по вечерам с одногруппниками?",
+      "options": ["В караоке петь песни (去KTV唱歌)", "В больницу", "В библиотеку"],
+      "correct": 0,
+      "note": "Анна сказала: «跟中国同学一起去KTV唱歌» — ходит с одногруппниками в караоке петь."
+    },
+    {
+      "id": "st_1_l12_d3",
+      "level": "1",
+      "lesson": 12,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "王朋，明天下午你有空吗？我们一起去咖啡馆聊天吧！", "pinyin": "Wáng Péng, míngtiān xiàwǔ nǐ yǒu kòng ma? Wǒmen yīqǐ qù kāfēiguǎn liáotiān ba!", "ru": "Ван Пэн, ты свободен завтра после обеда? Давай вместе сходим в кофейню поболтать!" },
+        { "speaker": "B", "hanzi": "好啊！明天下午我没有课，我们两点在学校门口见面吧。", "pinyin": "Hǎo a! Míngtiān xiàwǔ wǒ méiyǒu kè, wǒmen liǎng diǎn zài xuéxiào ménkǒu jiànmiàn ba.", "ru": "Отлично! Завтра после обеда у меня нет пар, давай встретимся в два часа у входа в университет." }
+      ],
+      "question": "Во сколько друзья договорились встретиться?",
+      "options": ["В 2:00 дня (两点)", "В 5:00 вечера", "В 10:00 утра"],
+      "correct": 0,
+      "note": "Они договорились: «我们两点在学校门口见面吧» — встретиться в 2 часа."
+    },
+    {
+      "id": "st_1_l12_t1",
+      "level": "1",
+      "lesson": 12,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "上大学以后，我认识了很多新朋友。大家的爱好都不一样：有的喜欢运动、跑步，有的喜欢唱歌、跳舞。周末我们常常一起去咖啡馆喝咖啡、聊天，我觉得大学生活真有意思！", "pinyin": "Shàng dàxué yǐhòu, wǒ rènshi le hěn duō xīn péngyou. Dàjiā de àihào dōu bù yīyàng: yǒude xǐhuan yùndòng, pǎobù, yǒude xǐhuan chànggē, tiàowǔ. Zhōumò wǒmen chángcháng yīqǐ qù kāfēiguǎn hē kāfēi, liáotiān, wǒ juéde dàxué shēnghuó zhēn yǒu yìsi!", "ru": "Поступив в университет, я познакомился со многими новыми друзьями. У всех разные увлечения: кто-то любит спорт и бег, кто-то любит петь и танцевать. На выходных мы часто вместе ходим в кофейню пить кофе и болтать — я считаю, что университетская жизнь очень интересная!" }
+      ],
+      "question": "Что друзья часто делают вместе на выходных?",
+      "options": ["Ходят в кофейню пить кофе и болтать", "Готовят китайские блюда дома", "Ездят на машине в другой город"],
+      "correct": 0,
+      "note": "В тексте сказано: «周末我们常常一起去咖啡馆喝咖啡、聊天»."
+    }
+  ]
+}

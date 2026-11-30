@@ -1,0 +1,96 @@
+{
+  "level": 2,
+  "lesson": 4,
+  "title": "Урок 4. Знакомство, помощь и работа в офисе",
+  "grammar": ["是……的", "帮 + лицо + делать", "已经……了"],
+  "words": [
+    { "id": "w2_401", "level": 2, "lesson": 4, "hanzi": "接", "pinyin": "jiē", "ru": "встречать; принимать; отвечать на звонок" },
+    { "id": "w2_402", "level": 2, "lesson": 4, "hanzi": "问", "pinyin": "wèn", "ru": "спрашивать" },
+    { "id": "w2_403", "level": 2, "lesson": 4, "hanzi": "开始", "pinyin": "kāishǐ", "ru": "начинать, начало" },
+    { "id": "w2_404", "level": 2, "lesson": 4, "hanzi": "已经", "pinyin": "yǐjīng", "ru": "уже" },
+    { "id": "w2_405", "level": 2, "lesson": 4, "hanzi": "长", "pinyin": "cháng", "ru": "длинный, долгий" },
+    { "id": "w2_406", "level": 2, "lesson": 4, "hanzi": "两", "pinyin": "liǎng", "ru": "два (перед счётными словами)" },
+    { "id": "w2_407", "level": 2, "lesson": 4, "hanzi": "帮", "pinyin": "bāng", "ru": "помогать" },
+    { "id": "w2_408", "level": 2, "lesson": 4, "hanzi": "介绍", "pinyin": "jièshào", "ru": "представлять, знакомить, рассказывать" },
+    { "id": "w2_409", "level": 2, "lesson": 4, "hanzi": "同事", "pinyin": "tóngshì", "ru": "коллега, сослуживец", "tag": "life" },
+    { "id": "w2_410", "level": 2, "lesson": 4, "hanzi": "开会", "pinyin": "kāihuì", "ru": "проводить собрание / совещание", "tag": "life" },
+    { "id": "w2_411", "level": 2, "lesson": 4, "hanzi": "加班", "pinyin": "jiābān", "ru": "работать сверхурочно", "tag": "life" },
+    { "id": "w2_412", "level": 2, "lesson": 4, "hanzi": "联系", "pinyin": "liánxì", "ru": "связываться, контакты", "tag": "life" },
+    { "id": "w2_413", "level": 2, "lesson": 4, "hanzi": "电脑", "pinyin": "diànnǎo", "ru": "компьютер", "tag": "life" },
+    { "id": "w2_414", "level": 2, "lesson": 4, "hanzi": "发邮件", "pinyin": "fā yóujiàn", "ru": "отправить электронное письмо", "tag": "life" }
+  ],
+  "sentences": [
+    { "id": "s2_401", "level": 2, "lesson": 4, "source": "textbook", "hanzi": "这本书是谁给你买的？——是我朋友送给我的。", "pinyin": "Zhè běn shū shì shéi gěi nǐ mǎi de? —— Shì wǒ péngyou sòng gěi wǒ de.", "ru": "Кто купил тебе эту книгу? — Её мне подарил мой друг." },
+    { "id": "s2_402", "level": 2, "lesson": 4, "source": "textbook", "hanzi": "你是怎么来北京的？——我是坐飞机来的。", "pinyin": "Nǐ shì zěnme lái Běijīng de? —— Wǒ shì zuò fēijī lái de.", "ru": "Как ты приехал в Пекин? — Я прилетел на самолёте." },
+    { "id": "s2_403", "level": 2, "lesson": 4, "source": "textbook", "hanzi": "我来介绍一下，这位是我们的新同事王小姐。", "pinyin": "Wǒ lái jièshào yīxià, zhè wèi shì wǒmen de xīn tóngshì Wáng xiǎojiě.", "ru": "Позвольте представить: это наша новая коллега, мисс Ван." },
+    { "id": "s2_404", "level": 2, "lesson": 4, "source": "textbook", "hanzi": "我学习汉语已经两年了，现在能看懂一些报纸了。", "pinyin": "Wǒ xuéxí Hànyǔ yǐjīng liǎng nián le, xiànzài néng kàndǒng yīxiē bàozhǐ le.", "ru": "Я учу китайский уже два года, сейчас уже могу понимать некоторые газеты." },
+    { "id": "s2_405", "level": 2, "lesson": 4, "source": "textbook", "hanzi": "电影已经开始了，快进去吧！", "pinyin": "Diànyǐng yǐjīng kāishǐ le, kuài jìnqù ba!", "ru": "Фильм уже начался, скорее заходи!" },
+    { "id": "s2_406", "level": 2, "lesson": 4, "source": "life", "hanzi": "不好意思，刚才我在开会，没来得及接你的电话！", "pinyin": "Bù hǎoyìsi, gāngcái wǒ zài kāihuì, méi láidejí jiē nǐ de diànhuà!", "ru": "Извини, я только что был на совещании, не успел ответить на твой звонок!" },
+    { "id": "s2_407", "level": 2, "lesson": 4, "source": "life", "hanzi": "今天公司事情太多，我晚上得加班，八点才能回家。", "pinyin": "Jīntiān gōngsī shìqing tài duō, wǒ wǎnshang děi jiābān, bā diǎn cái néng huí jiā.", "ru": "Сегодня в компании слишком много дел, вечером придётся поработать сверхурочно, вернусь домой только в восемь." },
+    { "id": "s2_408", "level": 2, "lesson": 4, "source": "life", "hanzi": "你的电脑怎么了？需要我帮你看一看吗？", "pinyin": "Nǐ de diànnǎo zěnme le? Xūyào wǒ bāng nǐ kàn yī kàn ma?", "ru": "Что с твоим компьютером? Нужно, чтобы я помог тебе посмотреть?" },
+    { "id": "s2_409", "level": 2, "lesson": 4, "source": "life", "hanzi": "咱们加个微信吧，以后有事方便随时联系！", "pinyin": "Zánmen jiā gè Wēixìn ba, yǐhòu yǒushì fāngbiàn suíshí liánxì!", "ru": "Давай добавимся в WeChat, чтобы в будущем было удобно связаться в любой момент!" },
+    { "id": "s2_410", "level": 2, "lesson": 4, "source": "life", "hanzi": "我已经把资料给你发邮件了，你查收一下！", "pinyin": "Wǒ yǐjīng bǎ zīliào gěi nǐ fā yóujiàn le, nǐ cháshōu yīxià!", "ru": "Я уже отправил тебе материалы по электронной почте, проверь, пожалуйста!" }
+  ],
+  "stories": [
+    {
+      "id": "st_2_l4_d1",
+      "level": "2",
+      "lesson": 4,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "你好，请问你是王老师介绍来的新同学吗？", "pinyin": "Nǐ hǎo, qǐngwèn nǐ shì Wáng lǎoshī jièshào lái de xīn tóngxué ma?", "ru": "Привет, подскажи, ты новый студент, которого порекомендовал учитель Ван?" },
+        { "speaker": "B", "hanzi": "是的！我叫大卫，是昨天刚到北京的。请多多帮助！", "pinyin": "Shì de! Wǒ jiào Dàwèi, shì zuótiān gāng dào Běijīng de. Qǐng duōduō bāngzhù!", "ru": "Да! Меня зовут Дэвид, я приехал в Пекин только вчера. Прошу во всём помогать!" },
+        { "speaker": "A", "hanzi": "欢迎欢迎！我已经在这儿学习两年了，有什么问题尽管问我！", "pinyin": "Huānyíng huānyíng! Wǒ yǐjīng zài zhèr xuéxí liǎng nián le, yǒu shénme wèntí jǐnguǎn wèn wǒ!", "ru": "Добро пожаловать! Я учусь здесь уже два года — если будут любые вопросы, смело спрашивай меня!" }
+      ],
+      "question": "Когда Дэвид приехал в Пекин?",
+      "options": ["Вчера (昨天)", "Два года назад", "На прошлой неделе"],
+      "correct": 0,
+      "note": "Дэвид сказал: «是昨天刚到北京的» — он приехал в Пекин только вчера."
+    },
+    {
+      "id": "st_2_l4_d2",
+      "level": "2",
+      "lesson": 4,
+      "kind": "dialogue",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "喂，李明，我下午给你打了两次电话，你怎么都没接呀？", "pinyin": "Wèi, Lǐ Míng, wǒ xiàwǔ gěi nǐ dǎ le liǎng cì diànhuà, nǐ zěnme dōu méi jiē ya?", "ru": "Алло, Ли Мин, я звонил тебе дважды после обеда, почему ты не брал трубку?" },
+        { "speaker": "B", "hanzi": "真不好意思！下午公司一直在开会，手机调成静音了。而且今晚我还要加班，晚饭可能不能一起吃了。", "pinyin": "Zhēn bù hǎoyìsi! Xiàwǔ gōngsī yīzhí zài kāihuì, shǒujī tiáochéng jìngyīn le. Érqiě jīnwǎn wǒ hái yào jiābān, wǎnfàn kěnéng bù néng yīqǐ chī le.", "ru": "Очень извиняюсь! После обеда в компании всё время шло совещание, телефон стоял на беззвучном. К тому же сегодня вечером мне ещё придётся работать сверхурочно, поужинать вместе, боюсь, не получится." }
+      ],
+      "question": "Почему Ли Мин не ответил на звонки после обеда?",
+      "options": ["Он был на совещании в компании (在开会)", "Он спал дома", "Он уехал в аэропорт встречать друга"],
+      "correct": 0,
+      "note": "Ли Мин объяснил: «下午公司一直在开会» — после обеда в компании шло совещание."
+    },
+    {
+      "id": "st_2_l4_d3",
+      "level": "2",
+      "lesson": 4,
+      "kind": "dialogue",
+      "source": "exam",
+      "lines": [
+        { "speaker": "A", "hanzi": "小张，明天早上八点谁去飞机场接美国客人？", "pinyin": "Xiǎo Zhāng, míngtiān zǎoshang bā diǎn shéi qù fēijīchǎng jiē Měiguó kèrén?", "ru": "Сяо Чжан, кто завтра в восемь утра поедет в аэропорт встречать американского гостя?" },
+        { "speaker": "B", "hanzi": "是我去接！我已经把时间记下来了，七点半就开车出发。", "pinyin": "Shì wǒ qù jiē! Wǒ yǐjīng bǎ shíjiān jì xiàlai le, qī diǎn bàn jiù kāichē chūfā.", "ru": "Я поеду встречать! Я уже записал время и выеду на машине в семь тридцать." }
+      ],
+      "question": "Во сколько Сяо Чжан выедет на машине в аэропорт?",
+      "options": ["В 7:30 утра (七点半)", "В 8:00 утра", "В 9:00 утра"],
+      "correct": 0,
+      "note": "Сяо Чжан сказал: «七点半就开车出发» — выедет в семь тридцать."
+    },
+    {
+      "id": "st_2_l4_t1",
+      "level": "2",
+      "lesson": 4,
+      "kind": "text",
+      "source": "life",
+      "lines": [
+        { "speaker": "A", "hanzi": "我在这家公司工作已经两年了。刚来的时候，很多事情都不懂，同事们经常热情地帮助我，还帮我介绍新客户。现在我也成了老员工，如果有新同事来，我也会主动帮他们熟悉工作！", "pinyin": "Wǒ zài zhè jiā gōngsī gōngzuò yǐjīng liǎng nián le. Gāng lái de shíhou, hěn duō shìqing dōu bù dǒng, tóngshìmen jīngcháng rèqíng de bāngzhù wǒ, hái bāng wǒ jièshào xīn kèhù. Xiànzài wǒ yě chéng le lǎo yuángōng, rúguǒ yǒu xīn tóngshì lái, wǒ yě huì zhǔdòng bāng tāmen shúxī gōngzuò!", "ru": "Я работаю в этой компании уже два года. Когда я только пришёл, многого не понимал, но коллеги часто с теплотой помогали мне и знакомили с новыми клиентами. Теперь я и сам стал опытным сотрудником, и если приходят новые коллеги, я тоже по своей инициативе помогаю им освоиться в работе!" }
+      ],
+      "question": "Сколько лет рассказчик работает в этой компании?",
+      "options": ["Два года (两年)", "Один месяц", "Пять лет"],
+      "correct": 0,
+      "note": "В тексте сказано: «我在这家公司工作已经两年了» — работает уже два года."
+    }
+  ]
+}
